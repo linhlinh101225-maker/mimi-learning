@@ -1,0 +1,73 @@
+{
+  "stage": "M01 diagnostic execution passed; acoustic acceptance not established",
+  "run": 48579405790,
+  "job": 149268689403,
+  "artifact": 16421151260,
+  "codeCommit": "28163edc75d465bf6d61dc65b7fc6abc5c0d6aae",
+  "unitTests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "summary": {
+    "referenceClips": 74,
+    "labelConsistent": 42,
+    "labelMismatch": 1,
+    "abstained": 31,
+    "wrongLabelTrials": 222,
+    "wrongLabelAccepted": 1,
+    "wrongLabelNotAccepted": 221,
+    "sameBaseQueries": 6,
+    "sameBaseTop1": 3,
+    "inventoryTargets": 988,
+    "flagCounts": {
+      "alignment_and_prosody_unverified": 863,
+      "missing_curriculum_pinyin": 564,
+      "polyphone_context": 676,
+      "possible_neutral_tone": 271,
+      "yi_bu_context": 138,
+      "possible_third_tone_sandhi": 264
+    },
+    "independentApproved": 0,
+    "commercialApproved": 0,
+    "released": 0
+  },
+  "confusion": {
+    "1": {
+      "1": 15,
+      "hold": 1
+    },
+    "2": {
+      "2": 3,
+      "hold": 7
+    },
+    "3": {
+      "3": 16,
+      "hold": 9
+    },
+    "4": {
+      "3": 1,
+      "4": 8,
+      "hold": 14
+    }
+  },
+  "warnings": [
+    "Two FFmpeg comment frame warnings; decoding and benchmark completed."
+  ],
+  "limits": [
+    "Reference labels not independent human gold standard",
+    "Wrong-label controls are relabelings of same audio, not actual mispronunciation",
+    "31 abstentions; wrong-label nonacceptance includes abstentions",
+    "MFCC/DTW only 6 same-base queries, not phoneme recognizer",
+    "No sentence-level acoustic alignment or sandhi validation",
+    "Private candidate mode not tested",
+    "No new approval or publication"
+  ],
+  "baseline": {
+    "previewTargets": 231,
+    "total": 988,
+    "uniqueFiles": 220,
+    "missingFiles": 0,
+    "commercialEntries": 0
+  },
+  "next": "M02 proposed: independently labeled public benchmark, held-out speakers, actual pronunciation contrasts, alignment, neutral tone and context validation. No automatic policy change."
+}
