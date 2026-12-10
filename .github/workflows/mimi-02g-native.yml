@@ -1,0 +1,47 @@
+name: MIMI 02G MP3 and native source technical check
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02g-native.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install MP3 decoder
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Verify real diagnostic MP3 and unchanged release gate
+        run: |
+          set -eu
+          echo "5517f3a1e22eb8fc6f3aad0f085d4534da01aa176c244b0610782c171671695c  audio/diagnostic/playback-test.mp3" | sha256sum -c
+          ffprobe -v error -show_entries stream=codec_name,sample_rate,channels -show_entries format=duration -of json audio/diagnostic/playback-test.mp3
+          ffmpeg -nostdin -v error -i audio/diagnostic/playback-test.mp3 -f null -
+          grep -F 'entries:{}' audio/release.js
+          echo "bca2508886fdba0aaf2ce924e2af3437c006d0debe351e42bcd86b96623039c6  audio/review-cert-02c.pem" | sha256sum -c
+      - name: Stage native candidate recordings without publishing
+        run: python tools/stage_02g_native_source.py "$RUNNER_TEMP/mimi-native"
+      - name: Encrypt candidate audio and evidence
+        run: |
+          set -eu
+          tar -czf "$RUNNER_TEMP/native.tar.gz" -C "$RUNNER_TEMP/mimi-native" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/native.tar.gz" -out "$RUNNER_TEMP/mimi-02g-native.cms" audio/review-cert-02c.pem
+          sha256sum "$RUNNER_TEMP/mimi-02g-native.cms"
+      - name: Retain encrypted candidate pack only
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02g-native-candidates-encrypted
+          path: ${{ runner.temp }}/mimi-02g-native.cms
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+      - name: Remove staging plaintext
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/mimi-native" "$RUNNER_TEMP/native.tar.gz"
