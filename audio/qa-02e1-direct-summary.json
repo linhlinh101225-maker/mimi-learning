@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "stage": "UPDATE 02E.1 direct original ASR screening completed",
+  "production_run": 48462176543,
+  "public_runtime_transfer_run": 48478721800,
+  "private_report_sha256": "7e875553d2c3576cbdc615414b058d800babb03b5cfd197dae17d08685cd15e9",
+  "original_files": 1212,
+  "original_sha256_verified": 1212,
+  "recognitions": 2424,
+  "asr_errors": 0,
+  "results": {
+    "both_exact": 842,
+    "one_exact": 106,
+    "neither_exact": 264
+  },
+  "word": {
+    "both_exact": 303,
+    "one_exact": 81,
+    "neither_exact": 222
+  },
+  "example": {
+    "both_exact": 539,
+    "one_exact": 25,
+    "neither_exact": 42
+  },
+  "priority": {
+    "P1": 67,
+    "P2": 852,
+    "P3": 293
+  },
+  "release_approved": 0,
+  "confirmed_regeneration": 0,
+  "notes": [
+    "ASR ran in the private local environment on original decrypted files, not on rerenders.",
+    "ASR agreement does not certify phonemes or tones; disagreement does not establish a pronunciation defect.",
+    "No independent human or distribution approval. Gate B and release.js unchanged. Detailed report and validation program stored privately in Drive."
+  ]
+}
