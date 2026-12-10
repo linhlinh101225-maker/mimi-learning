@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "status": "discovery-only; not approved or released",
+  "source": "https://github.com/fbngrm/mandarin-sentence-audio/tree/v1.1.0",
+  "indexBlob": "b10cd90c93a4871b546ccc474a830a5cad9d86cd",
+  "originalCorpus": "https://www.openslr.org/93/",
+  "license": "Apache-2.0",
+  "note": "Existing source has professional character/pinyin annotations and corpus-level quality inspection. No MIMI clip-specific independent language and authorized rights approval. Match of spelling and dictionary reading alone does not approve playback.",
+  "matches": [
+    {
+      "route": "h1",
+      "index": 14,
+      "text": "今天",
+      "pinyin": "jīntiān",
+      "recordings": [
+        {
+          "id": "SSB07230377",
+          "pinyin": "jin1 tian1",
+          "readings": [
+            "jīntiān",
+            "jīn tiān"
+          ],
+          "path": "audio/aishell3/SSB0723/SSB07230377.mp3",
+          "bytes": 8945
+        },
+        {
+          "id": "SSB03540280",
+          "pinyin": "jin1 tian1",
+          "readings": [
+            "jīntiān",
+            "jīn tiān"
+          ],
+          "path": "audio/aishell3/SSB0354/SSB03540280.mp3",
+          "bytes": 9953
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 15,
+      "text": "明天",
+      "pinyin": "míngtiān",
+      "recordings": [
+        {
+          "id": "SSB06660226",
+          "pinyin": "ming2 tian1",
+          "readings": [
+            "míngtiān",
+            "míng tiān"
+          ],
+          "path": "audio/aishell3/SSB0666/SSB06660226.mp3",
+          "bytes": 10097
+        },
+        {
+          "id": "SSB11350288",
+          "pinyin": "ming2 tian1",
+          "readings": [
+            "míngtiān",
+            "míng tiān"
+          ],
+          "path": "audio/aishell3/SSB1135/SSB11350288.mp3",
+          "bytes": 10673
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 16,
+      "text": "现在",
+      "pinyin": "xiànzài",
+      "recordings": [
+        {
+          "id": "SSB04340135",
+          "pinyin": "xian4 zai4",
+          "readings": [
+            "xiànzài",
+            "xiàn zài"
+          ],
+          "path": "audio/aishell3/SSB0434/SSB04340135.mp3",
+          "bytes": 7649
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 17,
+      "text": "一",
+      "pinyin": "yī",
+      "recordings": [
+        {
+          "id": "SSB00090179",
+          "pinyin": "yi1",
+          "readings": [
+            "yī"
+          ],
+          "path": "audio/aishell3/SSB0009/SSB00090179.mp3",
+          "bytes": 7793
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 39,
+      "text": "上班",
+      "pinyin": "shàngbān",
+      "recordings": [
+        {
+          "id": "SSB06310368",
+          "pinyin": "shang4 ban1",
+          "readings": [
+            "shàngbān",
+            "shàng bān"
+          ],
+          "path": "audio/aishell3/SSB0631/SSB06310368.mp3",
+          "bytes": 11681
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 63,
+      "text": "姐姐",
+      "pinyin": "jiějie",
+      "recordings": [
+        {
+          "id": "SSB16070334",
+          "pinyin": "jie3 jie5",
+          "readings": [
+            "jiějie",
+            "jiě jie"
+          ],
+          "path": "audio/aishell3/SSB1607/SSB16070334.mp3",
+          "bytes": 8657
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 74,
+      "text": "起床",
+      "pinyin": "qǐchuáng",
+      "recordings": [
+        {
+          "id": "SSB10000208",
+          "pinyin": "qi3 chuang2",
+          "readings": [
+            "qǐchuáng",
+            "qǐ chuáng"
+          ],
+          "path": "audio/aishell3/SSB1000/SSB10000208.mp3",
+          "bytes": 9233
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 107,
+      "text": "这里",
+      "pinyin": "zhèlǐ",
+      "recordings": [
+        {
+          "id": "SSB19020109",
+          "pinyin": "zhe4 li3",
+          "readings": [
+            "zhèlǐ",
+            "zhè lǐ"
+          ],
+          "path": "audio/aishell3/SSB1902/SSB19020109.mp3",
+          "bytes": 5920
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 149,
+      "text": "三",
+      "pinyin": "sān",
+      "recordings": [
+        {
+          "id": "SSB02880042",
+          "pinyin": "san1",
+          "readings": [
+            "sān",
+            "Sān"
+          ],
+          "path": "audio/aishell3/SSB0288/SSB02880042.mp3",
+          "bytes": 7937
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 152,
+      "text": "二",
+      "pinyin": "èr",
+      "recordings": [
+        {
+          "id": "SSB00090221",
+          "pinyin": "er4",
+          "readings": [
+            "èr"
+          ],
+          "path": "audio/aishell3/SSB0009/SSB00090221.mp3",
+          "bytes": 7217
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 169,
+      "text": "电视",
+      "pinyin": "diànshì",
+      "recordings": [
+        {
+          "id": "SSB14020452",
+          "pinyin": "dian4 shi4",
+          "readings": [
+            "diànshì",
+            "diàn shì"
+          ],
+          "path": "audio/aishell3/SSB1402/SSB14020452.mp3",
+          "bytes": 9089
+        }
+      ]
+    },
+    {
+      "route": "h1",
+      "index": 176,
+      "text": "问",
+      "pinyin": "wèn",
+      "recordings": [
+        {
+          "id": "SSB02880136",
+          "pinyin": "wen4",
+          "readings": [
+            "wèn"
+          ],
+          "path": "audio/aishell3/SSB0288/SSB02880136.mp3",
+          "bytes": 7217
+        },
+        {
+          "id": "SSB02880319",
+          "pinyin": "wen4",
+          "readings": [
+            "wèn"
+          ],
+          "path": "audio/aishell3/SSB0288/SSB02880319.mp3",
+          "bytes": 7361
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 8,
+      "text": "已经",
+      "pinyin": "yǐjīng",
+      "recordings": [
+        {
+          "id": "SSB15930293",
+          "pinyin": "yi3 jing1",
+          "readings": [
+            "yǐjīng",
+            "yǐ jīng"
+          ],
+          "path": "audio/aishell3/SSB1593/SSB15930293.mp3",
+          "bytes": 8801
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 9,
+      "text": "以后",
+      "pinyin": "yǐhòu",
+      "recordings": [
+        {
+          "id": "SSB03160123",
+          "pinyin": "yi3 hou4",
+          "readings": [
+            "yǐhòu",
+            "yǐ hòu"
+          ],
+          "path": "audio/aishell3/SSB0316/SSB03160123.mp3",
+          "bytes": 8081
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 18,
+      "text": "一样",
+      "pinyin": "yíyàng",
+      "recordings": [
+        {
+          "id": "SSB06310031",
+          "pinyin": "yi2 yang4",
+          "readings": [
+            "yíyàng"
+          ],
+          "path": "audio/aishell3/SSB0631/SSB06310031.mp3",
+          "bytes": 10673
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 39,
+      "text": "一直",
+      "pinyin": "yìzhí",
+      "recordings": [
+        {
+          "id": "SSB00050098",
+          "pinyin": "yi4 zhi2",
+          "readings": [
+            "yìzhí"
+          ],
+          "path": "audio/aishell3/SSB0005/SSB00050098.mp3",
+          "bytes": 11393
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 86,
+      "text": "后来",
+      "pinyin": "hòulái",
+      "recordings": [
+        {
+          "id": "SSB10000226",
+          "pinyin": "hou4 lai2",
+          "readings": [
+            "hòulái",
+            "hòu lái"
+          ],
+          "path": "audio/aishell3/SSB1000/SSB10000226.mp3",
+          "bytes": 8369
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 96,
+      "text": "开始",
+      "pinyin": "kāishǐ",
+      "recordings": [
+        {
+          "id": "SSB06290114",
+          "pinyin": "kai1 shi3",
+          "readings": [
+            "kāishǐ",
+            "kāi shǐ"
+          ],
+          "path": "audio/aishell3/SSB0629/SSB06290114.mp3",
+          "bytes": 11825
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 115,
+      "text": "练习",
+      "pinyin": "liànxí",
+      "recordings": [
+        {
+          "id": "SSB13650123",
+          "pinyin": "lian4 xi2",
+          "readings": [
+            "liànxí",
+            "liàn xí"
+          ],
+          "path": "audio/aishell3/SSB1365/SSB13650123.mp3",
+          "bytes": 11393
+        }
+      ]
+    },
+    {
+      "route": "h2",
+      "index": 118,
+      "text": "遇到",
+      "pinyin": "yùdào",
+      "recordings": [
+        {
+          "id": "SSB06070208",
+          "pinyin": "yu4 dao4",
+          "readings": [
+            "yùdào",
+            "yù dào"
+          ],
+          "path": "audio/aishell3/SSB0607/SSB06070208.mp3",
+          "bytes": 8801
+        },
+        {
+          "id": "SSB01330161",
+          "pinyin": "yu4 dao4",
+          "readings": [
+            "yùdào",
+            "yù dào"
+          ],
+          "path": "audio/aishell3/SSB0133/SSB01330161.mp3",
+          "bytes": 9665
+        }
+      ]
+    }
+  ]
+}
