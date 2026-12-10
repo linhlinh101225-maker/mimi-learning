@@ -1,0 +1,2573 @@
+{
+  "schema": 1,
+  "status": "proposed; blocked pending real review and private custody; no generation trigger",
+  "baseline": {
+    "total": 988,
+    "preview": 231,
+    "uniqueFiles": 220,
+    "commercialApproved": 0
+  },
+  "goal": {
+    "preview": 494,
+    "additionalDistinctTargets": 263,
+    "percent": 50
+  },
+  "priorityQuotas": {
+    "office": 120,
+    "h1": 75,
+    "h2": 68
+  },
+  "reserveQuotas": {
+    "office": 30,
+    "h1": 16,
+    "h2": 14
+  },
+  "existingScreenedDistinct": 21,
+  "existingScreenedStillMissing": 21,
+  "existingScreenedAlreadyCovered": [],
+  "primaryTargets": [
+    {
+      "id": "office-005-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我明白了。",
+      "pinyin": "Wǒ míngbai le.",
+      "existingCandidate": true
+    },
+    {
+      "id": "office-006-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我马上处理。",
+      "pinyin": "Wǒ mǎshàng chǔlǐ.",
+      "existingCandidate": true
+    },
+    {
+      "id": "office-004-example",
+      "route": "office",
+      "kind": "example",
+      "text": "经理，再见！",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "office-005-example",
+      "route": "office",
+      "kind": "example",
+      "text": "好的，我明白了。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "office-006-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这个问题我马上处理。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "office-007-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这次活动有什么要求？",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "unit-office-001",
+      "route": "office",
+      "kind": "unit",
+      "text": "早上好。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "unit-office-004",
+      "route": "office",
+      "kind": "unit",
+      "text": "请您再说一遍。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "office-001-word",
+      "route": "office",
+      "kind": "word",
+      "text": "您好。",
+      "pinyin": "Nín hǎo.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-001-example",
+      "route": "office",
+      "kind": "example",
+      "text": "陈经理，您好。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-002",
+      "route": "office",
+      "kind": "unit",
+      "text": "我明白了。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-002-word",
+      "route": "office",
+      "kind": "word",
+      "text": "早上好。",
+      "pinyin": "Zǎoshang hǎo.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-002-example",
+      "route": "office",
+      "kind": "example",
+      "text": "大家早上好。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-003",
+      "route": "office",
+      "kind": "unit",
+      "text": "我正在处理。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-003-word",
+      "route": "office",
+      "kind": "word",
+      "text": "谢谢您。",
+      "pinyin": "Xièxie nín.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-003-example",
+      "route": "office",
+      "kind": "example",
+      "text": "谢谢您的帮助。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-005",
+      "route": "office",
+      "kind": "unit",
+      "text": "会议几点开始？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-007-word",
+      "route": "office",
+      "kind": "word",
+      "text": "请问有什么要求？",
+      "pinyin": "Qǐngwèn yǒu shénme yāoqiú?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-008-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我正在处理这个问题。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-006",
+      "route": "office",
+      "kind": "unit",
+      "text": "您收到了吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-008-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我正在处理。",
+      "pinyin": "Wǒ zhèngzài chǔlǐ.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-009-example",
+      "route": "office",
+      "kind": "example",
+      "text": "今天的任务已经完成了。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-007",
+      "route": "office",
+      "kind": "unit",
+      "text": "我会在周五前完成。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-009-word",
+      "route": "office",
+      "kind": "word",
+      "text": "已经完成了。",
+      "pinyin": "Yǐjīng wánchéng le.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-010-example",
+      "route": "office",
+      "kind": "example",
+      "text": "测试还需要一点时间。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-008",
+      "route": "office",
+      "kind": "unit",
+      "text": "原因还不清楚。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-010-word",
+      "route": "office",
+      "kind": "word",
+      "text": "还需要一点时间。",
+      "pinyin": "Hái xūyào yìdiǎn shíjiān.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-011-example",
+      "route": "office",
+      "kind": "example",
+      "text": "不好意思，请您再说一遍。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-009",
+      "route": "office",
+      "kind": "unit",
+      "text": "我建议先测试。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-011-word",
+      "route": "office",
+      "kind": "word",
+      "text": "请您再说一遍。",
+      "pinyin": "Qǐng nín zài shuō yí biàn.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-012-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我这样理解对吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-010",
+      "route": "office",
+      "kind": "unit",
+      "text": "您能帮我看一下吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-012-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我的理解对吗？",
+      "pinyin": "Wǒ de lǐjiě duì ma?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-013-example",
+      "route": "office",
+      "kind": "example",
+      "text": "请您确认一下这个方案。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-011",
+      "route": "office",
+      "kind": "unit",
+      "text": "两个表里的数字不一致。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-013-word",
+      "route": "office",
+      "kind": "word",
+      "text": "请您确认一下。",
+      "pinyin": "Qǐng nín quèrèn yíxià.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-014-example",
+      "route": "office",
+      "kind": "example",
+      "text": "您明天什么时候方便？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-012",
+      "route": "office",
+      "kind": "unit",
+      "text": "哪项任务最紧急？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-014-word",
+      "route": "office",
+      "kind": "word",
+      "text": "您什么时候方便？",
+      "pinyin": "Nín shénme shíhou fāngbiàn?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-015-example",
+      "route": "office",
+      "kind": "example",
+      "text": "下午的会议几点开始？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-013",
+      "route": "office",
+      "kind": "unit",
+      "text": "我会根据您的意见修改。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-015-word",
+      "route": "office",
+      "kind": "word",
+      "text": "会议几点开始？",
+      "pinyin": "Huìyì jǐ diǎn kāishǐ?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-016-example",
+      "route": "office",
+      "kind": "example",
+      "text": "好的，我会准时参加。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-014",
+      "route": "office",
+      "kind": "unit",
+      "text": "测试部分由我负责。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-016-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我会准时参加。",
+      "pinyin": "Wǒ huì zhǔnshí cānjiā.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-017-example",
+      "route": "office",
+      "kind": "example",
+      "text": "文件已发，请查收附件。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-015",
+      "route": "office",
+      "kind": "unit",
+      "text": "我想明天请一天假。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-017-word",
+      "route": "office",
+      "kind": "word",
+      "text": "请查收附件。",
+      "pinyin": "Qǐng cháshōu fùjiàn.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-018-example",
+      "route": "office",
+      "kind": "example",
+      "text": "报告我已经发给您了。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-016",
+      "route": "office",
+      "kind": "unit",
+      "text": "我们怎么分工？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-018-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我已经发给您了。",
+      "pinyin": "Wǒ yǐjīng fā gěi nín le.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-019-example",
+      "route": "office",
+      "kind": "example",
+      "text": "文件您收到了吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-017",
+      "route": "office",
+      "kind": "unit",
+      "text": "请以最新版本为准。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-019-word",
+      "route": "office",
+      "kind": "word",
+      "text": "您收到了吗？",
+      "pinyin": "Nín shōudào le ma?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-020-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这个任务什么时候需要完成？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-018",
+      "route": "office",
+      "kind": "unit",
+      "text": "批准后再执行。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-020-word",
+      "route": "office",
+      "kind": "word",
+      "text": "什么时候需要完成？",
+      "pinyin": "Shénme shíhou xūyào wánchéng?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-021-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我会在周五前完成报告。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-019",
+      "route": "office",
+      "kind": "unit",
+      "text": "修复后需要复测。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-021-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我会在周五前完成。",
+      "pinyin": "Wǒ huì zài zhōuwǔ qián wánchéng.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-022-example",
+      "route": "office",
+      "kind": "example",
+      "text": "可以延后一天提交吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-020",
+      "route": "office",
+      "kind": "unit",
+      "text": "我先记录您的要求，再确认。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-022-word",
+      "route": "office",
+      "kind": "word",
+      "text": "可以延后一天吗？",
+      "pinyin": "Kěyǐ yánhòu yì tiān ma?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-023-example",
+      "route": "office",
+      "kind": "example",
+      "text": "测试时我发现了一个问题。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-021",
+      "route": "office",
+      "kind": "unit",
+      "text": "进度比预计慢。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-023-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我发现了一个问题。",
+      "pinyin": "Wǒ fāxiàn le yí ge wèntí.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-024-example",
+      "route": "office",
+      "kind": "example",
+      "text": "目前原因还不清楚。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-022",
+      "route": "office",
+      "kind": "unit",
+      "text": "我会整理会议纪要。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-024-word",
+      "route": "office",
+      "kind": "word",
+      "text": "原因还不清楚。",
+      "pinyin": "Yuányīn hái bù qīngchu.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-025-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我会继续调查这个问题。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-023",
+      "route": "office",
+      "kind": "unit",
+      "text": "还缺哪些信息？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-025-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我会继续调查。",
+      "pinyin": "Wǒ huì jìxù diàochá.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-026-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我建议先测试新功能。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-024",
+      "route": "office",
+      "kind": "unit",
+      "text": "这个需求不在本次范围内。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-026-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我建议先测试。",
+      "pinyin": "Wǒ jiànyì xiān cèshì.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-027-example",
+      "route": "office",
+      "kind": "example",
+      "text": "先测试，这样可以减少风险。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-025",
+      "route": "office",
+      "kind": "unit",
+      "text": "请问有新进展吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-027-word",
+      "route": "office",
+      "kind": "word",
+      "text": "这样可以减少风险。",
+      "pinyin": "Zhèyàng kěyǐ jiǎnshǎo fēngxiǎn.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-028-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这个方案您觉得怎么样？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-026",
+      "route": "office",
+      "kind": "unit",
+      "text": "周三下午三点可以吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-028-word",
+      "route": "office",
+      "kind": "word",
+      "text": "您觉得怎么样？",
+      "pinyin": "Nín juéde zěnmeyàng?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-029-example",
+      "route": "office",
+      "kind": "example",
+      "text": "您能帮我看一下吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-027",
+      "route": "office",
+      "kind": "unit",
+      "text": "请提供错误截图和设备信息。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-029-word",
+      "route": "office",
+      "kind": "word",
+      "text": "您能帮我一下吗？",
+      "pinyin": "Nín néng bāng wǒ yíxià ma?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-030-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这个任务我需要您的帮助。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-028",
+      "route": "office",
+      "kind": "unit",
+      "text": "这项还没有达标。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-030-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我需要您的帮助。",
+      "pinyin": "Wǒ xūyào nín de bāngzhù.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-031-example",
+      "route": "office",
+      "kind": "example",
+      "text": "麻烦您了，谢谢。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-029",
+      "route": "office",
+      "kind": "unit",
+      "text": "这个方案超出预算。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-031-word",
+      "route": "office",
+      "kind": "word",
+      "text": "麻烦您了。",
+      "pinyin": "Máfan nín le.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-032-example",
+      "route": "office",
+      "kind": "example",
+      "text": "请核对一下今天的数据。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-030",
+      "route": "office",
+      "kind": "unit",
+      "text": "未经允许请不要转发这份文件。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-032-word",
+      "route": "office",
+      "kind": "word",
+      "text": "请核对一下数据。",
+      "pinyin": "Qǐng héduì yíxià shùjù.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-033-example",
+      "route": "office",
+      "kind": "example",
+      "text": "两个表里的数字不一致。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-031",
+      "route": "office",
+      "kind": "unit",
+      "text": "按这个方案执行。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-033-word",
+      "route": "office",
+      "kind": "word",
+      "text": "这个数字不一致。",
+      "pinyin": "Zhège shùzì bù yízhì.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-034-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我再检查一遍，确认后回复您。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-032",
+      "route": "office",
+      "kind": "unit",
+      "text": "我主要负责产品运营。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-034-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我再检查一遍。",
+      "pinyin": "Wǒ zài jiǎnchá yí biàn.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-035-example",
+      "route": "office",
+      "kind": "example",
+      "text": "请问哪项任务最紧急？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-033",
+      "route": "office",
+      "kind": "unit",
+      "text": "您现在方便聊几分钟吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-035-word",
+      "route": "office",
+      "kind": "word",
+      "text": "哪项任务最紧急？",
+      "pinyin": "Nǎ xiàng rènwu zuì jǐnjí?",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-036-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我先处理这个问题。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-034",
+      "route": "office",
+      "kind": "unit",
+      "text": "如果无法按时完成，请提前告知。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-036-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我先处理这个。",
+      "pinyin": "Wǒ xiān chǔlǐ zhège.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-037-example",
+      "route": "office",
+      "kind": "example",
+      "text": "其他任务我稍后处理。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-035",
+      "route": "office",
+      "kind": "unit",
+      "text": "请说明具体改进点。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-037-word",
+      "route": "office",
+      "kind": "word",
+      "text": "其他任务稍后处理。",
+      "pinyin": "Qítā rènwu shāohòu chǔlǐ.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-038-example",
+      "route": "office",
+      "kind": "example",
+      "text": "谢谢您的建议，我会认真考虑。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-036",
+      "route": "office",
+      "kind": "unit",
+      "text": "您更倾向哪个方案？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-038-word",
+      "route": "office",
+      "kind": "word",
+      "text": "谢谢您的建议。",
+      "pinyin": "Xièxie nín de jiànyì.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-039-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我会根据您的意见修改方案。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-037",
+      "route": "office",
+      "kind": "unit",
+      "text": "我们会核实情况。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-039-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我会根据意见修改。",
+      "pinyin": "Wǒ huì gēnjù yìjiàn xiūgǎi.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-040-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我修改后再发给您。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-038",
+      "route": "office",
+      "kind": "unit",
+      "text": "剩余事项将在下周处理。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-040-word",
+      "route": "office",
+      "kind": "word",
+      "text": "修改后再发给您。",
+      "pinyin": "Xiūgǎi hòu zài fā gěi nín.",
+      "existingCandidate": false
+    },
+    {
+      "id": "office-041-example",
+      "route": "office",
+      "kind": "example",
+      "text": "请查看今天的交接记录。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-office-039",
+      "route": "office",
+      "kind": "unit",
+      "text": "我负责跟进执行情况。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "office-041-word",
+      "route": "office",
+      "kind": "word",
+      "text": "请查看交接记录。",
+      "pinyin": "Qǐng chákàn jiāojiē jìlù.",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-022-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "名字",
+      "pinyin": "míngzi",
+      "existingCandidate": true
+    },
+    {
+      "id": "h1-026-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "哪儿",
+      "pinyin": "nǎr",
+      "existingCandidate": true
+    },
+    {
+      "id": "h1-004-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "不，是爸爸。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "h1-009-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我是学生。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "h1-010-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "他是我爸爸。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "h1-003-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "是妈妈吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-001",
+      "route": "h1",
+      "kind": "unit",
+      "text": "吗",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-003-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "吗",
+      "pinyin": "ma",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-005-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "八个苹果。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-003",
+      "route": "h1",
+      "kind": "unit",
+      "text": "她",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-004-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "不",
+      "pinyin": "bù",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-007-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我很好。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-005",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我明天上班。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-007-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "好",
+      "pinyin": "hǎo",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-008-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "谢谢你。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-007",
+      "route": "h1",
+      "kind": "unit",
+      "text": "你叫什么名字？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-011-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "她",
+      "pinyin": "tā",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-011-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "她是我妈妈。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-009",
+      "route": "h1",
+      "kind": "unit",
+      "text": "这本书多少钱？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-012-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "水",
+      "pinyin": "shuǐ",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-012-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我喝水。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-010",
+      "route": "h1",
+      "kind": "unit",
+      "text": "今天星期几？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-020-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "个",
+      "pinyin": "gè",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-013-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我要一杯茶。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-011",
+      "route": "h1",
+      "kind": "unit",
+      "text": "七点半",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-025-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "家",
+      "pinyin": "jiā",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-014-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我吃米饭。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-013",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我六点下班。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-027-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "买",
+      "pinyin": "mǎi",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-015-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "今天我上班。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-015",
+      "route": "h1",
+      "kind": "unit",
+      "text": "坐",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-029-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "多少",
+      "pinyin": "duōshao",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-016-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "明天见！",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-016",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我也没有车。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-034-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "半",
+      "pinyin": "bàn",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-017-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我现在有空。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-017",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我喜欢听音乐。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-036-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "学生",
+      "pinyin": "xuésheng",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-018-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我有一本书。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-018",
+      "route": "h1",
+      "kind": "unit",
+      "text": "白色的杯子",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-047-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "坐",
+      "pinyin": "zuò",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-019-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我买了两个苹果。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-019",
+      "route": "h1",
+      "kind": "unit",
+      "text": "今天下雨。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-051-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "喜欢",
+      "pinyin": "xǐhuan",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-020-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "三个人。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-020",
+      "route": "h1",
+      "kind": "unit",
+      "text": "这是我的书。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-052-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "看",
+      "pinyin": "kàn",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-021-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我叫小林。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-022",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我二十岁。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-055-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "白色",
+      "pinyin": "báisè",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-022-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "你的名字是什么？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-023",
+      "route": "h1",
+      "kind": "unit",
+      "text": "二十一",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-056-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "黑色",
+      "pinyin": "hēisè",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-023-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "你想吃什么？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-024",
+      "route": "h1",
+      "kind": "unit",
+      "text": "五月十二号",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-064-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "姐姐",
+      "pinyin": "jiějie",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-024-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我在家。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-025",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我七点吃早饭。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-066-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "岁",
+      "pinyin": "suì",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-025-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "他在家。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-026",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我十点睡觉。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-067-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "几",
+      "pinyin": "jǐ",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-026-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "你在哪儿？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-027",
+      "route": "h1",
+      "kind": "unit",
+      "text": "妈妈在厨房。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-070-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "二十",
+      "pinyin": "èrshí",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-027-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我想买书。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-028",
+      "route": "h1",
+      "kind": "unit",
+      "text": "这里有一把椅子。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-071-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "百",
+      "pinyin": "bǎi",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-028-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我没有钱。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-029",
+      "route": "h1",
+      "kind": "unit",
+      "text": "一双鞋",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-073-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "号",
+      "pinyin": "hào",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-029-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "这个多少钱？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h1-030",
+      "route": "h1",
+      "kind": "unit",
+      "text": "两根香蕉",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-077-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "早上",
+      "pinyin": "zǎoshang",
+      "existingCandidate": false
+    },
+    {
+      "id": "h1-030-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "今天星期几？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-016-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "舒服",
+      "pinyin": "shūfu",
+      "existingCandidate": true
+    },
+    {
+      "id": "h2-025-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "从来",
+      "pinyin": "cónglái",
+      "existingCandidate": true
+    },
+    {
+      "id": "h2-002-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "请写姓名。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "h2-003-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我来介绍一下。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "h2-004-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我自己来。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "h2-005-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我们八点出发。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "unit-h2-003",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我已经准备好了。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "unit-h2-005",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我不太舒服。",
+      "pinyin": null,
+      "existingCandidate": true
+    },
+    {
+      "id": "h2-001-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我姓李。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-001",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我姓李。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-001-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "姓",
+      "pinyin": "xìng",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-006-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我们下午到达北京。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-004",
+      "route": "h2",
+      "kind": "unit",
+      "text": "这个太贵了。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-014-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "休息",
+      "pinyin": "xiūxi",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-007-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "附近有一家饭店。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-006",
+      "route": "h2",
+      "kind": "unit",
+      "text": "今天比昨天热。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-017-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "比",
+      "pinyin": "bǐ",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-008-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我准备明天出门。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-008",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我没去过北京。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-018-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "更",
+      "pinyin": "gèng",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-009-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "他已经回家了。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-009",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我们改一下时间吧。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-024-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "过",
+      "pinyin": "guo",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-010-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "下班以后我们见面。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-010",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我可以进来吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-027-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "约",
+      "pinyin": "yuē",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-011-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "这件衣服很便宜。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-011",
+      "route": "h2",
+      "kind": "unit",
+      "text": "有时候我走路上班。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-030-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "会",
+      "pinyin": "huì",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-012-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "这个太贵了。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-012",
+      "route": "h2",
+      "kind": "unit",
+      "text": "门开着。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-033-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "有时候",
+      "pinyin": "yǒu shíhou",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-013-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "这家店比较便宜。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-013",
+      "route": "h2",
+      "kind": "unit",
+      "text": "商店在右边。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-036-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "着",
+      "pinyin": "zhe",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-014-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "你先休息一下。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-014",
+      "route": "h2",
+      "kind": "unit",
+      "text": "请给我一份菜单。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-038-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "左边",
+      "pinyin": "zuǒbian",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-015-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我每天运动。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-015",
+      "route": "h2",
+      "kind": "unit",
+      "text": "别担心。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-039-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "右边",
+      "pinyin": "yòubian",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-016-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我今天不太舒服。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-016",
+      "route": "h2",
+      "kind": "unit",
+      "text": "还有单人间吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-047-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "预订",
+      "pinyin": "yùdìng",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-017-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "今天比昨天冷。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-017",
+      "route": "h2",
+      "kind": "unit",
+      "text": "这张票可以改签吗？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-048-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "单人间",
+      "pinyin": "dānrénjiān",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-018-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "这件更好。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-018",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我打算明天去看朋友。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-049-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "入住",
+      "pinyin": "rùzhù",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-019-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "这两本书一样大。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-019",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我看完这本书了。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-050-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "车票",
+      "pinyin": "chēpiào",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-020-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "因为下雨，我没去。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-020",
+      "route": "h2",
+      "kind": "unit",
+      "text": "就",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-051-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "往返",
+      "pinyin": "wǎngfǎn",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-021-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我很累，所以想休息。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-021",
+      "route": "h2",
+      "kind": "unit",
+      "text": "你的电话号码是多少？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-052-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "改签",
+      "pinyin": "gǎiqiān",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-022-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我想去，但是没有时间。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-022",
+      "route": "h2",
+      "kind": "unit",
+      "text": "你喝茶还是咖啡？",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-056-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "完",
+      "pinyin": "wán",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-023-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我以前住在上海。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-024",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我有点儿累。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-060-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "就",
+      "pinyin": "jiù",
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-024-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我去过北京。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "unit-h2-025",
+      "route": "h2",
+      "kind": "unit",
+      "text": "可惜我今天没时间。",
+      "pinyin": null,
+      "existingCandidate": false
+    },
+    {
+      "id": "h2-066-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "还是",
+      "pinyin": "háishi",
+      "existingCandidate": false
+    }
+  ],
+  "reserveTargets": [
+    {
+      "id": "office-042-word",
+      "route": "office",
+      "kind": "word",
+      "text": "这个部分由我负责。",
+      "pinyin": "Zhège bùfen yóu wǒ fùzé."
+    },
+    {
+      "id": "office-042-example",
+      "route": "office",
+      "kind": "example",
+      "text": "测试部分由我负责。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-office-040",
+      "route": "office",
+      "kind": "unit",
+      "text": "请您确认是否进入下一阶段。",
+      "pinyin": null
+    },
+    {
+      "id": "office-043-word",
+      "route": "office",
+      "kind": "word",
+      "text": "还有两项任务未完成。",
+      "pinyin": "Hái yǒu liǎng xiàng rènwu wèi wánchéng."
+    },
+    {
+      "id": "office-043-example",
+      "route": "office",
+      "kind": "example",
+      "text": "还有两项任务未完成，需要继续跟进。",
+      "pinyin": null
+    },
+    {
+      "id": "office-044-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我想请一天假。",
+      "pinyin": "Wǒ xiǎng qǐng yì tiān jià."
+    },
+    {
+      "id": "office-044-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我想明天请一天假。",
+      "pinyin": null
+    },
+    {
+      "id": "office-045-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我今天身体不舒服。",
+      "pinyin": "Wǒ jīntiān shēntǐ bù shūfu."
+    },
+    {
+      "id": "office-045-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我今天身体不舒服，想请假。",
+      "pinyin": null
+    },
+    {
+      "id": "office-046-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我会提前安排好工作。",
+      "pinyin": "Wǒ huì tíqián ānpái hǎo gōngzuò."
+    },
+    {
+      "id": "office-046-example",
+      "route": "office",
+      "kind": "example",
+      "text": "请假前我会提前安排好工作。",
+      "pinyin": null
+    },
+    {
+      "id": "office-047-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我们怎么分工？",
+      "pinyin": "Wǒmen zěnme fēngōng?"
+    },
+    {
+      "id": "office-047-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这次项目我们怎么分工？",
+      "pinyin": null
+    },
+    {
+      "id": "office-048-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我负责这一部分。",
+      "pinyin": "Wǒ fùzé zhè yí bùfen."
+    },
+    {
+      "id": "office-048-example",
+      "route": "office",
+      "kind": "example",
+      "text": "我负责这一部分的测试。",
+      "pinyin": null
+    },
+    {
+      "id": "office-049-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我们一起跟进。",
+      "pinyin": "Wǒmen yìqǐ gēnjìn."
+    },
+    {
+      "id": "office-049-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这个问题我们一起跟进。",
+      "pinyin": null
+    },
+    {
+      "id": "office-050-word",
+      "route": "office",
+      "kind": "word",
+      "text": "计划有调整。",
+      "pinyin": "Jìhuà yǒu tiáozhěng."
+    },
+    {
+      "id": "office-050-example",
+      "route": "office",
+      "kind": "example",
+      "text": "今天的工作计划有调整。",
+      "pinyin": null
+    },
+    {
+      "id": "office-051-word",
+      "route": "office",
+      "kind": "word",
+      "text": "请以最新版本为准。",
+      "pinyin": "Qǐng yǐ zuìxīn bǎnběn wéi zhǔn."
+    },
+    {
+      "id": "office-051-example",
+      "route": "office",
+      "kind": "example",
+      "text": "请以最新版本的文件为准。",
+      "pinyin": null
+    },
+    {
+      "id": "office-052-word",
+      "route": "office",
+      "kind": "word",
+      "text": "我会及时通知大家。",
+      "pinyin": "Wǒ huì jíshí tōngzhī dàjiā."
+    },
+    {
+      "id": "office-052-example",
+      "route": "office",
+      "kind": "example",
+      "text": "有新消息我会及时通知大家。",
+      "pinyin": null
+    },
+    {
+      "id": "office-053-word",
+      "route": "office",
+      "kind": "word",
+      "text": "这个方案需要审批。",
+      "pinyin": "Zhège fāng'àn xūyào shěnpī."
+    },
+    {
+      "id": "office-053-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这个方案需要经理审批。",
+      "pinyin": null
+    },
+    {
+      "id": "office-054-word",
+      "route": "office",
+      "kind": "word",
+      "text": "已经批准了吗？",
+      "pinyin": "Yǐjīng pīzhǔn le ma?"
+    },
+    {
+      "id": "office-054-example",
+      "route": "office",
+      "kind": "example",
+      "text": "新的预算已经批准了吗？",
+      "pinyin": null
+    },
+    {
+      "id": "office-055-word",
+      "route": "office",
+      "kind": "word",
+      "text": "批准后再执行。",
+      "pinyin": "Pīzhǔn hòu zài zhíxíng."
+    },
+    {
+      "id": "office-055-example",
+      "route": "office",
+      "kind": "example",
+      "text": "这个方案批准后再执行。",
+      "pinyin": null
+    },
+    {
+      "id": "office-056-word",
+      "route": "office",
+      "kind": "word",
+      "text": "测试还在进行中。",
+      "pinyin": "Cèshì hái zài jìnxíng zhōng."
+    },
+    {
+      "id": "h1-031-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "星期一我上班。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h1-031",
+      "route": "h1",
+      "kind": "unit",
+      "text": "请给我一杯牛奶。",
+      "pinyin": null
+    },
+    {
+      "id": "h1-078-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "晚上",
+      "pinyin": "wǎnshang"
+    },
+    {
+      "id": "h1-032-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "星期天我在家。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h1-032",
+      "route": "h1",
+      "kind": "unit",
+      "text": "我头疼。",
+      "pinyin": null
+    },
+    {
+      "id": "h1-087-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "衣服",
+      "pinyin": "yīfu"
+    },
+    {
+      "id": "h1-033-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "现在三点。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h1-033",
+      "route": "h1",
+      "kind": "unit",
+      "text": "请关灯。",
+      "pinyin": null
+    },
+    {
+      "id": "h1-097-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "眼睛",
+      "pinyin": "yǎnjing"
+    },
+    {
+      "id": "h1-034-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我七点半起床。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h1-034",
+      "route": "h1",
+      "kind": "unit",
+      "text": "这个字怎么写？",
+      "pinyin": null
+    },
+    {
+      "id": "h1-102-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "谁",
+      "pinyin": "shéi"
+    },
+    {
+      "id": "h1-035-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "请等五分钟。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h1-036",
+      "route": "h1",
+      "kind": "unit",
+      "text": "书在包里面。",
+      "pinyin": null
+    },
+    {
+      "id": "h1-105-word",
+      "route": "h1",
+      "kind": "word",
+      "text": "请",
+      "pinyin": "qǐng"
+    },
+    {
+      "id": "h1-036-example",
+      "route": "h1",
+      "kind": "example",
+      "text": "我姐姐是学生。",
+      "pinyin": null
+    },
+    {
+      "id": "h2-025-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我从来没去过那里。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h2-026",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我找到手机了。",
+      "pinyin": null
+    },
+    {
+      "id": "h2-072-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "有点儿",
+      "pinyin": "yǒudiǎnr"
+    },
+    {
+      "id": "h2-026-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我们明天见面吧。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h2-027",
+      "route": "h2",
+      "kind": "unit",
+      "text": "请告诉我你的地址。",
+      "pinyin": null
+    },
+    {
+      "id": "h2-079-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "找到",
+      "pinyin": "zhǎodào"
+    },
+    {
+      "id": "h2-027-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我约了一个朋友。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h2-028",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我想换一件大的。",
+      "pinyin": null
+    },
+    {
+      "id": "h2-080-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "快递",
+      "pinyin": "kuàidì"
+    },
+    {
+      "id": "h2-028-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我们改一下时间吧。",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h2-029",
+      "route": "h2",
+      "kind": "unit",
+      "text": "我习惯早起。",
+      "pinyin": null
+    },
+    {
+      "id": "h2-082-word",
+      "route": "h2",
+      "kind": "word",
+      "text": "签收",
+      "pinyin": "qiānshōu"
+    },
+    {
+      "id": "h2-029-example",
+      "route": "h2",
+      "kind": "example",
+      "text": "我可以进来吗？",
+      "pinyin": null
+    },
+    {
+      "id": "unit-h2-030",
+      "route": "h2",
+      "kind": "unit",
+      "text": "一边喝茶一边聊天。",
+      "pinyin": null
+    }
+  ],
+  "controls": {
+    "noCurriculumChange": true,
+    "noGateBChange": true,
+    "noAutomaticPublication": true,
+    "noMandatoryPaidServices": true,
+    "noReferenceVoice": true,
+    "requireIndependentPerClip": true,
+    "requireAuthorizedRightsReview": true,
+    "requireSeparateProducerReleaseAuthorization": true
+  },
+  "sourceRuns": [
+    48543860793,
+    48574493981,
+    48576664037,
+    48577139234
+  ],
+  "note": "Target quotas are a proposed planning allocation, not approval or forecast. All IDs remain unapproved; missing Pinyin requires contextual reading confirmed by qualified reviewer. Reserve 60 is not guaranteed sufficient."
+}
