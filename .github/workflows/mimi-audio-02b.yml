@@ -48,13 +48,18 @@ jobs:
         run: |
           set -eu
           MODEL="$(dirname "$(find "$RUNNER_TEMP/mimi-model" -name model.int8.onnx -type f)")"
-          python tools/generate_hsk_audio.py --model "$MODEL" --targets audio/production-targets.json --out "$RUNNER_TEMP/mimi-candidates" --limit 6
+          GEN_STATUS=0
+          python tools/generate_hsk_audio.py --model "$MODEL" --targets audio/production-targets.json --out "$RUNNER_TEMP/mimi-candidates" --limit 6 || GEN_STATUS=$?
           python - <<'PY'
           import os, pathlib, json, subprocess, hashlib
           root=pathlib.Path(os.environ["RUNNER_TEMP"])/"mimi-candidates"
           r=json.loads((root/"candidate-report.json").read_text())
           assert len(r["records"])==12
+          passed=0
           for a in r["records"]:
+              if a["status"]!="candidate":
+                  print("FAILED CANDIDATE",a["id"],a["voice"],a.get("error"))
+                  continue
               p=root/a["file"]
               assert a["status"]=="candidate" and not a["reviewed"] and not a["rightsCleared"]
               assert hashlib.sha256(p.read_bytes()).hexdigest()==a["sha256"]
@@ -62,9 +67,12 @@ jobs:
               assert any(s["codec_name"]=="mp3" for s in probe["streams"])
               assert float(probe["format"]["duration"])>0.08
               subprocess.run(["ffmpeg","-v","error","-i",str(p),"-f","null","-"],check=True)
+              passed+=1
               print("CANDIDATE",a["id"],a["voice"],p.stat().st_size,"bytes",round(float(probe["format"]["duration"]),3),"s",a["sha256"])
-          print("TECHNICAL SMOKE PASS: 12 real MP3 candidates; NOT reviewed, NOT released.")
+          print("TECHNICAL SMOKE RESULT:",passed,"of 12 real MP3 candidates verified; NOT reviewed, NOT released.")
+          assert passed==12
           PY
+          test "$GEN_STATUS" = 0
       - name: Remove unreleased candidates
         if: always()
         run: |
