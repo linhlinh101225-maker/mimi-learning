@@ -13,3 +13,8 @@ Four AISHELL-3 recordings added for four example sentences and three correct-ans
 ## 02G.4 phrase additions
 
 Ten additional curriculum targets matched complete Shtooka / Yue Tan phrases, ignoring only terminal full stop or exclamation punctuation. Two new files (再见 and 没关系) and eight exact previously screened file reuses. Original bytes unchanged and source attribution under CC BY-SA 3.0 US retained. Both ASR systems matched all ten phrases, no technical flags, no independent tone or sentence prosody certification. Private QC SHA256 a6ded1d5308a5cd1064dac7b64fe8a877dd8a8f9759c69ac284c50a588006beb; acquisition run 48496580028. Total 198 unique MP3 files for 208 curriculum targets, commercial release unchanged.
+
+
+## 02G autonomous exact-answer reuse
+
+Added one learning-preview target, unit-h1-004 (喝), using existing h1-157-word recording (hē, Yue Tan / Shtooka, CC BY-SA 3.0 US), identical source bytes and exact standalone answer. The original dual-ASR and lexical evidence is inherited, not a new independent listening review. No new MP3, no commercial approval, no changes to curriculum or playback. Total: 198 distinct MP3 files for 209 of 988 targets. 779 targets remain uncovered.
