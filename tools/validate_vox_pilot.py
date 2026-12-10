@@ -13,7 +13,9 @@ def main():
     p=argparse.ArgumentParser()
     for n in ("candidates","paraformer","sensevoice"):
         p.add_argument("--"+n, type=pathlib.Path, required=True)
+    p.add_argument("--expected-count",type=int,default=8)
     a=p.parse_args()
+    assert 1<=a.expected_count<=48
     for root,model_hash,tokens_hash in [
         (a.paraformer,"3ef6c19369b912f7caf3cef8e545c5ccd1a33d9d7ec792a46668dc41c4b229ec","4b2d964e18b9cf139b473003b6698fb2ed9a2a5ec55b93daa677b28f578897aa"),
         (a.sensevoice,"c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51","f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc")]:
@@ -24,7 +26,7 @@ def main():
         "sensevoice":sherpa_onnx.OfflineRecognizer.from_sense_voice(model=str(a.sensevoice/"model.int8.onnx"),tokens=str(a.sensevoice/"tokens.txt"),num_threads=2,language="zh",use_itn=False,debug=False)}
     manifest=json.loads((a.candidates/"manifest.json").read_text())
     targets={t["id"]:t for t in json.loads(pathlib.Path("audio/qa-02g1-all-targets.json").read_text())["targets"]}
-    assert manifest["stage"]=="candidate-only" and len(manifest["records"])==8
+    assert manifest["stage"]=="candidate-only" and len(manifest["records"])==a.expected_count
     rows=[]
     for r in manifest["records"]:
         t=targets[r["id"]]; f=a.candidates/r["file"]
@@ -45,7 +47,7 @@ def main():
         votes=sum(norm(v)==norm(t["text"]) for v in outputs.values())
         row={"id":t["id"],"text":t["text"],"pinyin":t["pinyin"],"sha256":r["sha256"],"seconds":round(len(x)/16000,3),"rmsDbfs":round(rms,2),"peak":peak,"technicalPassed":technical,"asr":outputs,"exactVotes":votes,"screenPassed":technical and votes==2,"toneCertified":False,"independentReview":False,"commercialApproved":False}
         rows.append(row);print("VOX_QC",json.dumps(row,ensure_ascii=False),flush=True)
-    assert len({r["id"] for r in rows})==8
+    assert len({r["id"] for r in rows})==a.expected_count
     summary={"total":len(rows),"technicalPassed":sum(r["technicalPassed"] for r in rows),"dualAsrExact":sum(r["exactVotes"]==2 for r in rows),"screenPassed":sum(r["screenPassed"] for r in rows),"released":0}
     (a.candidates/"pilot-qc.json").write_text(json.dumps({"stage":"diagnostic-only","summary":summary,"records":rows},ensure_ascii=False,indent=2))
     print("VOX_QC_SUMMARY",json.dumps(summary),flush=True)
