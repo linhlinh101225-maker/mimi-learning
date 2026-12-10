@@ -28,3 +28,5 @@ jobs:
           gzip -n -c "$RUNNER_TEMP/cedict.txt" > "$RUNNER_TEMP/cedict.gz"
       - name: Compare 303 words and screen 303 examples
         run: python tools/validate_hsk_lexical_02e.py --cedict "$RUNNER_TEMP/cedict.gz"
+      - name: Compare contextual sentence readings
+        run: python tools/validate_hsk_sentence_02e.py --cedict "$RUNNER_TEMP/cedict.gz"
