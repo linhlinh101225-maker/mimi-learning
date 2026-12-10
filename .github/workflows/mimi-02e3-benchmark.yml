@@ -1,0 +1,53 @@
+name: MIMI 02E.3 independent VITS benchmark
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02e3-benchmark.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned CPU runtime
+        run: python -m pip install sherpa-onnx==1.12.26 numpy==1.26.4 soundfile==0.13.1
+      - name: Fetch official independent model
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/vits-model"
+          curl --fail --location --retry 2 --max-time 240 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-icefall-zh-aishell3.tar.bz2 -o "$RUNNER_TEMP/vits-model/package.tar.bz2"
+          sha256sum "$RUNNER_TEMP/vits-model/package.tar.bz2"
+          tar -xjf "$RUNNER_TEMP/vits-model/package.tar.bz2" -C "$RUNNER_TEMP/vits-model"
+          find "$RUNNER_TEMP/vits-model" -maxdepth 2 -type f -printf '%f %s\n'
+          echo "bca2508886fdba0aaf2ce924e2af3437c006d0debe351e42bcd86b96623039c6  audio/review-cert-02c.pem" | sha256sum -c
+      - name: Generate two independent reference voices
+        run: |
+          set -euo pipefail
+          MODEL="$(dirname "$(find "$RUNNER_TEMP/vits-model" -name model.onnx -type f)")"
+          python tools/benchmark_02e3_reference.py --model "$MODEL" --targets audio/qa-02e3-benchmark-targets.json --out "$RUNNER_TEMP/mimi-reference"
+          sha256sum "$RUNNER_TEMP/vits-model/package.tar.bz2" > "$RUNNER_TEMP/mimi-reference/package.sha256"
+      - name: Encrypt synthetic references before any upload
+        run: |
+          set -euo pipefail
+          tar -czf "$RUNNER_TEMP/reference.tar.gz" -C "$RUNNER_TEMP/mimi-reference" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/reference.tar.gz" -out "$RUNNER_TEMP/mimi-02e3-references.cms" audio/review-cert-02c.pem
+          sha256sum "$RUNNER_TEMP/mimi-02e3-references.cms"
+      - name: Retain encrypted internal benchmark only
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e3-references-encrypted
+          path: ${{ runner.temp }}/mimi-02e3-references.cms
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+      - name: Remove plaintext reference audio
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/vits-model" "$RUNNER_TEMP/mimi-reference" "$RUNNER_TEMP/reference.tar.gz"
