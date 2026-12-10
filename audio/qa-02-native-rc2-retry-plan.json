@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "sourceRun": 48557527560,
+  "stage": "RC2 alternate recordings, one per target, same screen",
+  "files": [
+    {
+      "id": "h1-027-word",
+      "title": "File:LL-Q9192 (cmn)-Luilui6666-买.wav"
+    },
+    {
+      "id": "h2-025-word",
+      "title": "File:LL-Q9192 (cmn)-Jouketou-从来.wav"
+    },
+    {
+      "id": "h1-145-word",
+      "title": "File:LL-Q9192 (cmn)-Luilui6666-再.wav"
+    },
+    {
+      "id": "h1-024-word",
+      "title": "File:LL-Q9192 (cmn)-Levi Highway (列维劳德)-在.wav"
+    },
+    {
+      "id": "h1-024-word",
+      "title": "File:LL-Q9192 (cmn)-Luilui6666-在.wav"
+    },
+    {
+      "id": "h1-123-word",
+      "title": "File:LL-Q9192 (cmn)-Luilui6666-新.wav"
+    },
+    {
+      "id": "h1-109-word",
+      "title": "File:LL-Q9192 (cmn)-Vickylin77amis-那里.wav"
+    },
+    {
+      "id": "h1-109-word",
+      "title": "File:LL-Q9192 (cmn)-Wang Cheng (Yug)-那里.wav"
+    },
+    {
+      "id": "h1-109-word",
+      "title": "File:LL-Q9192 (cmn)-雲角-那里.wav"
+    }
+  ],
+  "held": [
+    {
+      "id": "h1-027-word",
+      "text": "买",
+      "asr": {
+        "paraformer": "马诶",
+        "sensevoice": "买"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-Levi Highway (列维劳德)-买.wav",
+      "alternativeCount": 1
+    },
+    {
+      "id": "h2-025-word",
+      "text": "从来",
+      "asr": {
+        "paraformer": "从来",
+        "sensevoice": "重来"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-CanonNi-从来.wav",
+      "alternativeCount": 1
+    },
+    {
+      "id": "h1-145-word",
+      "text": "再",
+      "asr": {
+        "paraformer": "在",
+        "sensevoice": "在"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-Levi Highway (列维劳德)-再.wav",
+      "alternativeCount": 1
+    },
+    {
+      "id": "h1-024-word",
+      "text": "在",
+      "asr": {
+        "paraformer": "战 y",
+        "sensevoice": "在"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-Assassas77-在.wav",
+      "alternativeCount": 2
+    },
+    {
+      "id": "h1-047-word",
+      "text": "坐",
+      "asr": {
+        "paraformer": "做",
+        "sensevoice": "做"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-雲角-坐.wav",
+      "alternativeCount": 0
+    },
+    {
+      "id": "h2-060-word",
+      "text": "就",
+      "asr": {
+        "paraformer": " z ho",
+        "sensevoice": "就"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-Luilui6666-就.wav",
+      "alternativeCount": 0
+    },
+    {
+      "id": "h1-123-word",
+      "text": "新",
+      "asr": {
+        "paraformer": "亲",
+        "sensevoice": "亲"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-Levi Highway (列维劳德)-新.wav",
+      "alternativeCount": 1
+    },
+    {
+      "id": "h1-012-word",
+      "text": "水",
+      "asr": {
+        "paraformer": "谁",
+        "sensevoice": "谁"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-雲角-水.wav",
+      "alternativeCount": 0
+    },
+    {
+      "id": "h1-109-word",
+      "text": "那里",
+      "asr": {
+        "paraformer": " narly",
+        "sensevoice": "那里"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-Luilui6666-那里.wav",
+      "alternativeCount": 3
+    },
+    {
+      "id": "h1-140-word",
+      "text": "饿",
+      "asr": {
+        "paraformer": "二",
+        "sensevoice": "二"
+      },
+      "sourceTitle": "File:LL-Q9192 (cmn)-Luilui6666-饿.wav",
+      "alternativeCount": 0
+    }
+  ]
+}
