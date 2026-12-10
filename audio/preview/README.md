@@ -18,3 +18,7 @@ Ten additional curriculum targets matched complete Shtooka / Yue Tan phrases, ig
 ## 02G autonomous exact-answer reuse
 
 Added one learning-preview target, unit-h1-004 (喝), using existing h1-157-word recording (hē, Yue Tan / Shtooka, CC BY-SA 3.0 US), identical source bytes and exact standalone answer. The original dual-ASR and lexical evidence is inherited, not a new independent listening review. No new MP3, no commercial approval, no changes to curriculum or playback. Total: 198 distinct MP3 files for 209 of 988 targets. 779 targets remain uncovered.
+
+## 02 RC2 Lingua Libre native learning preview
+
+Added 18 exact native word recordings, technical and dual ASR pass, dictionary Pinyin match, individual source license and attribution retained in lingua-libre/NOTICE.md and evidence-rc2.json. No independent acoustic tone or commercial approval. Coverage 227/988. Gate B unchanged.
