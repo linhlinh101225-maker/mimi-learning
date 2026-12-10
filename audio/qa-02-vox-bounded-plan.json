@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "stage": "bounded diagnostic only",
+  "priorRun": 48537382769,
+  "priorRetry": {
+    "generated": 12,
+    "technical": 10,
+    "dualAsr": 4,
+    "distinctRecovered": 3,
+    "held": [
+      "office-001-word",
+      "office-001-example",
+      "h1-003-word"
+    ]
+  },
+  "groups": {
+    "h1": [
+      "h1-022-word",
+      "h1-026-word",
+      "h1-004-example",
+      "h1-009-example",
+      "h1-010-example",
+      "h1-011-example",
+      "unit-h1-001",
+      "unit-h1-003"
+    ],
+    "h2": [
+      "h2-016-word",
+      "h2-025-word",
+      "h2-002-example",
+      "h2-003-example",
+      "h2-004-example",
+      "h2-005-example",
+      "unit-h2-003",
+      "unit-h2-005"
+    ],
+    "office": [
+      "office-005-word",
+      "office-006-word",
+      "office-004-example",
+      "office-005-example",
+      "office-006-example",
+      "office-007-example",
+      "unit-office-001",
+      "unit-office-004"
+    ]
+  },
+  "variants": [
+    "seed43",
+    "clear42"
+  ],
+  "candidateCount": 48,
+  "policy": "No release. No automatic scale-up. Independent pronunciation and rights review required. Existing registries unchanged."
+}
