@@ -31,8 +31,8 @@ def plan(src):
         chosen.extend(group[k] for k in np.linspace(0,len(group)-1,min(20,len(group)),dtype=int))
     return ref,chosen,testrows,trainsp,sorted(testsp)
 def contour_v2(x):
-    # Two pitch ranges, same frozen shape rules; one alternate range can recover
-    # a fragmented estimate only if the other range does not contradict it.
+    # Two pitch ranges, same frozen shape rules. Both must be measurable
+    # and agree; a single usable range is deliberately held, not accepted.
     def measure(floor,ceil):
         p=parselmouth.Sound(x,sampling_frequency=16000).to_pitch_ac(time_step=.01,pitch_floor=floor,pitch_ceiling=ceil)
         h=p.selected_array["frequency"];t=p.xs();idx=np.flatnonzero((h>0)&np.isfinite(h))
@@ -117,7 +117,8 @@ def pair_features(a,b):
 def metrics(y,p):
     y=np.asarray(y);p=np.asarray(p);pred=(p>=.5).astype(int)
     tn,fp,fn,tp=confusion_matrix(y,pred,labels=[0,1]).ravel()
-    return {"n":len(y),"actualError":int(y.sum()),"actualCorrect":int(len(y)-y.sum()),"auc":round(float(roc_auc_score(y,p)),4) if len(set(y))==2 else None,"trueError":int(tp),"missedError":int(fn),"falseAlarm":int(fp),"trueCorrect":int(tn)}
+    ratio=lambda a,b: round(float(a/b),6) if b else None
+    return {"n":len(y),"actualError":int(y.sum()),"actualCorrect":int(len(y)-y.sum()),"auc":round(float(roc_auc_score(y,p)),4) if len(set(y))==2 else None,"trueError":int(tp),"missedError":int(fn),"falseAlarm":int(fp),"trueCorrect":int(tn),"errorRecall":ratio(tp,tp+fn),"falseAlarmRate":ratio(fp,fp+tn),"accuracy":ratio(tp+tn,len(y)),"errorPrecision":ratio(tp,tp+fp),"threshold":0.5}
 def main():
     p=argparse.ArgumentParser();p.add_argument("--source",type=pathlib.Path,required=True);p.add_argument("--out",type=pathlib.Path);p.add_argument("--plan-only",action="store_true");a=p.parse_args()
     src=a.source
@@ -138,8 +139,10 @@ def main():
             rid=ref[r["text"]]
             try:
                 x=pair_features(get(rid),get(i))
+            except (FileNotFoundError, subprocess.CalledProcessError) as e:
+                held.append({"id":i,"referenceId":rid,"reason":"audio_missing_or_decode_failed","detail":type(e).__name__});continue
             except ValueError as e:
-                held.append({"id":i,"reason":str(e)});continue
+                held.append({"id":i,"referenceId":rid,"reason":str(e)});continue
             flags=text_flags({"id":i,"text":r["text"],"pinyin":None})["flags"]
             out.append({"id":i,"speaker":speaker(i),"referenceId":rid,"x":x,"labels":{d:int(any(w[d]==0 for w in r["words"])) for d in DIMS},"contextRisk":any(k in flags for k in ("possible_third_tone_sandhi","yi_bu_context","possible_neutral_tone"))})
         return out,held
@@ -154,7 +157,7 @@ def main():
         model.fit(X,y);pred=model.predict_proba(Z)[:,1]
         base=Z[:,0] if d=="tone" else Z[:,3]
         risk=[i for i,r in enumerate(te) if r["contextRisk"]]
-        results[d]={"baselineAuc":round(float(roc_auc_score(z,base)),4),"upgraded":metrics(z,pred),"contextRiskSubset":metrics(np.asarray(z)[risk],pred[risk]) if risk else None}
+        results[d]={"baselineType":"single_feature_proxy_not_full_M01","baselineAuc":round(float(roc_auc_score(z,base)),4),"upgraded":metrics(z,pred),"contextRiskSubset":metrics(np.asarray(z)[risk],pred[risk]) if risk else None}
         for r,prediction in zip(te,pred):r.setdefault("diagnosticScores",{})[d]=round(float(prediction),6)
     m=mono()
     summary={"trainPlanned":len(train),"trainEvaluated":len(tr),"trainHeld":len(th),"testPlanned":len(test),"testEvaluated":len(te),"testHeld":len(eh),"trainSpeakers":len(trsp),"testSpeakers":len(tesp),"referenceFilesUsed":sum(i.startswith("001") for i in hashes),"contextRiskTest":sum(r["contextRisk"] for r in te),"mono":{"n":m["n"],"m01":m["m01"],"m02":m["m02"]},"dimensions":results,"independentApproved":0,"commercialApproved":0,"released":0}
