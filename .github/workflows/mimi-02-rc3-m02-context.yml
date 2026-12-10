@@ -1,0 +1,23 @@
+name: MIMI RC3 M02 conditional sandhi rule tests
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02-rc3-m02-context.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  context:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify conditional rule fixtures (not acoustic validation)
+        run: python tools/rc3_m02_sandhi.py
+      - name: Verify no repository changes
+        run: git diff --exit-code
