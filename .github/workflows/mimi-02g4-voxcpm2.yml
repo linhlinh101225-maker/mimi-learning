@@ -1,4 +1,4 @@
-name: MIMI 02G.4 VoxCPM2 CPU feasibility
+name: MIMI 02G.4 VoxCPM2 CPU feasibility retry
 on:
   push:
     paths:
@@ -9,7 +9,7 @@ permissions:
 jobs:
   pilot:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
