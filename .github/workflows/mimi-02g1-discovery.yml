@@ -1,0 +1,25 @@
+name: MIMI 02G.1 native corpus discovery
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02g1-discovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check all curriculum targets against pinned sources
+        run: python tools/discover_02g1_native.py "$RUNNER_TEMP/native-discovery.json"
+      - name: Preserve discovery report only (no audio)
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02g1-native-discovery
+          path: ${{ runner.temp }}/native-discovery.json
+          retention-days: 1
+          if-no-files-found: error
