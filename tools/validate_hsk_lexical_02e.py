@@ -11,7 +11,7 @@ def norm(s):
     return unicodedata.normalize("NFC", s.lower()).replace("u:", "v").replace("ü","v").replace("'", "").replace(" ", "").replace("-", "")
 
 def to_num(xs):
-    return norm("".join(to_tone3(x,neutral_tone_with_five=True) for x in xs))
+    return norm("".join(to_tone3(x.lower(),neutral_tone_with_five=True) for x in xs))
 
 def main():
     p=argparse.ArgumentParser()
@@ -28,6 +28,9 @@ def main():
         for t,syllables in zip(targets,split[route]):
             assert norm("".join(syllables))==norm(t["expectedPinyin"])
             expected_by_id[t["id"]]=to_num(syllables)
+    assert to_num(["Zhōng","guó"])=="zhong1guo2"
+    assert to_num(["Hàn","yǔ"])=="han4yu3"
+    assert to_num(["nǎr"])=="nar3"
     dic=collections.defaultdict(set)
     with gzip.open(a.cedict,"rt",encoding="utf-8") as f:
         for line in f:
@@ -46,6 +49,16 @@ def main():
             counts["word_pypinyin_"+pp]+=1
             counts["word_cedict_"+cc]+=1
             counts["word_both_match"]+=int(pp==cc=="match")
+            if pp!= "match" or cc!="match":
+                if "儿" in han and expected.endswith(tuple("r"+str(i) for i in range(1,6))): reason="erhua_not_same_as_character_reading"
+                elif ("一" in han or "不" in han): reason="possible_contextual_sandhi"
+                elif re.sub(r"[1-5]","",expected)==re.sub(r"[1-5]","",raw) and expected!=raw and ("5" in expected or "5" in raw): reason="possible_neutral_tone_variant"
+                elif pp=="different" and cc=="match": reason="alternate_reading_supported_by_cedict"
+                elif pp=="match" and cc=="different": reason="reference_reading_disagreement"
+                elif cc=="no_exact_entry": reason="no_exact_dictionary_entry"
+                else: reason="unresolved_reference_disagreement"
+                counts["review_"+reason]+=1
+                print("LEX_REVIEW",t["id"],reason,flush=True)
             print("LEX",t["id"],pp,cc,json.dumps({"expected":expected,"pypinyin":raw},ensure_ascii=False),flush=True)
         else:
             # No locked sentence pinyin exists; only coverage, not a correctness claim.
