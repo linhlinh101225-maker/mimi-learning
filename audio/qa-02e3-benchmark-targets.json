@@ -1,0 +1,732 @@
+{
+  "schema": 1,
+  "scope": "internal independent benchmark; not release",
+  "p1ReportSha256": "79f3a2b814b69decaabf2bdf37215ce8942469aa6bf3ade516e8e04939b5ecd6",
+  "model": "vits-icefall-zh-aishell3",
+  "speakerIds": [
+    10,
+    33
+  ],
+  "originals": [
+    {
+      "key": "h1-001-example-zf_001",
+      "sha256": "5993bb3836e2a95cc42e5bce0166f60f0bbc9cf654e59a707e383944bd77a6a6"
+    },
+    {
+      "key": "h1-001-example-zm_009",
+      "sha256": "3d6896c5ba654d1c491def4f8fc71c9140b6d05cfffe79ee1c0ca9dfd2d155cf"
+    },
+    {
+      "key": "h1-003-example-zf_001",
+      "sha256": "74a6bc64f3536a7f93c5d754a2bd78f0d45e584cf482dd274af251573ccc4278"
+    },
+    {
+      "key": "h1-003-example-zm_009",
+      "sha256": "9b2ebbbd1dc59ba981196d965cdfc5db24e167be000e95d5171db6dc3146555f"
+    },
+    {
+      "key": "h1-006-example-zm_009",
+      "sha256": "241267e13a252f8aa83ac702d57a32924d527a7913bd17ff5be8e712d97f68d9"
+    },
+    {
+      "key": "h1-007-example-zf_001",
+      "sha256": "1f8c73662cae1c44cf44982c7c583929c3f65367d130be66f152b7a96b046b4b"
+    },
+    {
+      "key": "h1-008-example-zf_001",
+      "sha256": "e825c2c2c4701e4c3b2f546c36cd83cc7234d3631f2c048022e1ac34a7e46051"
+    },
+    {
+      "key": "h1-011-example-zf_001",
+      "sha256": "35dbc01aa6a00272f5de108bbecde4a52e67d9137137d60a431b3279b8676c3b"
+    },
+    {
+      "key": "h1-011-example-zm_009",
+      "sha256": "627f44bf164b638e7747a3a0eefaad4ab33a3228797e811d2379eb5307675ff1"
+    },
+    {
+      "key": "h1-013-word-zm_009",
+      "sha256": "5134f55ed361ef2ee8b611ad34562d05b4434a25cf2ca26806177f5944585a74"
+    },
+    {
+      "key": "h1-025-example-zf_001",
+      "sha256": "e3a31102b31d4d0fe4e3650c46a5eb4822d73821e35f875baf097f18c905c064"
+    },
+    {
+      "key": "h1-028-word-zm_009",
+      "sha256": "bbfda6b878faee395d9d58ee6fe9f02a1003f1b8949c9855d3c038b16bd26519"
+    },
+    {
+      "key": "h1-061-example-zf_001",
+      "sha256": "4cf2c8c429bcf55b0a23a9f8ea8a86c8b635484cb4e53d6b4175e107ab2f91e2"
+    },
+    {
+      "key": "h1-064-example-zf_001",
+      "sha256": "477ad05222d34eed99e804ba683b796616aafd7adf25a402968b847ca32e7e66"
+    },
+    {
+      "key": "h1-064-example-zm_009",
+      "sha256": "85ac693a64cf62890bf54a5ff10e3bb2b775edb15fd713be91f7c47813c332c6"
+    },
+    {
+      "key": "h1-066-word-zf_001",
+      "sha256": "9f594d44872c3ab99020bf8c42c3885d887b9d2c836afec6a171875723ce39aa"
+    },
+    {
+      "key": "h1-068-word-zm_009",
+      "sha256": "4b49c0005df4d92105acf4ea2542e15c556de37b2b8739d2fc801d62b6bc1263"
+    },
+    {
+      "key": "h1-069-word-zf_001",
+      "sha256": "3600b85cbc23569cbe1a4e3a3b0b5658fe4faebd7b3acaf273e271e8a3320369"
+    },
+    {
+      "key": "h1-069-word-zm_009",
+      "sha256": "74be43a8a3b1e9f688777d355a7c46f9d07294a706b97f9c3bbe5782dbb1fc10"
+    },
+    {
+      "key": "h1-072-word-zf_001",
+      "sha256": "0a488c2b5cbc1b58237662655320b383882f73c3caa8ea7ad82d7b3d81a6c0aa"
+    },
+    {
+      "key": "h1-072-word-zm_009",
+      "sha256": "8ba332d91b580b76775cea6c7dcb4d0f90d1cae454341d61a3118f9b555d84a3"
+    },
+    {
+      "key": "h1-081-example-zm_009",
+      "sha256": "bc5fba2df5901f937226a45c1b863319c876d0300ebfc1dd30a2bf7b06ebcd9b"
+    },
+    {
+      "key": "h1-086-word-zm_009",
+      "sha256": "65d622a9ff081b2c7dba58e2aa02bfcb1fb290247925a0d750da4a8bc6ce2a55"
+    },
+    {
+      "key": "h1-089-word-zm_009",
+      "sha256": "c723fae9645f390a10033b67fc17ac933b3f495b0cb6f46a2a18c519ba1afe5d"
+    },
+    {
+      "key": "h1-097-example-zf_001",
+      "sha256": "6aa970513648de896d55481a5722cdd218375ba678d489d62132a692d2e73e23"
+    },
+    {
+      "key": "h1-097-example-zm_009",
+      "sha256": "d7b8bd32452b0565e4dc8824fa811dea2627f4f8854b2a5a38b265f3e5e239d6"
+    },
+    {
+      "key": "h1-098-example-zm_009",
+      "sha256": "255bb5c46e0a34dd36b48bdd25d34a365dd87c400705573eac42a4178d66f94c"
+    },
+    {
+      "key": "h1-098-word-zf_001",
+      "sha256": "271fc65ef16b40396924c37e013e68900b707d350a3cef418949f27dda906a5c"
+    },
+    {
+      "key": "h1-098-word-zm_009",
+      "sha256": "16f72e7c75d8849dea8543fd2108bbf63e4720ba23e8c2a934ed650414e4aa0d"
+    },
+    {
+      "key": "h1-100-example-zf_001",
+      "sha256": "40aeec7653ee513df467d22e4478dac6935be3969a9c6f72ed733e8f5acc069d"
+    },
+    {
+      "key": "h1-100-example-zm_009",
+      "sha256": "a0aa2e4f0034de1b5c1f0d74ce6685a486288a5b50fe352edf64e089dd5e8148"
+    },
+    {
+      "key": "h1-102-word-zf_001",
+      "sha256": "e1a6b02e2bb2d5aa6452705e8a5c06cd40aa6a7e6bd64db48174740d319e880f"
+    },
+    {
+      "key": "h1-102-word-zm_009",
+      "sha256": "52d60440131bfe6df238662b812a81e5f33f53cdb5cd7a488a14f9876b7065d8"
+    },
+    {
+      "key": "h1-111-example-zf_001",
+      "sha256": "95674c69654be237193e0345110e34508175f2a54acfb2c58204be43dfe988d0"
+    },
+    {
+      "key": "h1-111-example-zm_009",
+      "sha256": "a57b230c97fc4d29efe9bbe39d8404feb84c6b05bd1bcd4f5707d93fbf73b76b"
+    },
+    {
+      "key": "h1-121-word-zf_001",
+      "sha256": "2c4913bc4e87a8b64a2c53d5efef90fbd6cd1b5afb67d60b445e0874df29f8b6"
+    },
+    {
+      "key": "h1-136-word-zm_009",
+      "sha256": "79ae3c6bd91f61f82d0b2e3c8788a02ae80ec6954936e7db2c34198a7442f150"
+    },
+    {
+      "key": "h1-140-example-zm_009",
+      "sha256": "1f0ead5061e9ed57d8247342020aed4aa43b8e26022ef6781332ddd26196b2a4"
+    },
+    {
+      "key": "h1-154-example-zm_009",
+      "sha256": "e32cbce42a4e3ef091bb85df9d99e0b79b5f4d15246b12da37da409cec8ce845"
+    },
+    {
+      "key": "h1-157-example-zm_009",
+      "sha256": "10a59491639535ccfc1fd855a63bab8899393ae2a5f4e4e854c34896df965a1d"
+    },
+    {
+      "key": "h1-158-example-zm_009",
+      "sha256": "a7b63fe103a10a7b71b07c46820dc1387451dfa4a85bd204857cf7d3da0aa6b7"
+    },
+    {
+      "key": "h1-172-word-zf_001",
+      "sha256": "ad3e78dc9e479762b6fad5039d6f8609f625c1dae2a3d84ec4c6994c0c0305d3"
+    },
+    {
+      "key": "h1-173-word-zm_009",
+      "sha256": "74eb576eae088f8803939a979452d8a68ce80bb54bd4e014816b58d2da0fefe9"
+    },
+    {
+      "key": "h2-030-example-zf_001",
+      "sha256": "3938cf62a9d4f09d8821ccb21d78e10ad594836f9c9208d6fdc8051e1ad365d5"
+    },
+    {
+      "key": "h2-030-example-zm_009",
+      "sha256": "ffa9ff533e307732cd7dad8b36a4047e99e68aefea82d4871013a70bfe10cbc1"
+    },
+    {
+      "key": "h2-031-word-zm_009",
+      "sha256": "dd43cb3598406e6c750155730b9d225392edbef8f40eb2140810f87c5e50967c"
+    },
+    {
+      "key": "h2-047-example-zf_001",
+      "sha256": "0bd5204777a6061cde6c54b1c2a316fc85f2812273c56f3cba5fa50583fb8b9a"
+    },
+    {
+      "key": "h2-047-example-zm_009",
+      "sha256": "c91e89ffe21b73ad05277e7db6853ecc2d31c6b1e17c7246f0138b07854d8b14"
+    },
+    {
+      "key": "h2-056-word-zf_001",
+      "sha256": "e139792c62867bcba970675644135deaf8406b59cc09a7521ec4c19ed117600e"
+    },
+    {
+      "key": "h2-056-word-zm_009",
+      "sha256": "7dd0551772734e858ff5c5776f385557069773a0effe734c9d95316ae49ba6ad"
+    },
+    {
+      "key": "h2-094-example-zf_001",
+      "sha256": "9067ce84f6fb4174f9334a1ca913f878eaefe9fd824215d655e5c43e6158c9c3"
+    },
+    {
+      "key": "h2-094-example-zm_009",
+      "sha256": "6f336fad3d74b786357d110cbe82240c51fa7b7722f72f75961577d3d5eed7e9"
+    },
+    {
+      "key": "h2-098-word-zf_001",
+      "sha256": "244fba068284c35551aac074d2372a3049f4f73fba85a28be1d7a13bf4c9535e"
+    },
+    {
+      "key": "h2-098-word-zm_009",
+      "sha256": "2fecbb34a1cb58ee73e75104c4da568c2485dc30db8af1ba27ccff30f32fdbe8"
+    },
+    {
+      "key": "h2-101-example-zf_001",
+      "sha256": "75a35085af46f1304c7e1cb42a9ef3eba94721c7917cb650434d987c132279d9"
+    },
+    {
+      "key": "h2-101-example-zm_009",
+      "sha256": "6045a301c1e5c6f884e5806fcd70fc09582c0aa04fdb8f9ccf669b2a1f1419cc"
+    },
+    {
+      "key": "h2-102-word-zf_001",
+      "sha256": "2698d72d5023694b07f2dbae51e5733f11ac8177c25c3c817391571d97c5a6ba"
+    },
+    {
+      "key": "h2-102-word-zm_009",
+      "sha256": "ac35930c97922df51730145727ec3f1135ae1934912fdcbcdce496cb5119a160"
+    },
+    {
+      "key": "h2-106-example-zf_001",
+      "sha256": "b02fd4b211e09b763479a88dfdcc509d5d41217e779d7814afd109abd8648642"
+    },
+    {
+      "key": "h2-106-example-zm_009",
+      "sha256": "a492fb6b28c2d004c533032e58631318590b8103a85405b6b54328a9e4296726"
+    },
+    {
+      "key": "h2-110-example-zf_001",
+      "sha256": "6d488e4eb5621e0109fbf7696c5a8b1681648a23163ed94461c4f0e780cfb087"
+    },
+    {
+      "key": "h2-110-example-zm_009",
+      "sha256": "6f45d30b897212514cbe46b5e3e6d7d62afd765a711d866f17bccaa054b03fcf"
+    },
+    {
+      "key": "h2-111-example-zf_001",
+      "sha256": "78a128c99605d8014c8f4178244878a95da7910c3188fa0829692d679bca4800"
+    },
+    {
+      "key": "h2-111-example-zm_009",
+      "sha256": "3b42a3c767b814c994ebd96cd201c39b3e3622ff95c23dcebe83f2d83fb6acf1"
+    },
+    {
+      "key": "h2-112-example-zf_001",
+      "sha256": "276e7d65dfd4ca71c9a9c6fe6949ba8af5cbab187479718828f8a0f5f9cebbcf"
+    },
+    {
+      "key": "h2-112-example-zm_009",
+      "sha256": "315d56f9943af7fdc43c360a127ba25fab0dce882640ff8d6547911bf9c0ee14"
+    },
+    {
+      "key": "h2-118-example-zm_009",
+      "sha256": "723a8eeb32477ec76e85d986820a8f1e66aa12323c05afc4ec8d30827bdf5575"
+    }
+  ],
+  "targets": [
+    {
+      "id": "h1-001-example",
+      "route": "h1",
+      "lesson": 1,
+      "card": 0,
+      "kind": "example",
+      "text": "爸爸！",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-003-example",
+      "route": "h1",
+      "lesson": 1,
+      "card": 2,
+      "kind": "example",
+      "text": "是妈妈吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-006-example",
+      "route": "h1",
+      "lesson": 2,
+      "card": 5,
+      "kind": "example",
+      "text": "你好吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-007-example",
+      "route": "h1",
+      "lesson": 2,
+      "card": 6,
+      "kind": "example",
+      "text": "我很好。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-008-example",
+      "route": "h1",
+      "lesson": 2,
+      "card": 7,
+      "kind": "example",
+      "text": "谢谢你。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-011-example",
+      "route": "h1",
+      "lesson": 3,
+      "card": 10,
+      "kind": "example",
+      "text": "她是我妈妈。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-013-word",
+      "route": "h1",
+      "lesson": 4,
+      "card": 12,
+      "kind": "word",
+      "text": "茶",
+      "expectedPinyin": "chá",
+      "manualReview": false
+    },
+    {
+      "id": "h1-025-example",
+      "route": "h1",
+      "lesson": 8,
+      "card": 24,
+      "kind": "example",
+      "text": "他在家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-028-word",
+      "route": "h1",
+      "lesson": 9,
+      "card": 27,
+      "kind": "word",
+      "text": "钱",
+      "expectedPinyin": "qián",
+      "manualReview": false
+    },
+    {
+      "id": "h1-061-example",
+      "route": "h1",
+      "lesson": 20,
+      "card": 60,
+      "kind": "example",
+      "text": "那是你的包吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-064-example",
+      "route": "h1",
+      "lesson": 21,
+      "card": 63,
+      "kind": "example",
+      "text": "她是我姐姐。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-066-word",
+      "route": "h1",
+      "lesson": 22,
+      "card": 65,
+      "kind": "word",
+      "text": "岁",
+      "expectedPinyin": "suì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-068-word",
+      "route": "h1",
+      "lesson": 22,
+      "card": 67,
+      "kind": "word",
+      "text": "大",
+      "expectedPinyin": "dà",
+      "manualReview": false
+    },
+    {
+      "id": "h1-069-word",
+      "route": "h1",
+      "lesson": 23,
+      "card": 68,
+      "kind": "word",
+      "text": "十",
+      "expectedPinyin": "shí",
+      "manualReview": false
+    },
+    {
+      "id": "h1-072-word",
+      "route": "h1",
+      "lesson": 24,
+      "card": 71,
+      "kind": "word",
+      "text": "月",
+      "expectedPinyin": "yuè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-081-example",
+      "route": "h1",
+      "lesson": 27,
+      "card": 80,
+      "kind": "example",
+      "text": "我的房间很小。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-086-word",
+      "route": "h1",
+      "lesson": 28,
+      "card": 85,
+      "kind": "word",
+      "text": "床",
+      "expectedPinyin": "chuáng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-089-word",
+      "route": "h1",
+      "lesson": 29,
+      "card": 88,
+      "kind": "word",
+      "text": "鞋",
+      "expectedPinyin": "xié",
+      "manualReview": false
+    },
+    {
+      "id": "h1-097-example",
+      "route": "h1",
+      "lesson": 32,
+      "card": 96,
+      "kind": "example",
+      "text": "她的眼睛很大。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-098-example",
+      "route": "h1",
+      "lesson": 32,
+      "card": 97,
+      "kind": "example",
+      "text": "我头疼。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-098-word",
+      "route": "h1",
+      "lesson": 32,
+      "card": 97,
+      "kind": "word",
+      "text": "头",
+      "expectedPinyin": "tóu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-100-example",
+      "route": "h1",
+      "lesson": 33,
+      "card": 99,
+      "kind": "example",
+      "text": "请关灯。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-102-word",
+      "route": "h1",
+      "lesson": 34,
+      "card": 101,
+      "kind": "word",
+      "text": "谁",
+      "expectedPinyin": "shéi",
+      "manualReview": true
+    },
+    {
+      "id": "h1-111-example",
+      "route": "h1",
+      "lesson": 37,
+      "card": 110,
+      "kind": "example",
+      "text": "她是我的朋友。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-121-word",
+      "route": "h1",
+      "lesson": 40,
+      "card": 120,
+      "kind": "word",
+      "text": "长",
+      "expectedPinyin": "cháng",
+      "manualReview": true
+    },
+    {
+      "id": "h1-136-word",
+      "route": "h1",
+      "lesson": 45,
+      "card": 135,
+      "kind": "word",
+      "text": "读",
+      "expectedPinyin": "dú",
+      "manualReview": false
+    },
+    {
+      "id": "h1-140-example",
+      "route": "h1",
+      "lesson": 46,
+      "card": 139,
+      "kind": "example",
+      "text": "我饿了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-154-example",
+      "route": "h1",
+      "lesson": 51,
+      "card": 153,
+      "kind": "example",
+      "text": "今天七号。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-157-example",
+      "route": "h1",
+      "lesson": 52,
+      "card": 156,
+      "kind": "example",
+      "text": "他喝茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-158-example",
+      "route": "h1",
+      "lesson": 52,
+      "card": 157,
+      "kind": "example",
+      "text": "我渴了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-172-word",
+      "route": "h1",
+      "lesson": 57,
+      "card": 171,
+      "kind": "word",
+      "text": "门",
+      "expectedPinyin": "mén",
+      "manualReview": false
+    },
+    {
+      "id": "h1-173-word",
+      "route": "h1",
+      "lesson": 57,
+      "card": 172,
+      "kind": "word",
+      "text": "站",
+      "expectedPinyin": "zhàn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-030-example",
+      "route": "h2",
+      "lesson": 10,
+      "card": 29,
+      "kind": "example",
+      "text": "她会说汉语。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-031-word",
+      "route": "h2",
+      "lesson": 10,
+      "card": 30,
+      "kind": "word",
+      "text": "能",
+      "expectedPinyin": "néng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-047-example",
+      "route": "h2",
+      "lesson": 16,
+      "card": 46,
+      "kind": "example",
+      "text": "我想预订一个房间。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-056-word",
+      "route": "h2",
+      "lesson": 19,
+      "card": 55,
+      "kind": "word",
+      "text": "完",
+      "expectedPinyin": "wán",
+      "manualReview": false
+    },
+    {
+      "id": "h2-094-example",
+      "route": "h2",
+      "lesson": 31,
+      "card": 93,
+      "kind": "example",
+      "text": "她在家照顾孩子。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-098-word",
+      "route": "h2",
+      "lesson": 33,
+      "card": 97,
+      "kind": "word",
+      "text": "离",
+      "expectedPinyin": "lí",
+      "manualReview": false
+    },
+    {
+      "id": "h2-101-example",
+      "route": "h2",
+      "lesson": 34,
+      "card": 100,
+      "kind": "example",
+      "text": "我能借你的笔吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-102-word",
+      "route": "h2",
+      "lesson": 34,
+      "card": 101,
+      "kind": "word",
+      "text": "还",
+      "expectedPinyin": "huán",
+      "manualReview": true
+    },
+    {
+      "id": "h2-106-example",
+      "route": "h2",
+      "lesson": 35,
+      "card": 105,
+      "kind": "example",
+      "text": "我找了半天。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-110-example",
+      "route": "h2",
+      "lesson": 37,
+      "card": 109,
+      "kind": "example",
+      "text": "他说得很快。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-111-example",
+      "route": "h2",
+      "lesson": 37,
+      "card": 110,
+      "kind": "example",
+      "text": "你说得很清楚。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-112-example",
+      "route": "h2",
+      "lesson": 37,
+      "card": 111,
+      "kind": "example",
+      "text": "她学得很认真。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-118-example",
+      "route": "h2",
+      "lesson": 39,
+      "card": 117,
+      "kind": "example",
+      "text": "你的汉语进步了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    }
+  ]
+}
