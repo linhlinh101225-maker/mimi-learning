@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "stage": "02G.4 native sentence learning preview",
+  "sourceRun": 48495439573,
+  "qcReportSha256": "a1e94b95ce0aa0e3ef06224b8e66d420c35429a544a4eeb68e3237c2e571bc09",
+  "rows": [
+    {
+      "id": "SSB04700050",
+      "git": "78cd76733c71f85083dc17e6269616a40efc052d",
+      "sha": "c688e46801fc7669069a0d1861869e0a7a95b14fce6a36d803faaf42f28af993",
+      "original": "77d645d34425e0eb6d4391a2e0a62409ed96637873203efd2515217b71bb65d5",
+      "text": "我们是朋友",
+      "sourcePinyin": "wo3 men5 shi4 peng2 you3",
+      "targets": [
+        "h1-161-example",
+        "unit-h1-053"
+      ],
+      "modification": "Constant gain +10.46 dB, MP3 re-encode mono 24kHz 64kbps. No time change or cut.",
+      "rms": -26.44,
+      "asr": [
+        "我们是朋友",
+        "我们是朋友"
+      ]
+    },
+    {
+      "id": "SSB10560003",
+      "git": "bb5d30016a1c513d1b5f625a295f9b3b65676c50",
+      "sha": "e45c0d78a1c0b261f56120d6cf0b10f4cd0e23f6e9e4b091dc5169332a6fb942",
+      "original": "e45c0d78a1c0b261f56120d6cf0b10f4cd0e23f6e9e4b091dc5169332a6fb942",
+      "text": "她是我姐姐",
+      "sourcePinyin": "ta1 shi4 wo3 jie2 jie3",
+      "targets": [
+        "h1-064-example",
+        "unit-h1-021"
+      ],
+      "modification": "None, exact source bytes.",
+      "rms": -24.62,
+      "asr": [
+        "他是我姐姐",
+        "他是我姐姐"
+      ],
+      "homophone": true
+    },
+    {
+      "id": "SSB11100240",
+      "git": "0e4ff4ea4ef6bf7135ff96addb15251dd971135a",
+      "sha": "da1adc8cd8721cec6e5991d6da76a4e3aae3406574bccee69635a7a2d70fa8d1",
+      "original": "d5d323754cf4c242ad46a46241d79946eab4747c2849217bd1e09d81833a5ce2",
+      "text": "老师好",
+      "sourcePinyin": "lao3 shi1 hao3",
+      "targets": [
+        "h1-037-example"
+      ],
+      "modification": "Constant gain +10.61 dB, MP3 re-encode mono 24kHz 64kbps. No time change or cut.",
+      "rms": -26.44,
+      "asr": [
+        "老师好",
+        "老师好"
+      ]
+    },
+    {
+      "id": "SSB12040392",
+      "git": "c7fcc172080d3d7c9351c0ee11b89d6b3b938215",
+      "sha": "2027cffdefc1bb35f1a8c2bd2f8cf4b4532a2cc4cb19c5f26ccfe6e505722bdd",
+      "original": "2027cffdefc1bb35f1a8c2bd2f8cf4b4532a2cc4cb19c5f26ccfe6e505722bdd",
+      "text": "我不知道",
+      "sourcePinyin": "wo3 bu4 zhi1 dao4",
+      "targets": [
+        "h1-179-example",
+        "unit-h1-059"
+      ],
+      "modification": "None, exact source bytes.",
+      "rms": -33.61,
+      "asr": [
+        "我不知道",
+        "我不知道"
+      ]
+    }
+  ],
+  "notes": [
+    "Two files gain-normalized and rechecked; other two byte-identical to source. Source punctuation omission only at end.",
+    "Homophones 他/她 documented; source annotation and meaning retained; no claim of independent tone certification.",
+    "Four distinct MP3 files mapped to seven sentence/exercise targets.",
+    "Tatoeba candidate metadata: 67 exact sentence IDs; five audio rows, four empty licenses, one CC BY-NC 4.0. No Tatoeba file released."
+  ]
+}
