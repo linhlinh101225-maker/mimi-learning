@@ -1,0 +1,6077 @@
+{
+  "schema": 1,
+  "curriculumBlob": "2fed9ab98b749eb224a013937ee7fe2ac05fd40d",
+  "stage": "production-candidates-not-released",
+  "voices": [
+    {
+      "id": "zf_001",
+      "sid": 3
+    },
+    {
+      "id": "zm_009",
+      "sid": 58
+    }
+  ],
+  "targets": [
+    {
+      "id": "h1-001-word",
+      "route": "h1",
+      "lesson": 1,
+      "card": 0,
+      "kind": "word",
+      "text": "爸爸",
+      "expectedPinyin": "bàba",
+      "manualReview": false
+    },
+    {
+      "id": "h1-001-example",
+      "route": "h1",
+      "lesson": 1,
+      "card": 0,
+      "kind": "example",
+      "text": "爸爸！",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-002-word",
+      "route": "h1",
+      "lesson": 1,
+      "card": 1,
+      "kind": "word",
+      "text": "妈妈",
+      "expectedPinyin": "māma",
+      "manualReview": false
+    },
+    {
+      "id": "h1-002-example",
+      "route": "h1",
+      "lesson": 1,
+      "card": 1,
+      "kind": "example",
+      "text": "妈妈！",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-003-word",
+      "route": "h1",
+      "lesson": 1,
+      "card": 2,
+      "kind": "word",
+      "text": "吗",
+      "expectedPinyin": "ma",
+      "manualReview": true
+    },
+    {
+      "id": "h1-003-example",
+      "route": "h1",
+      "lesson": 1,
+      "card": 2,
+      "kind": "example",
+      "text": "是妈妈吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-004-word",
+      "route": "h1",
+      "lesson": 1,
+      "card": 3,
+      "kind": "word",
+      "text": "不",
+      "expectedPinyin": "bù",
+      "manualReview": true
+    },
+    {
+      "id": "h1-004-example",
+      "route": "h1",
+      "lesson": 1,
+      "card": 3,
+      "kind": "example",
+      "text": "不，是爸爸。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-005-word",
+      "route": "h1",
+      "lesson": 1,
+      "card": 4,
+      "kind": "word",
+      "text": "八",
+      "expectedPinyin": "bā",
+      "manualReview": false
+    },
+    {
+      "id": "h1-005-example",
+      "route": "h1",
+      "lesson": 1,
+      "card": 4,
+      "kind": "example",
+      "text": "八个苹果。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-006-word",
+      "route": "h1",
+      "lesson": 2,
+      "card": 5,
+      "kind": "word",
+      "text": "你",
+      "expectedPinyin": "nǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-006-example",
+      "route": "h1",
+      "lesson": 2,
+      "card": 5,
+      "kind": "example",
+      "text": "你好吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-007-word",
+      "route": "h1",
+      "lesson": 2,
+      "card": 6,
+      "kind": "word",
+      "text": "好",
+      "expectedPinyin": "hǎo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-007-example",
+      "route": "h1",
+      "lesson": 2,
+      "card": 6,
+      "kind": "example",
+      "text": "我很好。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-008-word",
+      "route": "h1",
+      "lesson": 2,
+      "card": 7,
+      "kind": "word",
+      "text": "谢谢",
+      "expectedPinyin": "xièxie",
+      "manualReview": false
+    },
+    {
+      "id": "h1-008-example",
+      "route": "h1",
+      "lesson": 2,
+      "card": 7,
+      "kind": "example",
+      "text": "谢谢你。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-009-word",
+      "route": "h1",
+      "lesson": 3,
+      "card": 8,
+      "kind": "word",
+      "text": "我",
+      "expectedPinyin": "wǒ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-009-example",
+      "route": "h1",
+      "lesson": 3,
+      "card": 8,
+      "kind": "example",
+      "text": "我是学生。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-010-word",
+      "route": "h1",
+      "lesson": 3,
+      "card": 9,
+      "kind": "word",
+      "text": "他",
+      "expectedPinyin": "tā",
+      "manualReview": false
+    },
+    {
+      "id": "h1-010-example",
+      "route": "h1",
+      "lesson": 3,
+      "card": 9,
+      "kind": "example",
+      "text": "他是我爸爸。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-011-word",
+      "route": "h1",
+      "lesson": 3,
+      "card": 10,
+      "kind": "word",
+      "text": "她",
+      "expectedPinyin": "tā",
+      "manualReview": false
+    },
+    {
+      "id": "h1-011-example",
+      "route": "h1",
+      "lesson": 3,
+      "card": 10,
+      "kind": "example",
+      "text": "她是我妈妈。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-012-word",
+      "route": "h1",
+      "lesson": 4,
+      "card": 11,
+      "kind": "word",
+      "text": "水",
+      "expectedPinyin": "shuǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-012-example",
+      "route": "h1",
+      "lesson": 4,
+      "card": 11,
+      "kind": "example",
+      "text": "我喝水。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-013-word",
+      "route": "h1",
+      "lesson": 4,
+      "card": 12,
+      "kind": "word",
+      "text": "茶",
+      "expectedPinyin": "chá",
+      "manualReview": false
+    },
+    {
+      "id": "h1-013-example",
+      "route": "h1",
+      "lesson": 4,
+      "card": 12,
+      "kind": "example",
+      "text": "我要一杯茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-014-word",
+      "route": "h1",
+      "lesson": 4,
+      "card": 13,
+      "kind": "word",
+      "text": "米饭",
+      "expectedPinyin": "mǐfàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-014-example",
+      "route": "h1",
+      "lesson": 4,
+      "card": 13,
+      "kind": "example",
+      "text": "我吃米饭。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-015-word",
+      "route": "h1",
+      "lesson": 5,
+      "card": 14,
+      "kind": "word",
+      "text": "今天",
+      "expectedPinyin": "jīntiān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-015-example",
+      "route": "h1",
+      "lesson": 5,
+      "card": 14,
+      "kind": "example",
+      "text": "今天我上班。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-016-word",
+      "route": "h1",
+      "lesson": 5,
+      "card": 15,
+      "kind": "word",
+      "text": "明天",
+      "expectedPinyin": "míngtiān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-016-example",
+      "route": "h1",
+      "lesson": 5,
+      "card": 15,
+      "kind": "example",
+      "text": "明天见！",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-017-word",
+      "route": "h1",
+      "lesson": 5,
+      "card": 16,
+      "kind": "word",
+      "text": "现在",
+      "expectedPinyin": "xiànzài",
+      "manualReview": false
+    },
+    {
+      "id": "h1-017-example",
+      "route": "h1",
+      "lesson": 5,
+      "card": 16,
+      "kind": "example",
+      "text": "我现在有空。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-018-word",
+      "route": "h1",
+      "lesson": 6,
+      "card": 17,
+      "kind": "word",
+      "text": "一",
+      "expectedPinyin": "yī",
+      "manualReview": true
+    },
+    {
+      "id": "h1-018-example",
+      "route": "h1",
+      "lesson": 6,
+      "card": 17,
+      "kind": "example",
+      "text": "我有一本书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-019-word",
+      "route": "h1",
+      "lesson": 6,
+      "card": 18,
+      "kind": "word",
+      "text": "两",
+      "expectedPinyin": "liǎng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-019-example",
+      "route": "h1",
+      "lesson": 6,
+      "card": 18,
+      "kind": "example",
+      "text": "我买了两个苹果。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-020-word",
+      "route": "h1",
+      "lesson": 6,
+      "card": 19,
+      "kind": "word",
+      "text": "个",
+      "expectedPinyin": "gè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-020-example",
+      "route": "h1",
+      "lesson": 6,
+      "card": 19,
+      "kind": "example",
+      "text": "三个人。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-021-word",
+      "route": "h1",
+      "lesson": 7,
+      "card": 20,
+      "kind": "word",
+      "text": "叫",
+      "expectedPinyin": "jiào",
+      "manualReview": false
+    },
+    {
+      "id": "h1-021-example",
+      "route": "h1",
+      "lesson": 7,
+      "card": 20,
+      "kind": "example",
+      "text": "我叫小林。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-022-word",
+      "route": "h1",
+      "lesson": 7,
+      "card": 21,
+      "kind": "word",
+      "text": "名字",
+      "expectedPinyin": "míngzi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-022-example",
+      "route": "h1",
+      "lesson": 7,
+      "card": 21,
+      "kind": "example",
+      "text": "你的名字是什么？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-023-word",
+      "route": "h1",
+      "lesson": 7,
+      "card": 22,
+      "kind": "word",
+      "text": "什么",
+      "expectedPinyin": "shénme",
+      "manualReview": false
+    },
+    {
+      "id": "h1-023-example",
+      "route": "h1",
+      "lesson": 7,
+      "card": 22,
+      "kind": "example",
+      "text": "你想吃什么？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-024-word",
+      "route": "h1",
+      "lesson": 8,
+      "card": 23,
+      "kind": "word",
+      "text": "在",
+      "expectedPinyin": "zài",
+      "manualReview": false
+    },
+    {
+      "id": "h1-024-example",
+      "route": "h1",
+      "lesson": 8,
+      "card": 23,
+      "kind": "example",
+      "text": "我在家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-025-word",
+      "route": "h1",
+      "lesson": 8,
+      "card": 24,
+      "kind": "word",
+      "text": "家",
+      "expectedPinyin": "jiā",
+      "manualReview": false
+    },
+    {
+      "id": "h1-025-example",
+      "route": "h1",
+      "lesson": 8,
+      "card": 24,
+      "kind": "example",
+      "text": "他在家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-026-word",
+      "route": "h1",
+      "lesson": 8,
+      "card": 25,
+      "kind": "word",
+      "text": "哪儿",
+      "expectedPinyin": "nǎr",
+      "manualReview": false
+    },
+    {
+      "id": "h1-026-example",
+      "route": "h1",
+      "lesson": 8,
+      "card": 25,
+      "kind": "example",
+      "text": "你在哪儿？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-027-word",
+      "route": "h1",
+      "lesson": 9,
+      "card": 26,
+      "kind": "word",
+      "text": "买",
+      "expectedPinyin": "mǎi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-027-example",
+      "route": "h1",
+      "lesson": 9,
+      "card": 26,
+      "kind": "example",
+      "text": "我想买书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-028-word",
+      "route": "h1",
+      "lesson": 9,
+      "card": 27,
+      "kind": "word",
+      "text": "钱",
+      "expectedPinyin": "qián",
+      "manualReview": false
+    },
+    {
+      "id": "h1-028-example",
+      "route": "h1",
+      "lesson": 9,
+      "card": 27,
+      "kind": "example",
+      "text": "我没有钱。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-029-word",
+      "route": "h1",
+      "lesson": 9,
+      "card": 28,
+      "kind": "word",
+      "text": "多少",
+      "expectedPinyin": "duōshao",
+      "manualReview": false
+    },
+    {
+      "id": "h1-029-example",
+      "route": "h1",
+      "lesson": 9,
+      "card": 28,
+      "kind": "example",
+      "text": "这个多少钱？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-030-word",
+      "route": "h1",
+      "lesson": 10,
+      "card": 29,
+      "kind": "word",
+      "text": "星期",
+      "expectedPinyin": "xīngqī",
+      "manualReview": false
+    },
+    {
+      "id": "h1-030-example",
+      "route": "h1",
+      "lesson": 10,
+      "card": 29,
+      "kind": "example",
+      "text": "今天星期几？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-031-word",
+      "route": "h1",
+      "lesson": 10,
+      "card": 30,
+      "kind": "word",
+      "text": "星期一",
+      "expectedPinyin": "xīngqīyī",
+      "manualReview": false
+    },
+    {
+      "id": "h1-031-example",
+      "route": "h1",
+      "lesson": 10,
+      "card": 30,
+      "kind": "example",
+      "text": "星期一我上班。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-032-word",
+      "route": "h1",
+      "lesson": 10,
+      "card": 31,
+      "kind": "word",
+      "text": "星期天",
+      "expectedPinyin": "xīngqītiān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-032-example",
+      "route": "h1",
+      "lesson": 10,
+      "card": 31,
+      "kind": "example",
+      "text": "星期天我在家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-033-word",
+      "route": "h1",
+      "lesson": 11,
+      "card": 32,
+      "kind": "word",
+      "text": "点",
+      "expectedPinyin": "diǎn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-033-example",
+      "route": "h1",
+      "lesson": 11,
+      "card": 32,
+      "kind": "example",
+      "text": "现在三点。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-034-word",
+      "route": "h1",
+      "lesson": 11,
+      "card": 33,
+      "kind": "word",
+      "text": "半",
+      "expectedPinyin": "bàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-034-example",
+      "route": "h1",
+      "lesson": 11,
+      "card": 33,
+      "kind": "example",
+      "text": "我七点半起床。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-035-word",
+      "route": "h1",
+      "lesson": 11,
+      "card": 34,
+      "kind": "word",
+      "text": "分钟",
+      "expectedPinyin": "fēnzhōng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-035-example",
+      "route": "h1",
+      "lesson": 11,
+      "card": 34,
+      "kind": "example",
+      "text": "请等五分钟。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-036-word",
+      "route": "h1",
+      "lesson": 12,
+      "card": 35,
+      "kind": "word",
+      "text": "学生",
+      "expectedPinyin": "xuésheng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-036-example",
+      "route": "h1",
+      "lesson": 12,
+      "card": 35,
+      "kind": "example",
+      "text": "我姐姐是学生。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-037-word",
+      "route": "h1",
+      "lesson": 12,
+      "card": 36,
+      "kind": "word",
+      "text": "老师",
+      "expectedPinyin": "lǎoshī",
+      "manualReview": false
+    },
+    {
+      "id": "h1-037-example",
+      "route": "h1",
+      "lesson": 12,
+      "card": 36,
+      "kind": "example",
+      "text": "老师好！",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-038-word",
+      "route": "h1",
+      "lesson": 12,
+      "card": 37,
+      "kind": "word",
+      "text": "学习",
+      "expectedPinyin": "xuéxí",
+      "manualReview": false
+    },
+    {
+      "id": "h1-038-example",
+      "route": "h1",
+      "lesson": 12,
+      "card": 37,
+      "kind": "example",
+      "text": "我学习汉语。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-039-word",
+      "route": "h1",
+      "lesson": 13,
+      "card": 38,
+      "kind": "word",
+      "text": "工作",
+      "expectedPinyin": "gōngzuò",
+      "manualReview": false
+    },
+    {
+      "id": "h1-039-example",
+      "route": "h1",
+      "lesson": 13,
+      "card": 38,
+      "kind": "example",
+      "text": "我在这里工作。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-040-word",
+      "route": "h1",
+      "lesson": 13,
+      "card": 39,
+      "kind": "word",
+      "text": "上班",
+      "expectedPinyin": "shàngbān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-040-example",
+      "route": "h1",
+      "lesson": 13,
+      "card": 39,
+      "kind": "example",
+      "text": "我九点上班。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-041-word",
+      "route": "h1",
+      "lesson": 13,
+      "card": 40,
+      "kind": "word",
+      "text": "下班",
+      "expectedPinyin": "xiàbān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-041-example",
+      "route": "h1",
+      "lesson": 13,
+      "card": 40,
+      "kind": "example",
+      "text": "我六点下班。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-042-word",
+      "route": "h1",
+      "lesson": 14,
+      "card": 41,
+      "kind": "word",
+      "text": "学校",
+      "expectedPinyin": "xuéxiào",
+      "manualReview": false
+    },
+    {
+      "id": "h1-042-example",
+      "route": "h1",
+      "lesson": 14,
+      "card": 41,
+      "kind": "example",
+      "text": "学校在哪儿？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-043-word",
+      "route": "h1",
+      "lesson": 14,
+      "card": 42,
+      "kind": "word",
+      "text": "商店",
+      "expectedPinyin": "shāngdiàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-043-example",
+      "route": "h1",
+      "lesson": 14,
+      "card": 42,
+      "kind": "example",
+      "text": "我去商店买水。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-044-word",
+      "route": "h1",
+      "lesson": 14,
+      "card": 43,
+      "kind": "word",
+      "text": "医院",
+      "expectedPinyin": "yīyuàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-044-example",
+      "route": "h1",
+      "lesson": 14,
+      "card": 43,
+      "kind": "example",
+      "text": "他在医院工作。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-045-word",
+      "route": "h1",
+      "lesson": 15,
+      "card": 44,
+      "kind": "word",
+      "text": "去",
+      "expectedPinyin": "qù",
+      "manualReview": false
+    },
+    {
+      "id": "h1-045-example",
+      "route": "h1",
+      "lesson": 15,
+      "card": 44,
+      "kind": "example",
+      "text": "我去学校。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-046-word",
+      "route": "h1",
+      "lesson": 15,
+      "card": 45,
+      "kind": "word",
+      "text": "来",
+      "expectedPinyin": "lái",
+      "manualReview": false
+    },
+    {
+      "id": "h1-046-example",
+      "route": "h1",
+      "lesson": 15,
+      "card": 45,
+      "kind": "example",
+      "text": "请来我家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-047-word",
+      "route": "h1",
+      "lesson": 15,
+      "card": 46,
+      "kind": "word",
+      "text": "坐",
+      "expectedPinyin": "zuò",
+      "manualReview": false
+    },
+    {
+      "id": "h1-047-example",
+      "route": "h1",
+      "lesson": 15,
+      "card": 46,
+      "kind": "example",
+      "text": "我坐地铁去上班。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-048-word",
+      "route": "h1",
+      "lesson": 16,
+      "card": 47,
+      "kind": "word",
+      "text": "有",
+      "expectedPinyin": "yǒu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-048-example",
+      "route": "h1",
+      "lesson": 16,
+      "card": 47,
+      "kind": "example",
+      "text": "我有一个新书包。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-049-word",
+      "route": "h1",
+      "lesson": 16,
+      "card": 48,
+      "kind": "word",
+      "text": "没有",
+      "expectedPinyin": "méiyǒu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-049-example",
+      "route": "h1",
+      "lesson": 16,
+      "card": 48,
+      "kind": "example",
+      "text": "我没有车。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-050-word",
+      "route": "h1",
+      "lesson": 16,
+      "card": 49,
+      "kind": "word",
+      "text": "也",
+      "expectedPinyin": "yě",
+      "manualReview": false
+    },
+    {
+      "id": "h1-050-example",
+      "route": "h1",
+      "lesson": 16,
+      "card": 49,
+      "kind": "example",
+      "text": "我也有一本书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-051-word",
+      "route": "h1",
+      "lesson": 17,
+      "card": 50,
+      "kind": "word",
+      "text": "喜欢",
+      "expectedPinyin": "xǐhuan",
+      "manualReview": false
+    },
+    {
+      "id": "h1-051-example",
+      "route": "h1",
+      "lesson": 17,
+      "card": 50,
+      "kind": "example",
+      "text": "我喜欢喝茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-052-word",
+      "route": "h1",
+      "lesson": 17,
+      "card": 51,
+      "kind": "word",
+      "text": "看",
+      "expectedPinyin": "kàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-052-example",
+      "route": "h1",
+      "lesson": 17,
+      "card": 51,
+      "kind": "example",
+      "text": "我喜欢看书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-053-word",
+      "route": "h1",
+      "lesson": 17,
+      "card": 52,
+      "kind": "word",
+      "text": "听",
+      "expectedPinyin": "tīng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-053-example",
+      "route": "h1",
+      "lesson": 17,
+      "card": 52,
+      "kind": "example",
+      "text": "我听音乐。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-054-word",
+      "route": "h1",
+      "lesson": 18,
+      "card": 53,
+      "kind": "word",
+      "text": "红色",
+      "expectedPinyin": "hóngsè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-054-example",
+      "route": "h1",
+      "lesson": 18,
+      "card": 53,
+      "kind": "example",
+      "text": "我喜欢红色。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-055-word",
+      "route": "h1",
+      "lesson": 18,
+      "card": 54,
+      "kind": "word",
+      "text": "白色",
+      "expectedPinyin": "báisè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-055-example",
+      "route": "h1",
+      "lesson": 18,
+      "card": 54,
+      "kind": "example",
+      "text": "这是白色的杯子。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-056-word",
+      "route": "h1",
+      "lesson": 18,
+      "card": 55,
+      "kind": "word",
+      "text": "黑色",
+      "expectedPinyin": "hēisè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-056-example",
+      "route": "h1",
+      "lesson": 18,
+      "card": 55,
+      "kind": "example",
+      "text": "我想买黑色的包。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-057-word",
+      "route": "h1",
+      "lesson": 19,
+      "card": 56,
+      "kind": "word",
+      "text": "热",
+      "expectedPinyin": "rè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-057-example",
+      "route": "h1",
+      "lesson": 19,
+      "card": 56,
+      "kind": "example",
+      "text": "今天很热。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-058-word",
+      "route": "h1",
+      "lesson": 19,
+      "card": 57,
+      "kind": "word",
+      "text": "冷",
+      "expectedPinyin": "lěng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-058-example",
+      "route": "h1",
+      "lesson": 19,
+      "card": 57,
+      "kind": "example",
+      "text": "外面很冷。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-059-word",
+      "route": "h1",
+      "lesson": 19,
+      "card": 58,
+      "kind": "word",
+      "text": "下雨",
+      "expectedPinyin": "xiàyǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-059-example",
+      "route": "h1",
+      "lesson": 19,
+      "card": 58,
+      "kind": "example",
+      "text": "今天下雨。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-060-word",
+      "route": "h1",
+      "lesson": 20,
+      "card": 59,
+      "kind": "word",
+      "text": "这",
+      "expectedPinyin": "zhè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-060-example",
+      "route": "h1",
+      "lesson": 20,
+      "card": 59,
+      "kind": "example",
+      "text": "这是我的书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-061-word",
+      "route": "h1",
+      "lesson": 20,
+      "card": 60,
+      "kind": "word",
+      "text": "那",
+      "expectedPinyin": "nà",
+      "manualReview": false
+    },
+    {
+      "id": "h1-061-example",
+      "route": "h1",
+      "lesson": 20,
+      "card": 60,
+      "kind": "example",
+      "text": "那是你的包吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-062-word",
+      "route": "h1",
+      "lesson": 20,
+      "card": 61,
+      "kind": "word",
+      "text": "书",
+      "expectedPinyin": "shū",
+      "manualReview": false
+    },
+    {
+      "id": "h1-062-example",
+      "route": "h1",
+      "lesson": 20,
+      "card": 61,
+      "kind": "example",
+      "text": "我有两本书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-063-word",
+      "route": "h1",
+      "lesson": 21,
+      "card": 62,
+      "kind": "word",
+      "text": "哥哥",
+      "expectedPinyin": "gēge",
+      "manualReview": false
+    },
+    {
+      "id": "h1-063-example",
+      "route": "h1",
+      "lesson": 21,
+      "card": 62,
+      "kind": "example",
+      "text": "我有一个哥哥。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-064-word",
+      "route": "h1",
+      "lesson": 21,
+      "card": 63,
+      "kind": "word",
+      "text": "姐姐",
+      "expectedPinyin": "jiějie",
+      "manualReview": false
+    },
+    {
+      "id": "h1-064-example",
+      "route": "h1",
+      "lesson": 21,
+      "card": 63,
+      "kind": "example",
+      "text": "她是我姐姐。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-065-word",
+      "route": "h1",
+      "lesson": 21,
+      "card": 64,
+      "kind": "word",
+      "text": "弟弟",
+      "expectedPinyin": "dìdi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-065-example",
+      "route": "h1",
+      "lesson": 21,
+      "card": 64,
+      "kind": "example",
+      "text": "我弟弟在家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-066-word",
+      "route": "h1",
+      "lesson": 22,
+      "card": 65,
+      "kind": "word",
+      "text": "岁",
+      "expectedPinyin": "suì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-066-example",
+      "route": "h1",
+      "lesson": 22,
+      "card": 65,
+      "kind": "example",
+      "text": "我二十岁。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-067-word",
+      "route": "h1",
+      "lesson": 22,
+      "card": 66,
+      "kind": "word",
+      "text": "几",
+      "expectedPinyin": "jǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-067-example",
+      "route": "h1",
+      "lesson": 22,
+      "card": 66,
+      "kind": "example",
+      "text": "你几岁？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-068-word",
+      "route": "h1",
+      "lesson": 22,
+      "card": 67,
+      "kind": "word",
+      "text": "大",
+      "expectedPinyin": "dà",
+      "manualReview": false
+    },
+    {
+      "id": "h1-068-example",
+      "route": "h1",
+      "lesson": 22,
+      "card": 67,
+      "kind": "example",
+      "text": "您多大年纪？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-069-word",
+      "route": "h1",
+      "lesson": 23,
+      "card": 68,
+      "kind": "word",
+      "text": "十",
+      "expectedPinyin": "shí",
+      "manualReview": false
+    },
+    {
+      "id": "h1-069-example",
+      "route": "h1",
+      "lesson": 23,
+      "card": 68,
+      "kind": "example",
+      "text": "我有十本书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-070-word",
+      "route": "h1",
+      "lesson": 23,
+      "card": 69,
+      "kind": "word",
+      "text": "二十",
+      "expectedPinyin": "èrshí",
+      "manualReview": false
+    },
+    {
+      "id": "h1-070-example",
+      "route": "h1",
+      "lesson": 23,
+      "card": 69,
+      "kind": "example",
+      "text": "一共二十块钱。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-071-word",
+      "route": "h1",
+      "lesson": 23,
+      "card": 70,
+      "kind": "word",
+      "text": "百",
+      "expectedPinyin": "bǎi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-071-example",
+      "route": "h1",
+      "lesson": 23,
+      "card": 70,
+      "kind": "example",
+      "text": "这本书一百块钱。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-072-word",
+      "route": "h1",
+      "lesson": 24,
+      "card": 71,
+      "kind": "word",
+      "text": "月",
+      "expectedPinyin": "yuè",
+      "manualReview": false
+    },
+    {
+      "id": "h1-072-example",
+      "route": "h1",
+      "lesson": 24,
+      "card": 71,
+      "kind": "example",
+      "text": "现在是五月。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-073-word",
+      "route": "h1",
+      "lesson": 24,
+      "card": 72,
+      "kind": "word",
+      "text": "号",
+      "expectedPinyin": "hào",
+      "manualReview": false
+    },
+    {
+      "id": "h1-073-example",
+      "route": "h1",
+      "lesson": 24,
+      "card": 72,
+      "kind": "example",
+      "text": "今天是十号。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-074-word",
+      "route": "h1",
+      "lesson": 24,
+      "card": 73,
+      "kind": "word",
+      "text": "生日",
+      "expectedPinyin": "shēngrì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-074-example",
+      "route": "h1",
+      "lesson": 24,
+      "card": 73,
+      "kind": "example",
+      "text": "祝你生日快乐！",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-075-word",
+      "route": "h1",
+      "lesson": 25,
+      "card": 74,
+      "kind": "word",
+      "text": "起床",
+      "expectedPinyin": "qǐchuáng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-075-example",
+      "route": "h1",
+      "lesson": 25,
+      "card": 74,
+      "kind": "example",
+      "text": "我六点起床。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-076-word",
+      "route": "h1",
+      "lesson": 25,
+      "card": 75,
+      "kind": "word",
+      "text": "早饭",
+      "expectedPinyin": "zǎofàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-076-example",
+      "route": "h1",
+      "lesson": 25,
+      "card": 75,
+      "kind": "example",
+      "text": "我七点吃早饭。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-077-word",
+      "route": "h1",
+      "lesson": 25,
+      "card": 76,
+      "kind": "word",
+      "text": "早上",
+      "expectedPinyin": "zǎoshang",
+      "manualReview": false
+    },
+    {
+      "id": "h1-077-example",
+      "route": "h1",
+      "lesson": 25,
+      "card": 76,
+      "kind": "example",
+      "text": "我早上喝水。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-078-word",
+      "route": "h1",
+      "lesson": 26,
+      "card": 77,
+      "kind": "word",
+      "text": "晚上",
+      "expectedPinyin": "wǎnshang",
+      "manualReview": false
+    },
+    {
+      "id": "h1-078-example",
+      "route": "h1",
+      "lesson": 26,
+      "card": 77,
+      "kind": "example",
+      "text": "我晚上看书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-079-word",
+      "route": "h1",
+      "lesson": 26,
+      "card": 78,
+      "kind": "word",
+      "text": "晚饭",
+      "expectedPinyin": "wǎnfàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-079-example",
+      "route": "h1",
+      "lesson": 26,
+      "card": 78,
+      "kind": "example",
+      "text": "我们一起吃晚饭。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-080-word",
+      "route": "h1",
+      "lesson": 26,
+      "card": 79,
+      "kind": "word",
+      "text": "睡觉",
+      "expectedPinyin": "shuìjiào",
+      "manualReview": false
+    },
+    {
+      "id": "h1-080-example",
+      "route": "h1",
+      "lesson": 26,
+      "card": 79,
+      "kind": "example",
+      "text": "我十点睡觉。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-081-word",
+      "route": "h1",
+      "lesson": 27,
+      "card": 80,
+      "kind": "word",
+      "text": "房间",
+      "expectedPinyin": "fángjiān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-081-example",
+      "route": "h1",
+      "lesson": 27,
+      "card": 80,
+      "kind": "example",
+      "text": "我的房间很小。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-082-word",
+      "route": "h1",
+      "lesson": 27,
+      "card": 81,
+      "kind": "word",
+      "text": "厨房",
+      "expectedPinyin": "chúfáng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-082-example",
+      "route": "h1",
+      "lesson": 27,
+      "card": 81,
+      "kind": "example",
+      "text": "妈妈在厨房。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-083-word",
+      "route": "h1",
+      "lesson": 27,
+      "card": 82,
+      "kind": "word",
+      "text": "客厅",
+      "expectedPinyin": "kètīng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-083-example",
+      "route": "h1",
+      "lesson": 27,
+      "card": 82,
+      "kind": "example",
+      "text": "爸爸在客厅。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-084-word",
+      "route": "h1",
+      "lesson": 28,
+      "card": 83,
+      "kind": "word",
+      "text": "桌子",
+      "expectedPinyin": "zhuōzi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-084-example",
+      "route": "h1",
+      "lesson": 28,
+      "card": 83,
+      "kind": "example",
+      "text": "桌子上有一本书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-085-word",
+      "route": "h1",
+      "lesson": 28,
+      "card": 84,
+      "kind": "word",
+      "text": "椅子",
+      "expectedPinyin": "yǐzi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-085-example",
+      "route": "h1",
+      "lesson": 28,
+      "card": 84,
+      "kind": "example",
+      "text": "这里有一把椅子。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-086-word",
+      "route": "h1",
+      "lesson": 28,
+      "card": 85,
+      "kind": "word",
+      "text": "床",
+      "expectedPinyin": "chuáng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-086-example",
+      "route": "h1",
+      "lesson": 28,
+      "card": 85,
+      "kind": "example",
+      "text": "房间里有一张床。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-087-word",
+      "route": "h1",
+      "lesson": 29,
+      "card": 86,
+      "kind": "word",
+      "text": "衣服",
+      "expectedPinyin": "yīfu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-087-example",
+      "route": "h1",
+      "lesson": 29,
+      "card": 86,
+      "kind": "example",
+      "text": "这件衣服很好看。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-088-word",
+      "route": "h1",
+      "lesson": 29,
+      "card": 87,
+      "kind": "word",
+      "text": "裤子",
+      "expectedPinyin": "kùzi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-088-example",
+      "route": "h1",
+      "lesson": 29,
+      "card": 87,
+      "kind": "example",
+      "text": "我买了一条裤子。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-089-word",
+      "route": "h1",
+      "lesson": 29,
+      "card": 88,
+      "kind": "word",
+      "text": "鞋",
+      "expectedPinyin": "xié",
+      "manualReview": false
+    },
+    {
+      "id": "h1-089-example",
+      "route": "h1",
+      "lesson": 29,
+      "card": 88,
+      "kind": "example",
+      "text": "我有一双黑色的鞋。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-090-word",
+      "route": "h1",
+      "lesson": 30,
+      "card": 89,
+      "kind": "word",
+      "text": "苹果",
+      "expectedPinyin": "píngguǒ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-090-example",
+      "route": "h1",
+      "lesson": 30,
+      "card": 89,
+      "kind": "example",
+      "text": "我吃了一个苹果。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-091-word",
+      "route": "h1",
+      "lesson": 30,
+      "card": 90,
+      "kind": "word",
+      "text": "香蕉",
+      "expectedPinyin": "xiāngjiāo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-091-example",
+      "route": "h1",
+      "lesson": 30,
+      "card": 90,
+      "kind": "example",
+      "text": "我买了两根香蕉。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-092-word",
+      "route": "h1",
+      "lesson": 30,
+      "card": 91,
+      "kind": "word",
+      "text": "西瓜",
+      "expectedPinyin": "xīguā",
+      "manualReview": false
+    },
+    {
+      "id": "h1-092-example",
+      "route": "h1",
+      "lesson": 30,
+      "card": 91,
+      "kind": "example",
+      "text": "这个西瓜很大。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-093-word",
+      "route": "h1",
+      "lesson": 31,
+      "card": 92,
+      "kind": "word",
+      "text": "咖啡",
+      "expectedPinyin": "kāfēi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-093-example",
+      "route": "h1",
+      "lesson": 31,
+      "card": 92,
+      "kind": "example",
+      "text": "我想喝咖啡。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-094-word",
+      "route": "h1",
+      "lesson": 31,
+      "card": 93,
+      "kind": "word",
+      "text": "牛奶",
+      "expectedPinyin": "niúnǎi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-094-example",
+      "route": "h1",
+      "lesson": 31,
+      "card": 93,
+      "kind": "example",
+      "text": "请给我一杯牛奶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-095-word",
+      "route": "h1",
+      "lesson": 31,
+      "card": 94,
+      "kind": "word",
+      "text": "杯",
+      "expectedPinyin": "bēi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-095-example",
+      "route": "h1",
+      "lesson": 31,
+      "card": 94,
+      "kind": "example",
+      "text": "我要两杯茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-096-word",
+      "route": "h1",
+      "lesson": 32,
+      "card": 95,
+      "kind": "word",
+      "text": "手",
+      "expectedPinyin": "shǒu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-096-example",
+      "route": "h1",
+      "lesson": 32,
+      "card": 95,
+      "kind": "example",
+      "text": "请洗手。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-097-word",
+      "route": "h1",
+      "lesson": 32,
+      "card": 96,
+      "kind": "word",
+      "text": "眼睛",
+      "expectedPinyin": "yǎnjing",
+      "manualReview": false
+    },
+    {
+      "id": "h1-097-example",
+      "route": "h1",
+      "lesson": 32,
+      "card": 96,
+      "kind": "example",
+      "text": "她的眼睛很大。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-098-word",
+      "route": "h1",
+      "lesson": 32,
+      "card": 97,
+      "kind": "word",
+      "text": "头",
+      "expectedPinyin": "tóu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-098-example",
+      "route": "h1",
+      "lesson": 32,
+      "card": 97,
+      "kind": "example",
+      "text": "我头疼。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-099-word",
+      "route": "h1",
+      "lesson": 33,
+      "card": 98,
+      "kind": "word",
+      "text": "开",
+      "expectedPinyin": "kāi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-099-example",
+      "route": "h1",
+      "lesson": 33,
+      "card": 98,
+      "kind": "example",
+      "text": "请开门。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-100-word",
+      "route": "h1",
+      "lesson": 33,
+      "card": 99,
+      "kind": "word",
+      "text": "关",
+      "expectedPinyin": "guān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-100-example",
+      "route": "h1",
+      "lesson": 33,
+      "card": 99,
+      "kind": "example",
+      "text": "请关灯。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-101-word",
+      "route": "h1",
+      "lesson": 33,
+      "card": 100,
+      "kind": "word",
+      "text": "写",
+      "expectedPinyin": "xiě",
+      "manualReview": false
+    },
+    {
+      "id": "h1-101-example",
+      "route": "h1",
+      "lesson": 33,
+      "card": 100,
+      "kind": "example",
+      "text": "请写你的名字。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-102-word",
+      "route": "h1",
+      "lesson": 34,
+      "card": 101,
+      "kind": "word",
+      "text": "谁",
+      "expectedPinyin": "shéi",
+      "manualReview": true
+    },
+    {
+      "id": "h1-102-example",
+      "route": "h1",
+      "lesson": 34,
+      "card": 101,
+      "kind": "example",
+      "text": "他是谁？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-103-word",
+      "route": "h1",
+      "lesson": 34,
+      "card": 102,
+      "kind": "word",
+      "text": "怎么",
+      "expectedPinyin": "zěnme",
+      "manualReview": false
+    },
+    {
+      "id": "h1-103-example",
+      "route": "h1",
+      "lesson": 34,
+      "card": 102,
+      "kind": "example",
+      "text": "这个字怎么写？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-104-word",
+      "route": "h1",
+      "lesson": 34,
+      "card": 103,
+      "kind": "word",
+      "text": "怎么样",
+      "expectedPinyin": "zěnmeyàng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-104-example",
+      "route": "h1",
+      "lesson": 34,
+      "card": 103,
+      "kind": "example",
+      "text": "今天的天气怎么样？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-105-word",
+      "route": "h1",
+      "lesson": 35,
+      "card": 104,
+      "kind": "word",
+      "text": "请",
+      "expectedPinyin": "qǐng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-105-example",
+      "route": "h1",
+      "lesson": 35,
+      "card": 104,
+      "kind": "example",
+      "text": "请坐。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-106-word",
+      "route": "h1",
+      "lesson": 35,
+      "card": 105,
+      "kind": "word",
+      "text": "对不起",
+      "expectedPinyin": "duìbuqǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-106-example",
+      "route": "h1",
+      "lesson": 35,
+      "card": 105,
+      "kind": "example",
+      "text": "对不起，我来晚了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-107-word",
+      "route": "h1",
+      "lesson": 35,
+      "card": 106,
+      "kind": "word",
+      "text": "没关系",
+      "expectedPinyin": "méi guānxi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-107-example",
+      "route": "h1",
+      "lesson": 35,
+      "card": 106,
+      "kind": "example",
+      "text": "没关系，请坐。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-108-word",
+      "route": "h1",
+      "lesson": 36,
+      "card": 107,
+      "kind": "word",
+      "text": "这里",
+      "expectedPinyin": "zhèlǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-108-example",
+      "route": "h1",
+      "lesson": 36,
+      "card": 107,
+      "kind": "example",
+      "text": "我在这里等你。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-109-word",
+      "route": "h1",
+      "lesson": 36,
+      "card": 108,
+      "kind": "word",
+      "text": "那里",
+      "expectedPinyin": "nàlǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-109-example",
+      "route": "h1",
+      "lesson": 36,
+      "card": 108,
+      "kind": "example",
+      "text": "商店在那里。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-110-word",
+      "route": "h1",
+      "lesson": 36,
+      "card": 109,
+      "kind": "word",
+      "text": "里面",
+      "expectedPinyin": "lǐmiàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-110-example",
+      "route": "h1",
+      "lesson": 36,
+      "card": 109,
+      "kind": "example",
+      "text": "书在包里面。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-111-word",
+      "route": "h1",
+      "lesson": 37,
+      "card": 110,
+      "kind": "word",
+      "text": "朋友",
+      "expectedPinyin": "péngyou",
+      "manualReview": false
+    },
+    {
+      "id": "h1-111-example",
+      "route": "h1",
+      "lesson": 37,
+      "card": 110,
+      "kind": "example",
+      "text": "她是我的朋友。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-112-word",
+      "route": "h1",
+      "lesson": 37,
+      "card": 111,
+      "kind": "word",
+      "text": "认识",
+      "expectedPinyin": "rènshi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-112-example",
+      "route": "h1",
+      "lesson": 37,
+      "card": 111,
+      "kind": "example",
+      "text": "很高兴认识你。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-113-word",
+      "route": "h1",
+      "lesson": 37,
+      "card": 112,
+      "kind": "word",
+      "text": "同学",
+      "expectedPinyin": "tóngxué",
+      "manualReview": false
+    },
+    {
+      "id": "h1-113-example",
+      "route": "h1",
+      "lesson": 37,
+      "card": 112,
+      "kind": "example",
+      "text": "他是我的同学。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-114-word",
+      "route": "h1",
+      "lesson": 38,
+      "card": 113,
+      "kind": "word",
+      "text": "中国",
+      "expectedPinyin": "Zhōngguó",
+      "manualReview": false
+    },
+    {
+      "id": "h1-114-example",
+      "route": "h1",
+      "lesson": 38,
+      "card": 113,
+      "kind": "example",
+      "text": "我想去中国。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-115-word",
+      "route": "h1",
+      "lesson": 38,
+      "card": 114,
+      "kind": "word",
+      "text": "越南",
+      "expectedPinyin": "Yuènán",
+      "manualReview": false
+    },
+    {
+      "id": "h1-115-example",
+      "route": "h1",
+      "lesson": 38,
+      "card": 114,
+      "kind": "example",
+      "text": "我来自越南。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-116-word",
+      "route": "h1",
+      "lesson": 38,
+      "card": 115,
+      "kind": "word",
+      "text": "汉语",
+      "expectedPinyin": "Hànyǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-116-example",
+      "route": "h1",
+      "lesson": 38,
+      "card": 115,
+      "kind": "example",
+      "text": "我会说一点汉语。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-117-word",
+      "route": "h1",
+      "lesson": 39,
+      "card": 116,
+      "kind": "word",
+      "text": "昨天",
+      "expectedPinyin": "zuótiān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-117-example",
+      "route": "h1",
+      "lesson": 39,
+      "card": 116,
+      "kind": "example",
+      "text": "我昨天在家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-118-word",
+      "route": "h1",
+      "lesson": 39,
+      "card": 117,
+      "kind": "word",
+      "text": "去过",
+      "expectedPinyin": "qùguo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-118-example",
+      "route": "h1",
+      "lesson": 39,
+      "card": 117,
+      "kind": "example",
+      "text": "我去过上海。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-119-word",
+      "route": "h1",
+      "lesson": 39,
+      "card": 118,
+      "kind": "word",
+      "text": "回来",
+      "expectedPinyin": "huílai",
+      "manualReview": false
+    },
+    {
+      "id": "h1-119-example",
+      "route": "h1",
+      "lesson": 39,
+      "card": 118,
+      "kind": "example",
+      "text": "他昨天回来了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-120-word",
+      "route": "h1",
+      "lesson": 40,
+      "card": 119,
+      "kind": "word",
+      "text": "小",
+      "expectedPinyin": "xiǎo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-120-example",
+      "route": "h1",
+      "lesson": 40,
+      "card": 119,
+      "kind": "example",
+      "text": "这张桌子很小。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-121-word",
+      "route": "h1",
+      "lesson": 40,
+      "card": 120,
+      "kind": "word",
+      "text": "长",
+      "expectedPinyin": "cháng",
+      "manualReview": true
+    },
+    {
+      "id": "h1-121-example",
+      "route": "h1",
+      "lesson": 40,
+      "card": 120,
+      "kind": "example",
+      "text": "这条路很长。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-122-word",
+      "route": "h1",
+      "lesson": 40,
+      "card": 121,
+      "kind": "word",
+      "text": "短",
+      "expectedPinyin": "duǎn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-122-example",
+      "route": "h1",
+      "lesson": 40,
+      "card": 121,
+      "kind": "example",
+      "text": "这条裤子太短了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-123-word",
+      "route": "h1",
+      "lesson": 41,
+      "card": 122,
+      "kind": "word",
+      "text": "新",
+      "expectedPinyin": "xīn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-123-example",
+      "route": "h1",
+      "lesson": 41,
+      "card": 122,
+      "kind": "example",
+      "text": "这是我的新书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-124-word",
+      "route": "h1",
+      "lesson": 41,
+      "card": 123,
+      "kind": "word",
+      "text": "旧",
+      "expectedPinyin": "jiù",
+      "manualReview": false
+    },
+    {
+      "id": "h1-124-example",
+      "route": "h1",
+      "lesson": 41,
+      "card": 123,
+      "kind": "example",
+      "text": "这辆车很旧。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-125-word",
+      "route": "h1",
+      "lesson": 41,
+      "card": 124,
+      "kind": "word",
+      "text": "干净",
+      "expectedPinyin": "gānjìng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-125-example",
+      "route": "h1",
+      "lesson": 41,
+      "card": 124,
+      "kind": "example",
+      "text": "房间很干净。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-126-word",
+      "route": "h1",
+      "lesson": 42,
+      "card": 125,
+      "kind": "word",
+      "text": "猫",
+      "expectedPinyin": "māo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-126-example",
+      "route": "h1",
+      "lesson": 42,
+      "card": 125,
+      "kind": "example",
+      "text": "我有一只猫。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-127-word",
+      "route": "h1",
+      "lesson": 42,
+      "card": 126,
+      "kind": "word",
+      "text": "狗",
+      "expectedPinyin": "gǒu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-127-example",
+      "route": "h1",
+      "lesson": 42,
+      "card": 126,
+      "kind": "example",
+      "text": "这只狗很大。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-128-word",
+      "route": "h1",
+      "lesson": 42,
+      "card": 127,
+      "kind": "word",
+      "text": "鸟",
+      "expectedPinyin": "niǎo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-128-example",
+      "route": "h1",
+      "lesson": 42,
+      "card": 127,
+      "kind": "example",
+      "text": "树上有一只鸟。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-129-word",
+      "route": "h1",
+      "lesson": 43,
+      "card": 128,
+      "kind": "word",
+      "text": "外面",
+      "expectedPinyin": "wàimiàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-129-example",
+      "route": "h1",
+      "lesson": 43,
+      "card": 128,
+      "kind": "example",
+      "text": "我在外面等你。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-130-word",
+      "route": "h1",
+      "lesson": 43,
+      "card": 129,
+      "kind": "word",
+      "text": "上面",
+      "expectedPinyin": "shàngmiàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-130-example",
+      "route": "h1",
+      "lesson": 43,
+      "card": 129,
+      "kind": "example",
+      "text": "书在桌子上面。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-131-word",
+      "route": "h1",
+      "lesson": 43,
+      "card": 130,
+      "kind": "word",
+      "text": "下面",
+      "expectedPinyin": "xiàmiàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-131-example",
+      "route": "h1",
+      "lesson": 43,
+      "card": 130,
+      "kind": "example",
+      "text": "猫在椅子下面。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-132-word",
+      "route": "h1",
+      "lesson": 44,
+      "card": 131,
+      "kind": "word",
+      "text": "汽车",
+      "expectedPinyin": "qìchē",
+      "manualReview": false
+    },
+    {
+      "id": "h1-132-example",
+      "route": "h1",
+      "lesson": 44,
+      "card": 131,
+      "kind": "example",
+      "text": "我家有一辆汽车。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-133-word",
+      "route": "h1",
+      "lesson": 44,
+      "card": 132,
+      "kind": "word",
+      "text": "公共汽车",
+      "expectedPinyin": "gōnggòng qìchē",
+      "manualReview": false
+    },
+    {
+      "id": "h1-133-example",
+      "route": "h1",
+      "lesson": 44,
+      "card": 132,
+      "kind": "example",
+      "text": "我坐公共汽车去学校。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-134-word",
+      "route": "h1",
+      "lesson": 44,
+      "card": 133,
+      "kind": "word",
+      "text": "飞机",
+      "expectedPinyin": "fēijī",
+      "manualReview": false
+    },
+    {
+      "id": "h1-134-example",
+      "route": "h1",
+      "lesson": 44,
+      "card": 133,
+      "kind": "example",
+      "text": "我坐飞机去北京。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-135-word",
+      "route": "h1",
+      "lesson": 45,
+      "card": 134,
+      "kind": "word",
+      "text": "字",
+      "expectedPinyin": "zì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-135-example",
+      "route": "h1",
+      "lesson": 45,
+      "card": 134,
+      "kind": "example",
+      "text": "这个字怎么读？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-136-word",
+      "route": "h1",
+      "lesson": 45,
+      "card": 135,
+      "kind": "word",
+      "text": "读",
+      "expectedPinyin": "dú",
+      "manualReview": false
+    },
+    {
+      "id": "h1-136-example",
+      "route": "h1",
+      "lesson": 45,
+      "card": 135,
+      "kind": "example",
+      "text": "请读这个字。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-137-word",
+      "route": "h1",
+      "lesson": 45,
+      "card": 136,
+      "kind": "word",
+      "text": "说",
+      "expectedPinyin": "shuō",
+      "manualReview": false
+    },
+    {
+      "id": "h1-137-example",
+      "route": "h1",
+      "lesson": 45,
+      "card": 136,
+      "kind": "example",
+      "text": "我说汉语。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-138-word",
+      "route": "h1",
+      "lesson": 46,
+      "card": 137,
+      "kind": "word",
+      "text": "想",
+      "expectedPinyin": "xiǎng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-138-example",
+      "route": "h1",
+      "lesson": 46,
+      "card": 137,
+      "kind": "example",
+      "text": "我想喝水。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-139-word",
+      "route": "h1",
+      "lesson": 46,
+      "card": 138,
+      "kind": "word",
+      "text": "要",
+      "expectedPinyin": "yào",
+      "manualReview": false
+    },
+    {
+      "id": "h1-139-example",
+      "route": "h1",
+      "lesson": 46,
+      "card": 138,
+      "kind": "example",
+      "text": "我要两个苹果。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-140-word",
+      "route": "h1",
+      "lesson": 46,
+      "card": 139,
+      "kind": "word",
+      "text": "饿",
+      "expectedPinyin": "è",
+      "manualReview": false
+    },
+    {
+      "id": "h1-140-example",
+      "route": "h1",
+      "lesson": 46,
+      "card": 139,
+      "kind": "example",
+      "text": "我饿了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-141-word",
+      "route": "h1",
+      "lesson": 47,
+      "card": 140,
+      "kind": "word",
+      "text": "鸡蛋",
+      "expectedPinyin": "jīdàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-141-example",
+      "route": "h1",
+      "lesson": 47,
+      "card": 140,
+      "kind": "example",
+      "text": "我早饭吃鸡蛋。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-142-word",
+      "route": "h1",
+      "lesson": 47,
+      "card": 141,
+      "kind": "word",
+      "text": "面条",
+      "expectedPinyin": "miàntiáo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-142-example",
+      "route": "h1",
+      "lesson": 47,
+      "card": 141,
+      "kind": "example",
+      "text": "我想吃面条。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-143-word",
+      "route": "h1",
+      "lesson": 47,
+      "card": 142,
+      "kind": "word",
+      "text": "菜",
+      "expectedPinyin": "cài",
+      "manualReview": false
+    },
+    {
+      "id": "h1-143-example",
+      "route": "h1",
+      "lesson": 47,
+      "card": 142,
+      "kind": "example",
+      "text": "这道菜很好吃。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-144-word",
+      "route": "h1",
+      "lesson": 48,
+      "card": 143,
+      "kind": "word",
+      "text": "不客气",
+      "expectedPinyin": "bú kèqi",
+      "manualReview": false
+    },
+    {
+      "id": "h1-144-example",
+      "route": "h1",
+      "lesson": 48,
+      "card": 143,
+      "kind": "example",
+      "text": "谢谢你！不客气！",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-145-word",
+      "route": "h1",
+      "lesson": 48,
+      "card": 144,
+      "kind": "word",
+      "text": "再",
+      "expectedPinyin": "zài",
+      "manualReview": false
+    },
+    {
+      "id": "h1-145-example",
+      "route": "h1",
+      "lesson": 48,
+      "card": 144,
+      "kind": "example",
+      "text": "请再说一遍。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-146-word",
+      "route": "h1",
+      "lesson": 48,
+      "card": 145,
+      "kind": "word",
+      "text": "慢",
+      "expectedPinyin": "màn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-146-example",
+      "route": "h1",
+      "lesson": 48,
+      "card": 145,
+      "kind": "example",
+      "text": "请说慢一点。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-147-word",
+      "route": "h1",
+      "lesson": 49,
+      "card": 146,
+      "kind": "word",
+      "text": "零",
+      "expectedPinyin": "líng",
+      "manualReview": false
+    },
+    {
+      "id": "h1-147-example",
+      "route": "h1",
+      "lesson": 49,
+      "card": 146,
+      "kind": "example",
+      "text": "这个号码有一个零。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-148-word",
+      "route": "h1",
+      "lesson": 49,
+      "card": 147,
+      "kind": "word",
+      "text": "六",
+      "expectedPinyin": "liù",
+      "manualReview": false
+    },
+    {
+      "id": "h1-148-example",
+      "route": "h1",
+      "lesson": 49,
+      "card": 147,
+      "kind": "example",
+      "text": "我家有六把椅子。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-149-word",
+      "route": "h1",
+      "lesson": 49,
+      "card": 148,
+      "kind": "word",
+      "text": "九",
+      "expectedPinyin": "jiǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-149-example",
+      "route": "h1",
+      "lesson": 49,
+      "card": 148,
+      "kind": "example",
+      "text": "现在九点。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-150-word",
+      "route": "h1",
+      "lesson": 50,
+      "card": 149,
+      "kind": "word",
+      "text": "三",
+      "expectedPinyin": "sān",
+      "manualReview": false
+    },
+    {
+      "id": "h1-150-example",
+      "route": "h1",
+      "lesson": 50,
+      "card": 149,
+      "kind": "example",
+      "text": "我有三本书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-151-word",
+      "route": "h1",
+      "lesson": 50,
+      "card": 150,
+      "kind": "word",
+      "text": "四",
+      "expectedPinyin": "sì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-151-example",
+      "route": "h1",
+      "lesson": 50,
+      "card": 150,
+      "kind": "example",
+      "text": "下午四点见。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-152-word",
+      "route": "h1",
+      "lesson": 50,
+      "card": 151,
+      "kind": "word",
+      "text": "五",
+      "expectedPinyin": "wǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-152-example",
+      "route": "h1",
+      "lesson": 50,
+      "card": 151,
+      "kind": "example",
+      "text": "我有五个苹果。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-153-word",
+      "route": "h1",
+      "lesson": 51,
+      "card": 152,
+      "kind": "word",
+      "text": "二",
+      "expectedPinyin": "èr",
+      "manualReview": false
+    },
+    {
+      "id": "h1-153-example",
+      "route": "h1",
+      "lesson": 51,
+      "card": 152,
+      "kind": "example",
+      "text": "我的号码里有一个二。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-154-word",
+      "route": "h1",
+      "lesson": 51,
+      "card": 153,
+      "kind": "word",
+      "text": "七",
+      "expectedPinyin": "qī",
+      "manualReview": false
+    },
+    {
+      "id": "h1-154-example",
+      "route": "h1",
+      "lesson": 51,
+      "card": 153,
+      "kind": "example",
+      "text": "今天七号。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-155-word",
+      "route": "h1",
+      "lesson": 51,
+      "card": 154,
+      "kind": "word",
+      "text": "年",
+      "expectedPinyin": "nián",
+      "manualReview": false
+    },
+    {
+      "id": "h1-155-example",
+      "route": "h1",
+      "lesson": 51,
+      "card": 154,
+      "kind": "example",
+      "text": "我学了一年汉语。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-156-word",
+      "route": "h1",
+      "lesson": 52,
+      "card": 155,
+      "kind": "word",
+      "text": "吃",
+      "expectedPinyin": "chī",
+      "manualReview": false
+    },
+    {
+      "id": "h1-156-example",
+      "route": "h1",
+      "lesson": 52,
+      "card": 155,
+      "kind": "example",
+      "text": "我中午吃面条。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-157-word",
+      "route": "h1",
+      "lesson": 52,
+      "card": 156,
+      "kind": "word",
+      "text": "喝",
+      "expectedPinyin": "hē",
+      "manualReview": false
+    },
+    {
+      "id": "h1-157-example",
+      "route": "h1",
+      "lesson": 52,
+      "card": 156,
+      "kind": "example",
+      "text": "他喝茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-158-word",
+      "route": "h1",
+      "lesson": 52,
+      "card": 157,
+      "kind": "word",
+      "text": "渴",
+      "expectedPinyin": "kě",
+      "manualReview": false
+    },
+    {
+      "id": "h1-158-example",
+      "route": "h1",
+      "lesson": 52,
+      "card": 157,
+      "kind": "example",
+      "text": "我渴了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-159-word",
+      "route": "h1",
+      "lesson": 53,
+      "card": 158,
+      "kind": "word",
+      "text": "是",
+      "expectedPinyin": "shì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-159-example",
+      "route": "h1",
+      "lesson": 53,
+      "card": 158,
+      "kind": "example",
+      "text": "我是老师。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-160-word",
+      "route": "h1",
+      "lesson": 53,
+      "card": 159,
+      "kind": "word",
+      "text": "的",
+      "expectedPinyin": "de",
+      "manualReview": true
+    },
+    {
+      "id": "h1-160-example",
+      "route": "h1",
+      "lesson": 53,
+      "card": 159,
+      "kind": "example",
+      "text": "那是我的手机。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-161-word",
+      "route": "h1",
+      "lesson": 53,
+      "card": 160,
+      "kind": "word",
+      "text": "们",
+      "expectedPinyin": "men",
+      "manualReview": true
+    },
+    {
+      "id": "h1-161-example",
+      "route": "h1",
+      "lesson": 53,
+      "card": 160,
+      "kind": "example",
+      "text": "我们是朋友。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-162-word",
+      "route": "h1",
+      "lesson": 54,
+      "card": 161,
+      "kind": "word",
+      "text": "呢",
+      "expectedPinyin": "ne",
+      "manualReview": true
+    },
+    {
+      "id": "h1-162-example",
+      "route": "h1",
+      "lesson": 54,
+      "card": 161,
+      "kind": "example",
+      "text": "我很好，你呢？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-163-word",
+      "route": "h1",
+      "lesson": 54,
+      "card": 162,
+      "kind": "word",
+      "text": "对",
+      "expectedPinyin": "duì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-163-example",
+      "route": "h1",
+      "lesson": 54,
+      "card": 162,
+      "kind": "example",
+      "text": "对，这是我的书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-164-word",
+      "route": "h1",
+      "lesson": 54,
+      "card": 163,
+      "kind": "word",
+      "text": "不是",
+      "expectedPinyin": "bú shì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-164-example",
+      "route": "h1",
+      "lesson": 54,
+      "card": 163,
+      "kind": "example",
+      "text": "我不是老师。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-165-word",
+      "route": "h1",
+      "lesson": 55,
+      "card": 164,
+      "kind": "word",
+      "text": "中午",
+      "expectedPinyin": "zhōngwǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-165-example",
+      "route": "h1",
+      "lesson": 55,
+      "card": 164,
+      "kind": "example",
+      "text": "我中午吃饭。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-166-word",
+      "route": "h1",
+      "lesson": 55,
+      "card": 165,
+      "kind": "word",
+      "text": "下午",
+      "expectedPinyin": "xiàwǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-166-example",
+      "route": "h1",
+      "lesson": 55,
+      "card": 165,
+      "kind": "example",
+      "text": "我们下午见。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-167-word",
+      "route": "h1",
+      "lesson": 55,
+      "card": 166,
+      "kind": "word",
+      "text": "上午",
+      "expectedPinyin": "shàngwǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-167-example",
+      "route": "h1",
+      "lesson": 55,
+      "card": 166,
+      "kind": "example",
+      "text": "我上午九点上课。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-168-word",
+      "route": "h1",
+      "lesson": 56,
+      "card": 167,
+      "kind": "word",
+      "text": "手机",
+      "expectedPinyin": "shǒujī",
+      "manualReview": false
+    },
+    {
+      "id": "h1-168-example",
+      "route": "h1",
+      "lesson": 56,
+      "card": 167,
+      "kind": "example",
+      "text": "我的手机在桌子上。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-169-word",
+      "route": "h1",
+      "lesson": 56,
+      "card": 168,
+      "kind": "word",
+      "text": "电脑",
+      "expectedPinyin": "diànnǎo",
+      "manualReview": false
+    },
+    {
+      "id": "h1-169-example",
+      "route": "h1",
+      "lesson": 56,
+      "card": 168,
+      "kind": "example",
+      "text": "我用电脑学习。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-170-word",
+      "route": "h1",
+      "lesson": 56,
+      "card": 169,
+      "kind": "word",
+      "text": "电视",
+      "expectedPinyin": "diànshì",
+      "manualReview": false
+    },
+    {
+      "id": "h1-170-example",
+      "route": "h1",
+      "lesson": 56,
+      "card": 169,
+      "kind": "example",
+      "text": "爸爸在看电视。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-171-word",
+      "route": "h1",
+      "lesson": 57,
+      "card": 170,
+      "kind": "word",
+      "text": "路",
+      "expectedPinyin": "lù",
+      "manualReview": false
+    },
+    {
+      "id": "h1-171-example",
+      "route": "h1",
+      "lesson": 57,
+      "card": 170,
+      "kind": "example",
+      "text": "这条路很宽。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-172-word",
+      "route": "h1",
+      "lesson": 57,
+      "card": 171,
+      "kind": "word",
+      "text": "门",
+      "expectedPinyin": "mén",
+      "manualReview": false
+    },
+    {
+      "id": "h1-172-example",
+      "route": "h1",
+      "lesson": 57,
+      "card": 171,
+      "kind": "example",
+      "text": "请关门。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-173-word",
+      "route": "h1",
+      "lesson": 57,
+      "card": 172,
+      "kind": "word",
+      "text": "站",
+      "expectedPinyin": "zhàn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-173-example",
+      "route": "h1",
+      "lesson": 57,
+      "card": 172,
+      "kind": "example",
+      "text": "车站在哪儿？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-174-word",
+      "route": "h1",
+      "lesson": 58,
+      "card": 173,
+      "kind": "word",
+      "text": "笔",
+      "expectedPinyin": "bǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-174-example",
+      "route": "h1",
+      "lesson": 58,
+      "card": 173,
+      "kind": "example",
+      "text": "我有一支笔。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-175-word",
+      "route": "h1",
+      "lesson": 58,
+      "card": 174,
+      "kind": "word",
+      "text": "纸",
+      "expectedPinyin": "zhǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h1-175-example",
+      "route": "h1",
+      "lesson": 58,
+      "card": 174,
+      "kind": "example",
+      "text": "请给我一张纸。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-176-word",
+      "route": "h1",
+      "lesson": 58,
+      "card": 175,
+      "kind": "word",
+      "text": "本",
+      "expectedPinyin": "běn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-176-example",
+      "route": "h1",
+      "lesson": 58,
+      "card": 175,
+      "kind": "example",
+      "text": "我买了两本书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-177-word",
+      "route": "h1",
+      "lesson": 59,
+      "card": 176,
+      "kind": "word",
+      "text": "问",
+      "expectedPinyin": "wèn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-177-example",
+      "route": "h1",
+      "lesson": 59,
+      "card": 176,
+      "kind": "example",
+      "text": "我想问一个问题。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-178-word",
+      "route": "h1",
+      "lesson": 59,
+      "card": 177,
+      "kind": "word",
+      "text": "回答",
+      "expectedPinyin": "huídá",
+      "manualReview": false
+    },
+    {
+      "id": "h1-178-example",
+      "route": "h1",
+      "lesson": 59,
+      "card": 177,
+      "kind": "example",
+      "text": "请回答这个问题。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-179-word",
+      "route": "h1",
+      "lesson": 59,
+      "card": 178,
+      "kind": "word",
+      "text": "知道",
+      "expectedPinyin": "zhīdào",
+      "manualReview": false
+    },
+    {
+      "id": "h1-179-example",
+      "route": "h1",
+      "lesson": 59,
+      "card": 178,
+      "kind": "example",
+      "text": "我不知道。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-180-word",
+      "route": "h1",
+      "lesson": 60,
+      "card": 179,
+      "kind": "word",
+      "text": "和",
+      "expectedPinyin": "hé",
+      "manualReview": false
+    },
+    {
+      "id": "h1-180-example",
+      "route": "h1",
+      "lesson": 60,
+      "card": 179,
+      "kind": "example",
+      "text": "我和朋友去学校。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-181-word",
+      "route": "h1",
+      "lesson": 60,
+      "card": 180,
+      "kind": "word",
+      "text": "都",
+      "expectedPinyin": "dōu",
+      "manualReview": false
+    },
+    {
+      "id": "h1-181-example",
+      "route": "h1",
+      "lesson": 60,
+      "card": 180,
+      "kind": "example",
+      "text": "我们都喜欢喝茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h1-182-word",
+      "route": "h1",
+      "lesson": 60,
+      "card": 181,
+      "kind": "word",
+      "text": "很",
+      "expectedPinyin": "hěn",
+      "manualReview": false
+    },
+    {
+      "id": "h1-182-example",
+      "route": "h1",
+      "lesson": 60,
+      "card": 181,
+      "kind": "example",
+      "text": "今天很冷。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-001-word",
+      "route": "h2",
+      "lesson": 1,
+      "card": 0,
+      "kind": "word",
+      "text": "姓",
+      "expectedPinyin": "xìng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-001-example",
+      "route": "h2",
+      "lesson": 1,
+      "card": 0,
+      "kind": "example",
+      "text": "我姓李。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-002-word",
+      "route": "h2",
+      "lesson": 1,
+      "card": 1,
+      "kind": "word",
+      "text": "姓名",
+      "expectedPinyin": "xìngmíng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-002-example",
+      "route": "h2",
+      "lesson": 1,
+      "card": 1,
+      "kind": "example",
+      "text": "请写姓名。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-003-word",
+      "route": "h2",
+      "lesson": 1,
+      "card": 2,
+      "kind": "word",
+      "text": "介绍",
+      "expectedPinyin": "jièshào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-003-example",
+      "route": "h2",
+      "lesson": 1,
+      "card": 2,
+      "kind": "example",
+      "text": "我来介绍一下。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-004-word",
+      "route": "h2",
+      "lesson": 1,
+      "card": 3,
+      "kind": "word",
+      "text": "自己",
+      "expectedPinyin": "zìjǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-004-example",
+      "route": "h2",
+      "lesson": 1,
+      "card": 3,
+      "kind": "example",
+      "text": "我自己来。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-005-word",
+      "route": "h2",
+      "lesson": 2,
+      "card": 4,
+      "kind": "word",
+      "text": "出发",
+      "expectedPinyin": "chūfā",
+      "manualReview": false
+    },
+    {
+      "id": "h2-005-example",
+      "route": "h2",
+      "lesson": 2,
+      "card": 4,
+      "kind": "example",
+      "text": "我们八点出发。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-006-word",
+      "route": "h2",
+      "lesson": 2,
+      "card": 5,
+      "kind": "word",
+      "text": "到达",
+      "expectedPinyin": "dàodá",
+      "manualReview": false
+    },
+    {
+      "id": "h2-006-example",
+      "route": "h2",
+      "lesson": 2,
+      "card": 5,
+      "kind": "example",
+      "text": "我们下午到达北京。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-007-word",
+      "route": "h2",
+      "lesson": 2,
+      "card": 6,
+      "kind": "word",
+      "text": "附近",
+      "expectedPinyin": "fùjìn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-007-example",
+      "route": "h2",
+      "lesson": 2,
+      "card": 6,
+      "kind": "example",
+      "text": "附近有一家饭店。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-008-word",
+      "route": "h2",
+      "lesson": 3,
+      "card": 7,
+      "kind": "word",
+      "text": "准备",
+      "expectedPinyin": "zhǔnbèi",
+      "manualReview": false
+    },
+    {
+      "id": "h2-008-example",
+      "route": "h2",
+      "lesson": 3,
+      "card": 7,
+      "kind": "example",
+      "text": "我准备明天出门。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-009-word",
+      "route": "h2",
+      "lesson": 3,
+      "card": 8,
+      "kind": "word",
+      "text": "已经",
+      "expectedPinyin": "yǐjīng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-009-example",
+      "route": "h2",
+      "lesson": 3,
+      "card": 8,
+      "kind": "example",
+      "text": "他已经回家了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-010-word",
+      "route": "h2",
+      "lesson": 3,
+      "card": 9,
+      "kind": "word",
+      "text": "以后",
+      "expectedPinyin": "yǐhòu",
+      "manualReview": false
+    },
+    {
+      "id": "h2-010-example",
+      "route": "h2",
+      "lesson": 3,
+      "card": 9,
+      "kind": "example",
+      "text": "下班以后我们见面。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-011-word",
+      "route": "h2",
+      "lesson": 4,
+      "card": 10,
+      "kind": "word",
+      "text": "便宜",
+      "expectedPinyin": "piányi",
+      "manualReview": false
+    },
+    {
+      "id": "h2-011-example",
+      "route": "h2",
+      "lesson": 4,
+      "card": 10,
+      "kind": "example",
+      "text": "这件衣服很便宜。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-012-word",
+      "route": "h2",
+      "lesson": 4,
+      "card": 11,
+      "kind": "word",
+      "text": "贵",
+      "expectedPinyin": "guì",
+      "manualReview": false
+    },
+    {
+      "id": "h2-012-example",
+      "route": "h2",
+      "lesson": 4,
+      "card": 11,
+      "kind": "example",
+      "text": "这个太贵了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-013-word",
+      "route": "h2",
+      "lesson": 4,
+      "card": 12,
+      "kind": "word",
+      "text": "比较",
+      "expectedPinyin": "bǐjiào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-013-example",
+      "route": "h2",
+      "lesson": 4,
+      "card": 12,
+      "kind": "example",
+      "text": "这家店比较便宜。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-014-word",
+      "route": "h2",
+      "lesson": 5,
+      "card": 13,
+      "kind": "word",
+      "text": "休息",
+      "expectedPinyin": "xiūxi",
+      "manualReview": false
+    },
+    {
+      "id": "h2-014-example",
+      "route": "h2",
+      "lesson": 5,
+      "card": 13,
+      "kind": "example",
+      "text": "你先休息一下。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-015-word",
+      "route": "h2",
+      "lesson": 5,
+      "card": 14,
+      "kind": "word",
+      "text": "运动",
+      "expectedPinyin": "yùndòng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-015-example",
+      "route": "h2",
+      "lesson": 5,
+      "card": 14,
+      "kind": "example",
+      "text": "我每天运动。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-016-word",
+      "route": "h2",
+      "lesson": 5,
+      "card": 15,
+      "kind": "word",
+      "text": "舒服",
+      "expectedPinyin": "shūfu",
+      "manualReview": false
+    },
+    {
+      "id": "h2-016-example",
+      "route": "h2",
+      "lesson": 5,
+      "card": 15,
+      "kind": "example",
+      "text": "我今天不太舒服。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-017-word",
+      "route": "h2",
+      "lesson": 6,
+      "card": 16,
+      "kind": "word",
+      "text": "比",
+      "expectedPinyin": "bǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-017-example",
+      "route": "h2",
+      "lesson": 6,
+      "card": 16,
+      "kind": "example",
+      "text": "今天比昨天冷。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-018-word",
+      "route": "h2",
+      "lesson": 6,
+      "card": 17,
+      "kind": "word",
+      "text": "更",
+      "expectedPinyin": "gèng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-018-example",
+      "route": "h2",
+      "lesson": 6,
+      "card": 17,
+      "kind": "example",
+      "text": "这件更好。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-019-word",
+      "route": "h2",
+      "lesson": 6,
+      "card": 18,
+      "kind": "word",
+      "text": "一样",
+      "expectedPinyin": "yíyàng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-019-example",
+      "route": "h2",
+      "lesson": 6,
+      "card": 18,
+      "kind": "example",
+      "text": "这两本书一样大。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-020-word",
+      "route": "h2",
+      "lesson": 7,
+      "card": 19,
+      "kind": "word",
+      "text": "因为",
+      "expectedPinyin": "yīnwèi",
+      "manualReview": false
+    },
+    {
+      "id": "h2-020-example",
+      "route": "h2",
+      "lesson": 7,
+      "card": 19,
+      "kind": "example",
+      "text": "因为下雨，我没去。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-021-word",
+      "route": "h2",
+      "lesson": 7,
+      "card": 20,
+      "kind": "word",
+      "text": "所以",
+      "expectedPinyin": "suǒyǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-021-example",
+      "route": "h2",
+      "lesson": 7,
+      "card": 20,
+      "kind": "example",
+      "text": "我很累，所以想休息。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-022-word",
+      "route": "h2",
+      "lesson": 7,
+      "card": 21,
+      "kind": "word",
+      "text": "但是",
+      "expectedPinyin": "dànshì",
+      "manualReview": false
+    },
+    {
+      "id": "h2-022-example",
+      "route": "h2",
+      "lesson": 7,
+      "card": 21,
+      "kind": "example",
+      "text": "我想去，但是没有时间。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-023-word",
+      "route": "h2",
+      "lesson": 8,
+      "card": 22,
+      "kind": "word",
+      "text": "以前",
+      "expectedPinyin": "yǐqián",
+      "manualReview": false
+    },
+    {
+      "id": "h2-023-example",
+      "route": "h2",
+      "lesson": 8,
+      "card": 22,
+      "kind": "example",
+      "text": "我以前住在上海。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-024-word",
+      "route": "h2",
+      "lesson": 8,
+      "card": 23,
+      "kind": "word",
+      "text": "过",
+      "expectedPinyin": "guo",
+      "manualReview": true
+    },
+    {
+      "id": "h2-024-example",
+      "route": "h2",
+      "lesson": 8,
+      "card": 23,
+      "kind": "example",
+      "text": "我去过北京。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-025-word",
+      "route": "h2",
+      "lesson": 8,
+      "card": 24,
+      "kind": "word",
+      "text": "从来",
+      "expectedPinyin": "cónglái",
+      "manualReview": false
+    },
+    {
+      "id": "h2-025-example",
+      "route": "h2",
+      "lesson": 8,
+      "card": 24,
+      "kind": "example",
+      "text": "我从来没去过那里。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-026-word",
+      "route": "h2",
+      "lesson": 9,
+      "card": 25,
+      "kind": "word",
+      "text": "见面",
+      "expectedPinyin": "jiànmiàn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-026-example",
+      "route": "h2",
+      "lesson": 9,
+      "card": 25,
+      "kind": "example",
+      "text": "我们明天见面吧。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-027-word",
+      "route": "h2",
+      "lesson": 9,
+      "card": 26,
+      "kind": "word",
+      "text": "约",
+      "expectedPinyin": "yuē",
+      "manualReview": false
+    },
+    {
+      "id": "h2-027-example",
+      "route": "h2",
+      "lesson": 9,
+      "card": 26,
+      "kind": "example",
+      "text": "我约了一个朋友。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-028-word",
+      "route": "h2",
+      "lesson": 9,
+      "card": 27,
+      "kind": "word",
+      "text": "改",
+      "expectedPinyin": "gǎi",
+      "manualReview": false
+    },
+    {
+      "id": "h2-028-example",
+      "route": "h2",
+      "lesson": 9,
+      "card": 27,
+      "kind": "example",
+      "text": "我们改一下时间吧。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-029-word",
+      "route": "h2",
+      "lesson": 10,
+      "card": 28,
+      "kind": "word",
+      "text": "可以",
+      "expectedPinyin": "kěyǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-029-example",
+      "route": "h2",
+      "lesson": 10,
+      "card": 28,
+      "kind": "example",
+      "text": "我可以进来吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-030-word",
+      "route": "h2",
+      "lesson": 10,
+      "card": 29,
+      "kind": "word",
+      "text": "会",
+      "expectedPinyin": "huì",
+      "manualReview": false
+    },
+    {
+      "id": "h2-030-example",
+      "route": "h2",
+      "lesson": 10,
+      "card": 29,
+      "kind": "example",
+      "text": "她会说汉语。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-031-word",
+      "route": "h2",
+      "lesson": 10,
+      "card": 30,
+      "kind": "word",
+      "text": "能",
+      "expectedPinyin": "néng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-031-example",
+      "route": "h2",
+      "lesson": 10,
+      "card": 30,
+      "kind": "example",
+      "text": "今天我不能去。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-032-word",
+      "route": "h2",
+      "lesson": 11,
+      "card": 31,
+      "kind": "word",
+      "text": "经常",
+      "expectedPinyin": "jīngcháng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-032-example",
+      "route": "h2",
+      "lesson": 11,
+      "card": 31,
+      "kind": "example",
+      "text": "我经常坐地铁。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-033-word",
+      "route": "h2",
+      "lesson": 11,
+      "card": 32,
+      "kind": "word",
+      "text": "有时候",
+      "expectedPinyin": "yǒu shíhou",
+      "manualReview": false
+    },
+    {
+      "id": "h2-033-example",
+      "route": "h2",
+      "lesson": 11,
+      "card": 32,
+      "kind": "example",
+      "text": "有时候我走路上班。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-034-word",
+      "route": "h2",
+      "lesson": 11,
+      "card": 33,
+      "kind": "word",
+      "text": "总是",
+      "expectedPinyin": "zǒngshì",
+      "manualReview": false
+    },
+    {
+      "id": "h2-034-example",
+      "route": "h2",
+      "lesson": 11,
+      "card": 33,
+      "kind": "example",
+      "text": "他总是很早到。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-035-word",
+      "route": "h2",
+      "lesson": 12,
+      "card": 34,
+      "kind": "word",
+      "text": "正在",
+      "expectedPinyin": "zhèngzài",
+      "manualReview": false
+    },
+    {
+      "id": "h2-035-example",
+      "route": "h2",
+      "lesson": 12,
+      "card": 34,
+      "kind": "example",
+      "text": "我正在看书。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-036-word",
+      "route": "h2",
+      "lesson": 12,
+      "card": 35,
+      "kind": "word",
+      "text": "着",
+      "expectedPinyin": "zhe",
+      "manualReview": true
+    },
+    {
+      "id": "h2-036-example",
+      "route": "h2",
+      "lesson": 12,
+      "card": 35,
+      "kind": "example",
+      "text": "门开着。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-037-word",
+      "route": "h2",
+      "lesson": 12,
+      "card": 36,
+      "kind": "word",
+      "text": "等",
+      "expectedPinyin": "děng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-037-example",
+      "route": "h2",
+      "lesson": 12,
+      "card": 36,
+      "kind": "example",
+      "text": "我正在等你。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-038-word",
+      "route": "h2",
+      "lesson": 13,
+      "card": 37,
+      "kind": "word",
+      "text": "左边",
+      "expectedPinyin": "zuǒbian",
+      "manualReview": false
+    },
+    {
+      "id": "h2-038-example",
+      "route": "h2",
+      "lesson": 13,
+      "card": 37,
+      "kind": "example",
+      "text": "银行在左边。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-039-word",
+      "route": "h2",
+      "lesson": 13,
+      "card": 38,
+      "kind": "word",
+      "text": "右边",
+      "expectedPinyin": "yòubian",
+      "manualReview": false
+    },
+    {
+      "id": "h2-039-example",
+      "route": "h2",
+      "lesson": 13,
+      "card": 38,
+      "kind": "example",
+      "text": "商店在右边。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-040-word",
+      "route": "h2",
+      "lesson": 13,
+      "card": 39,
+      "kind": "word",
+      "text": "一直",
+      "expectedPinyin": "yìzhí",
+      "manualReview": false
+    },
+    {
+      "id": "h2-040-example",
+      "route": "h2",
+      "lesson": 13,
+      "card": 39,
+      "kind": "example",
+      "text": "请一直往前走。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-041-word",
+      "route": "h2",
+      "lesson": 14,
+      "card": 40,
+      "kind": "word",
+      "text": "菜单",
+      "expectedPinyin": "càidān",
+      "manualReview": false
+    },
+    {
+      "id": "h2-041-example",
+      "route": "h2",
+      "lesson": 14,
+      "card": 40,
+      "kind": "example",
+      "text": "请给我一份菜单。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-042-word",
+      "route": "h2",
+      "lesson": 14,
+      "card": 41,
+      "kind": "word",
+      "text": "点菜",
+      "expectedPinyin": "diǎncài",
+      "manualReview": false
+    },
+    {
+      "id": "h2-042-example",
+      "route": "h2",
+      "lesson": 14,
+      "card": 41,
+      "kind": "example",
+      "text": "我们可以点菜了吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-043-word",
+      "route": "h2",
+      "lesson": 14,
+      "card": 42,
+      "kind": "word",
+      "text": "味道",
+      "expectedPinyin": "wèidào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-043-example",
+      "route": "h2",
+      "lesson": 14,
+      "card": 42,
+      "kind": "example",
+      "text": "这道菜味道很好。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-044-word",
+      "route": "h2",
+      "lesson": 15,
+      "card": 43,
+      "kind": "word",
+      "text": "高兴",
+      "expectedPinyin": "gāoxìng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-044-example",
+      "route": "h2",
+      "lesson": 15,
+      "card": 43,
+      "kind": "example",
+      "text": "见到你我很高兴。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-045-word",
+      "route": "h2",
+      "lesson": 15,
+      "card": 44,
+      "kind": "word",
+      "text": "担心",
+      "expectedPinyin": "dānxīn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-045-example",
+      "route": "h2",
+      "lesson": 15,
+      "card": 44,
+      "kind": "example",
+      "text": "别担心。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-046-word",
+      "route": "h2",
+      "lesson": 15,
+      "card": 45,
+      "kind": "word",
+      "text": "觉得",
+      "expectedPinyin": "juéde",
+      "manualReview": false
+    },
+    {
+      "id": "h2-046-example",
+      "route": "h2",
+      "lesson": 15,
+      "card": 45,
+      "kind": "example",
+      "text": "我觉得这个办法很好。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-047-word",
+      "route": "h2",
+      "lesson": 16,
+      "card": 46,
+      "kind": "word",
+      "text": "预订",
+      "expectedPinyin": "yùdìng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-047-example",
+      "route": "h2",
+      "lesson": 16,
+      "card": 46,
+      "kind": "example",
+      "text": "我想预订一个房间。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-048-word",
+      "route": "h2",
+      "lesson": 16,
+      "card": 47,
+      "kind": "word",
+      "text": "单人间",
+      "expectedPinyin": "dānrénjiān",
+      "manualReview": false
+    },
+    {
+      "id": "h2-048-example",
+      "route": "h2",
+      "lesson": 16,
+      "card": 47,
+      "kind": "example",
+      "text": "还有单人间吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-049-word",
+      "route": "h2",
+      "lesson": 16,
+      "card": 48,
+      "kind": "word",
+      "text": "入住",
+      "expectedPinyin": "rùzhù",
+      "manualReview": false
+    },
+    {
+      "id": "h2-049-example",
+      "route": "h2",
+      "lesson": 16,
+      "card": 48,
+      "kind": "example",
+      "text": "我们下午入住。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-050-word",
+      "route": "h2",
+      "lesson": 17,
+      "card": 49,
+      "kind": "word",
+      "text": "车票",
+      "expectedPinyin": "chēpiào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-050-example",
+      "route": "h2",
+      "lesson": 17,
+      "card": 49,
+      "kind": "example",
+      "text": "我想买一张车票。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-051-word",
+      "route": "h2",
+      "lesson": 17,
+      "card": 50,
+      "kind": "word",
+      "text": "往返",
+      "expectedPinyin": "wǎngfǎn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-051-example",
+      "route": "h2",
+      "lesson": 17,
+      "card": 50,
+      "kind": "example",
+      "text": "我需要一张往返票。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-052-word",
+      "route": "h2",
+      "lesson": 17,
+      "card": 51,
+      "kind": "word",
+      "text": "改签",
+      "expectedPinyin": "gǎiqiān",
+      "manualReview": false
+    },
+    {
+      "id": "h2-052-example",
+      "route": "h2",
+      "lesson": 17,
+      "card": 51,
+      "kind": "example",
+      "text": "这张票可以改签吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-053-word",
+      "route": "h2",
+      "lesson": 18,
+      "card": 52,
+      "kind": "word",
+      "text": "打算",
+      "expectedPinyin": "dǎsuàn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-053-example",
+      "route": "h2",
+      "lesson": 18,
+      "card": 52,
+      "kind": "example",
+      "text": "我打算明天去看朋友。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-054-word",
+      "route": "h2",
+      "lesson": 18,
+      "card": 53,
+      "kind": "word",
+      "text": "计划",
+      "expectedPinyin": "jìhuà",
+      "manualReview": false
+    },
+    {
+      "id": "h2-054-example",
+      "route": "h2",
+      "lesson": 18,
+      "card": 53,
+      "kind": "example",
+      "text": "我们的计划变了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-055-word",
+      "route": "h2",
+      "lesson": 18,
+      "card": 54,
+      "kind": "word",
+      "text": "决定",
+      "expectedPinyin": "juédìng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-055-example",
+      "route": "h2",
+      "lesson": 18,
+      "card": 54,
+      "kind": "example",
+      "text": "我决定先学习汉语。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-056-word",
+      "route": "h2",
+      "lesson": 19,
+      "card": 55,
+      "kind": "word",
+      "text": "完",
+      "expectedPinyin": "wán",
+      "manualReview": false
+    },
+    {
+      "id": "h2-056-example",
+      "route": "h2",
+      "lesson": 19,
+      "card": 55,
+      "kind": "example",
+      "text": "我看完这本书了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-057-word",
+      "route": "h2",
+      "lesson": 19,
+      "card": 56,
+      "kind": "word",
+      "text": "懂",
+      "expectedPinyin": "dǒng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-057-example",
+      "route": "h2",
+      "lesson": 19,
+      "card": 56,
+      "kind": "example",
+      "text": "我听懂了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-058-word",
+      "route": "h2",
+      "lesson": 19,
+      "card": 57,
+      "kind": "word",
+      "text": "到",
+      "expectedPinyin": "dào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-058-example",
+      "route": "h2",
+      "lesson": 19,
+      "card": 57,
+      "kind": "example",
+      "text": "我找到钥匙了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-059-word",
+      "route": "h2",
+      "lesson": 20,
+      "card": 58,
+      "kind": "word",
+      "text": "如果",
+      "expectedPinyin": "rúguǒ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-059-example",
+      "route": "h2",
+      "lesson": 20,
+      "card": 58,
+      "kind": "example",
+      "text": "如果下雨，我就不去。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-060-word",
+      "route": "h2",
+      "lesson": 20,
+      "card": 59,
+      "kind": "word",
+      "text": "就",
+      "expectedPinyin": "jiù",
+      "manualReview": false
+    },
+    {
+      "id": "h2-060-example",
+      "route": "h2",
+      "lesson": 20,
+      "card": 59,
+      "kind": "example",
+      "text": "有时间我就来。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-061-word",
+      "route": "h2",
+      "lesson": 20,
+      "card": 60,
+      "kind": "word",
+      "text": "一定",
+      "expectedPinyin": "yídìng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-061-example",
+      "route": "h2",
+      "lesson": 20,
+      "card": 60,
+      "kind": "example",
+      "text": "我一定准时到。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-062-word",
+      "route": "h2",
+      "lesson": 21,
+      "card": 61,
+      "kind": "word",
+      "text": "电话",
+      "expectedPinyin": "diànhuà",
+      "manualReview": false
+    },
+    {
+      "id": "h2-062-example",
+      "route": "h2",
+      "lesson": 21,
+      "card": 61,
+      "kind": "example",
+      "text": "我给你打电话。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-063-word",
+      "route": "h2",
+      "lesson": 21,
+      "card": 62,
+      "kind": "word",
+      "text": "接",
+      "expectedPinyin": "jiē",
+      "manualReview": false
+    },
+    {
+      "id": "h2-063-example",
+      "route": "h2",
+      "lesson": 21,
+      "card": 62,
+      "kind": "example",
+      "text": "他没接电话。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-064-word",
+      "route": "h2",
+      "lesson": 21,
+      "card": 63,
+      "kind": "word",
+      "text": "号码",
+      "expectedPinyin": "hàomǎ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-064-example",
+      "route": "h2",
+      "lesson": 21,
+      "card": 63,
+      "kind": "example",
+      "text": "你的电话号码是多少？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-065-word",
+      "route": "h2",
+      "lesson": 22,
+      "card": 64,
+      "kind": "word",
+      "text": "或者",
+      "expectedPinyin": "huòzhě",
+      "manualReview": false
+    },
+    {
+      "id": "h2-065-example",
+      "route": "h2",
+      "lesson": 22,
+      "card": 64,
+      "kind": "example",
+      "text": "我们坐公交车或者地铁。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-066-word",
+      "route": "h2",
+      "lesson": 22,
+      "card": 65,
+      "kind": "word",
+      "text": "还是",
+      "expectedPinyin": "háishi",
+      "manualReview": false
+    },
+    {
+      "id": "h2-066-example",
+      "route": "h2",
+      "lesson": 22,
+      "card": 65,
+      "kind": "example",
+      "text": "你喝茶还是咖啡？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-067-word",
+      "route": "h2",
+      "lesson": 22,
+      "card": 66,
+      "kind": "word",
+      "text": "最好",
+      "expectedPinyin": "zuìhǎo",
+      "manualReview": false
+    },
+    {
+      "id": "h2-067-example",
+      "route": "h2",
+      "lesson": 22,
+      "card": 66,
+      "kind": "example",
+      "text": "你最好早点出发。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-068-word",
+      "route": "h2",
+      "lesson": 23,
+      "card": 67,
+      "kind": "word",
+      "text": "先",
+      "expectedPinyin": "xiān",
+      "manualReview": false
+    },
+    {
+      "id": "h2-068-example",
+      "route": "h2",
+      "lesson": 23,
+      "card": 67,
+      "kind": "example",
+      "text": "我先吃饭。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-069-word",
+      "route": "h2",
+      "lesson": 23,
+      "card": 68,
+      "kind": "word",
+      "text": "然后",
+      "expectedPinyin": "ránhòu",
+      "manualReview": false
+    },
+    {
+      "id": "h2-069-example",
+      "route": "h2",
+      "lesson": 23,
+      "card": 68,
+      "kind": "example",
+      "text": "吃完饭，然后去散步。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-070-word",
+      "route": "h2",
+      "lesson": 23,
+      "card": 69,
+      "kind": "word",
+      "text": "最后",
+      "expectedPinyin": "zuìhòu",
+      "manualReview": false
+    },
+    {
+      "id": "h2-070-example",
+      "route": "h2",
+      "lesson": 23,
+      "card": 69,
+      "kind": "example",
+      "text": "最后我们回家。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-071-word",
+      "route": "h2",
+      "lesson": 24,
+      "card": 70,
+      "kind": "word",
+      "text": "特别",
+      "expectedPinyin": "tèbié",
+      "manualReview": false
+    },
+    {
+      "id": "h2-071-example",
+      "route": "h2",
+      "lesson": 24,
+      "card": 70,
+      "kind": "example",
+      "text": "今天特别冷。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-072-word",
+      "route": "h2",
+      "lesson": 24,
+      "card": 71,
+      "kind": "word",
+      "text": "有点儿",
+      "expectedPinyin": "yǒudiǎnr",
+      "manualReview": false
+    },
+    {
+      "id": "h2-072-example",
+      "route": "h2",
+      "lesson": 24,
+      "card": 71,
+      "kind": "example",
+      "text": "我有点儿累。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-073-word",
+      "route": "h2",
+      "lesson": 24,
+      "card": 72,
+      "kind": "word",
+      "text": "非常",
+      "expectedPinyin": "fēicháng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-073-example",
+      "route": "h2",
+      "lesson": 24,
+      "card": 72,
+      "kind": "example",
+      "text": "我非常喜欢这里。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-074-word",
+      "route": "h2",
+      "lesson": 25,
+      "card": 73,
+      "kind": "word",
+      "text": "邀请",
+      "expectedPinyin": "yāoqǐng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-074-example",
+      "route": "h2",
+      "lesson": 25,
+      "card": 73,
+      "kind": "example",
+      "text": "我想邀请你参加活动。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-075-word",
+      "route": "h2",
+      "lesson": 25,
+      "card": 74,
+      "kind": "word",
+      "text": "参加",
+      "expectedPinyin": "cānjiā",
+      "manualReview": false
+    },
+    {
+      "id": "h2-075-example",
+      "route": "h2",
+      "lesson": 25,
+      "card": 74,
+      "kind": "example",
+      "text": "我会参加聚会。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-076-word",
+      "route": "h2",
+      "lesson": 25,
+      "card": 75,
+      "kind": "word",
+      "text": "可惜",
+      "expectedPinyin": "kěxī",
+      "manualReview": false
+    },
+    {
+      "id": "h2-076-example",
+      "route": "h2",
+      "lesson": 25,
+      "card": 75,
+      "kind": "example",
+      "text": "可惜我今天没时间。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-077-word",
+      "route": "h2",
+      "lesson": 26,
+      "card": 76,
+      "kind": "word",
+      "text": "丢",
+      "expectedPinyin": "diū",
+      "manualReview": false
+    },
+    {
+      "id": "h2-077-example",
+      "route": "h2",
+      "lesson": 26,
+      "card": 76,
+      "kind": "example",
+      "text": "我的钥匙丢了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-078-word",
+      "route": "h2",
+      "lesson": 26,
+      "card": 77,
+      "kind": "word",
+      "text": "找",
+      "expectedPinyin": "zhǎo",
+      "manualReview": false
+    },
+    {
+      "id": "h2-078-example",
+      "route": "h2",
+      "lesson": 26,
+      "card": 77,
+      "kind": "example",
+      "text": "我在找手机。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-079-word",
+      "route": "h2",
+      "lesson": 26,
+      "card": 78,
+      "kind": "word",
+      "text": "找到",
+      "expectedPinyin": "zhǎodào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-079-example",
+      "route": "h2",
+      "lesson": 26,
+      "card": 78,
+      "kind": "example",
+      "text": "我找到手机了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-080-word",
+      "route": "h2",
+      "lesson": 27,
+      "card": 79,
+      "kind": "word",
+      "text": "快递",
+      "expectedPinyin": "kuàidì",
+      "manualReview": false
+    },
+    {
+      "id": "h2-080-example",
+      "route": "h2",
+      "lesson": 27,
+      "card": 79,
+      "kind": "example",
+      "text": "我的快递到了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-081-word",
+      "route": "h2",
+      "lesson": 27,
+      "card": 80,
+      "kind": "word",
+      "text": "地址",
+      "expectedPinyin": "dìzhǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-081-example",
+      "route": "h2",
+      "lesson": 27,
+      "card": 80,
+      "kind": "example",
+      "text": "请告诉我你的地址。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-082-word",
+      "route": "h2",
+      "lesson": 27,
+      "card": 81,
+      "kind": "word",
+      "text": "签收",
+      "expectedPinyin": "qiānshōu",
+      "manualReview": false
+    },
+    {
+      "id": "h2-082-example",
+      "route": "h2",
+      "lesson": 27,
+      "card": 81,
+      "kind": "example",
+      "text": "我已经签收了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-083-word",
+      "route": "h2",
+      "lesson": 28,
+      "card": 82,
+      "kind": "word",
+      "text": "退货",
+      "expectedPinyin": "tuìhuò",
+      "manualReview": false
+    },
+    {
+      "id": "h2-083-example",
+      "route": "h2",
+      "lesson": 28,
+      "card": 82,
+      "kind": "example",
+      "text": "我想退货。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-084-word",
+      "route": "h2",
+      "lesson": 28,
+      "card": 83,
+      "kind": "word",
+      "text": "换",
+      "expectedPinyin": "huàn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-084-example",
+      "route": "h2",
+      "lesson": 28,
+      "card": 83,
+      "kind": "example",
+      "text": "我想换一件大的。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-085-word",
+      "route": "h2",
+      "lesson": 28,
+      "card": 84,
+      "kind": "word",
+      "text": "合适",
+      "expectedPinyin": "héshì",
+      "manualReview": false
+    },
+    {
+      "id": "h2-085-example",
+      "route": "h2",
+      "lesson": 28,
+      "card": 84,
+      "kind": "example",
+      "text": "这个大小不合适。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-086-word",
+      "route": "h2",
+      "lesson": 29,
+      "card": 85,
+      "kind": "word",
+      "text": "以前",
+      "expectedPinyin": "yǐqián",
+      "manualReview": false
+    },
+    {
+      "id": "h2-086-example",
+      "route": "h2",
+      "lesson": 29,
+      "card": 85,
+      "kind": "example",
+      "text": "我以前不喝茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-087-word",
+      "route": "h2",
+      "lesson": 29,
+      "card": 86,
+      "kind": "word",
+      "text": "后来",
+      "expectedPinyin": "hòulái",
+      "manualReview": false
+    },
+    {
+      "id": "h2-087-example",
+      "route": "h2",
+      "lesson": 29,
+      "card": 86,
+      "kind": "example",
+      "text": "后来我开始喝茶。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-088-word",
+      "route": "h2",
+      "lesson": 29,
+      "card": 87,
+      "kind": "word",
+      "text": "习惯",
+      "expectedPinyin": "xíguàn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-088-example",
+      "route": "h2",
+      "lesson": 29,
+      "card": 87,
+      "kind": "example",
+      "text": "我习惯早起。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-089-word",
+      "route": "h2",
+      "lesson": 30,
+      "card": 88,
+      "kind": "word",
+      "text": "一边",
+      "expectedPinyin": "yìbiān",
+      "manualReview": false
+    },
+    {
+      "id": "h2-089-example",
+      "route": "h2",
+      "lesson": 30,
+      "card": 88,
+      "kind": "example",
+      "text": "我一边走路一边听音乐。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-090-word",
+      "route": "h2",
+      "lesson": 30,
+      "card": 89,
+      "kind": "word",
+      "text": "同时",
+      "expectedPinyin": "tóngshí",
+      "manualReview": false
+    },
+    {
+      "id": "h2-090-example",
+      "route": "h2",
+      "lesson": 30,
+      "card": 89,
+      "kind": "example",
+      "text": "两件事可以同时进行。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-091-word",
+      "route": "h2",
+      "lesson": 30,
+      "card": 90,
+      "kind": "word",
+      "text": "聊天",
+      "expectedPinyin": "liáotiān",
+      "manualReview": false
+    },
+    {
+      "id": "h2-091-example",
+      "route": "h2",
+      "lesson": 30,
+      "card": 90,
+      "kind": "example",
+      "text": "我们一边喝茶一边聊天。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-092-word",
+      "route": "h2",
+      "lesson": 31,
+      "card": 91,
+      "kind": "word",
+      "text": "生病",
+      "expectedPinyin": "shēngbìng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-092-example",
+      "route": "h2",
+      "lesson": 31,
+      "card": 91,
+      "kind": "example",
+      "text": "他生病了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-093-word",
+      "route": "h2",
+      "lesson": 31,
+      "card": 92,
+      "kind": "word",
+      "text": "请假",
+      "expectedPinyin": "qǐngjià",
+      "manualReview": false
+    },
+    {
+      "id": "h2-093-example",
+      "route": "h2",
+      "lesson": 31,
+      "card": 92,
+      "kind": "example",
+      "text": "我今天请假。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-094-word",
+      "route": "h2",
+      "lesson": 31,
+      "card": 93,
+      "kind": "word",
+      "text": "照顾",
+      "expectedPinyin": "zhàogù",
+      "manualReview": false
+    },
+    {
+      "id": "h2-094-example",
+      "route": "h2",
+      "lesson": 31,
+      "card": 93,
+      "kind": "example",
+      "text": "她在家照顾孩子。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-095-word",
+      "route": "h2",
+      "lesson": 32,
+      "card": 94,
+      "kind": "word",
+      "text": "变",
+      "expectedPinyin": "biàn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-095-example",
+      "route": "h2",
+      "lesson": 32,
+      "card": 94,
+      "kind": "example",
+      "text": "天气变冷了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-096-word",
+      "route": "h2",
+      "lesson": 32,
+      "card": 95,
+      "kind": "word",
+      "text": "越来越",
+      "expectedPinyin": "yuèláiyuè",
+      "manualReview": false
+    },
+    {
+      "id": "h2-096-example",
+      "route": "h2",
+      "lesson": 32,
+      "card": 95,
+      "kind": "example",
+      "text": "天气越来越冷。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-097-word",
+      "route": "h2",
+      "lesson": 32,
+      "card": 96,
+      "kind": "word",
+      "text": "开始",
+      "expectedPinyin": "kāishǐ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-097-example",
+      "route": "h2",
+      "lesson": 32,
+      "card": 96,
+      "kind": "example",
+      "text": "我开始学习汉语了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-098-word",
+      "route": "h2",
+      "lesson": 33,
+      "card": 97,
+      "kind": "word",
+      "text": "离",
+      "expectedPinyin": "lí",
+      "manualReview": false
+    },
+    {
+      "id": "h2-098-example",
+      "route": "h2",
+      "lesson": 33,
+      "card": 97,
+      "kind": "example",
+      "text": "学校离我家很近。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-099-word",
+      "route": "h2",
+      "lesson": 33,
+      "card": 98,
+      "kind": "word",
+      "text": "远",
+      "expectedPinyin": "yuǎn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-099-example",
+      "route": "h2",
+      "lesson": 33,
+      "card": 98,
+      "kind": "example",
+      "text": "车站离这里很远。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-100-word",
+      "route": "h2",
+      "lesson": 33,
+      "card": 99,
+      "kind": "word",
+      "text": "近",
+      "expectedPinyin": "jìn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-100-example",
+      "route": "h2",
+      "lesson": 33,
+      "card": 99,
+      "kind": "example",
+      "text": "商店离我家很近。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-101-word",
+      "route": "h2",
+      "lesson": 34,
+      "card": 100,
+      "kind": "word",
+      "text": "借",
+      "expectedPinyin": "jiè",
+      "manualReview": false
+    },
+    {
+      "id": "h2-101-example",
+      "route": "h2",
+      "lesson": 34,
+      "card": 100,
+      "kind": "example",
+      "text": "我能借你的笔吗？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-102-word",
+      "route": "h2",
+      "lesson": 34,
+      "card": 101,
+      "kind": "word",
+      "text": "还",
+      "expectedPinyin": "huán",
+      "manualReview": true
+    },
+    {
+      "id": "h2-102-example",
+      "route": "h2",
+      "lesson": 34,
+      "card": 101,
+      "kind": "example",
+      "text": "明天我还给你。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-103-word",
+      "route": "h2",
+      "lesson": 34,
+      "card": 102,
+      "kind": "word",
+      "text": "帮忙",
+      "expectedPinyin": "bāngmáng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-103-example",
+      "route": "h2",
+      "lesson": 34,
+      "card": 102,
+      "kind": "example",
+      "text": "谢谢你帮忙。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-104-word",
+      "route": "h2",
+      "lesson": 35,
+      "card": 103,
+      "kind": "word",
+      "text": "小时",
+      "expectedPinyin": "xiǎoshí",
+      "manualReview": false
+    },
+    {
+      "id": "h2-104-example",
+      "route": "h2",
+      "lesson": 35,
+      "card": 103,
+      "kind": "example",
+      "text": "我学习了两个小时。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-105-word",
+      "route": "h2",
+      "lesson": 35,
+      "card": 104,
+      "kind": "word",
+      "text": "多久",
+      "expectedPinyin": "duōjiǔ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-105-example",
+      "route": "h2",
+      "lesson": 35,
+      "card": 104,
+      "kind": "example",
+      "text": "你等了多久？",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-106-word",
+      "route": "h2",
+      "lesson": 35,
+      "card": 105,
+      "kind": "word",
+      "text": "半天",
+      "expectedPinyin": "bàntiān",
+      "manualReview": false
+    },
+    {
+      "id": "h2-106-example",
+      "route": "h2",
+      "lesson": 35,
+      "card": 105,
+      "kind": "example",
+      "text": "我找了半天。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-107-word",
+      "route": "h2",
+      "lesson": 36,
+      "card": 106,
+      "kind": "word",
+      "text": "快要",
+      "expectedPinyin": "kuàiyào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-107-example",
+      "route": "h2",
+      "lesson": 36,
+      "card": 106,
+      "kind": "example",
+      "text": "快要下雨了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-108-word",
+      "route": "h2",
+      "lesson": 36,
+      "card": 107,
+      "kind": "word",
+      "text": "马上",
+      "expectedPinyin": "mǎshàng",
+      "manualReview": false
+    },
+    {
+      "id": "h2-108-example",
+      "route": "h2",
+      "lesson": 36,
+      "card": 107,
+      "kind": "example",
+      "text": "我马上回来。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-109-word",
+      "route": "h2",
+      "lesson": 36,
+      "card": 108,
+      "kind": "word",
+      "text": "迟到",
+      "expectedPinyin": "chídào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-109-example",
+      "route": "h2",
+      "lesson": 36,
+      "card": 108,
+      "kind": "example",
+      "text": "我今天迟到了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-110-word",
+      "route": "h2",
+      "lesson": 37,
+      "card": 109,
+      "kind": "word",
+      "text": "得",
+      "expectedPinyin": "de",
+      "manualReview": true
+    },
+    {
+      "id": "h2-110-example",
+      "route": "h2",
+      "lesson": 37,
+      "card": 109,
+      "kind": "example",
+      "text": "他说得很快。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-111-word",
+      "route": "h2",
+      "lesson": 37,
+      "card": 110,
+      "kind": "word",
+      "text": "清楚",
+      "expectedPinyin": "qīngchu",
+      "manualReview": false
+    },
+    {
+      "id": "h2-111-example",
+      "route": "h2",
+      "lesson": 37,
+      "card": 110,
+      "kind": "example",
+      "text": "你说得很清楚。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-112-word",
+      "route": "h2",
+      "lesson": 37,
+      "card": 111,
+      "kind": "word",
+      "text": "认真",
+      "expectedPinyin": "rènzhēn",
+      "manualReview": false
+    },
+    {
+      "id": "h2-112-example",
+      "route": "h2",
+      "lesson": 37,
+      "card": 111,
+      "kind": "example",
+      "text": "她学得很认真。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-113-word",
+      "route": "h2",
+      "lesson": 38,
+      "card": 112,
+      "kind": "word",
+      "text": "虽然",
+      "expectedPinyin": "suīrán",
+      "manualReview": false
+    },
+    {
+      "id": "h2-113-example",
+      "route": "h2",
+      "lesson": 38,
+      "card": 112,
+      "kind": "example",
+      "text": "虽然很累，我还是想去。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-114-word",
+      "route": "h2",
+      "lesson": 38,
+      "card": 113,
+      "kind": "word",
+      "text": "仍然",
+      "expectedPinyin": "réngrán",
+      "manualReview": false
+    },
+    {
+      "id": "h2-114-example",
+      "route": "h2",
+      "lesson": 38,
+      "card": 113,
+      "kind": "example",
+      "text": "他仍然在学习。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-115-word",
+      "route": "h2",
+      "lesson": 38,
+      "card": 114,
+      "kind": "word",
+      "text": "不过",
+      "expectedPinyin": "búguò",
+      "manualReview": false
+    },
+    {
+      "id": "h2-115-example",
+      "route": "h2",
+      "lesson": 38,
+      "card": 114,
+      "kind": "example",
+      "text": "很贵，不过很好用。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-116-word",
+      "route": "h2",
+      "lesson": 39,
+      "card": 115,
+      "kind": "word",
+      "text": "练习",
+      "expectedPinyin": "liànxí",
+      "manualReview": false
+    },
+    {
+      "id": "h2-116-example",
+      "route": "h2",
+      "lesson": 39,
+      "card": 115,
+      "kind": "example",
+      "text": "我每天练习发音。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-117-word",
+      "route": "h2",
+      "lesson": 39,
+      "card": 116,
+      "kind": "word",
+      "text": "方法",
+      "expectedPinyin": "fāngfǎ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-117-example",
+      "route": "h2",
+      "lesson": 39,
+      "card": 116,
+      "kind": "example",
+      "text": "这个方法很有用。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-118-word",
+      "route": "h2",
+      "lesson": 39,
+      "card": 117,
+      "kind": "word",
+      "text": "进步",
+      "expectedPinyin": "jìnbù",
+      "manualReview": false
+    },
+    {
+      "id": "h2-118-example",
+      "route": "h2",
+      "lesson": 39,
+      "card": 117,
+      "kind": "example",
+      "text": "你的汉语进步了。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-119-word",
+      "route": "h2",
+      "lesson": 40,
+      "card": 118,
+      "kind": "word",
+      "text": "遇到",
+      "expectedPinyin": "yùdào",
+      "manualReview": false
+    },
+    {
+      "id": "h2-119-example",
+      "route": "h2",
+      "lesson": 40,
+      "card": 118,
+      "kind": "example",
+      "text": "我遇到了一个问题。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-120-word",
+      "route": "h2",
+      "lesson": 40,
+      "card": 119,
+      "kind": "word",
+      "text": "解决",
+      "expectedPinyin": "jiějué",
+      "manualReview": false
+    },
+    {
+      "id": "h2-120-example",
+      "route": "h2",
+      "lesson": 40,
+      "card": 119,
+      "kind": "example",
+      "text": "我们一起解决问题。",
+      "expectedPinyin": null,
+      "manualReview": true
+    },
+    {
+      "id": "h2-121-word",
+      "route": "h2",
+      "lesson": 40,
+      "card": 120,
+      "kind": "word",
+      "text": "办法",
+      "expectedPinyin": "bànfǎ",
+      "manualReview": false
+    },
+    {
+      "id": "h2-121-example",
+      "route": "h2",
+      "lesson": 40,
+      "card": 120,
+      "kind": "example",
+      "text": "我们想想办法吧。",
+      "expectedPinyin": null,
+      "manualReview": true
+    }
+  ]
+}
