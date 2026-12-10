@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "stage": "RC3 batch 1; no new approvals",
+  "baseline": {
+    "commit": "9ba48f2fc6450aff69e4687278a8b94002148a90",
+    "targets": 988,
+    "preview": 228,
+    "files": 217,
+    "missing": 760,
+    "commercial": 0
+  },
+  "goal": {
+    "preview": 494,
+    "additional": 266
+  },
+  "remaining": {
+    "word": 213,
+    "example": 418,
+    "unit": 129
+  },
+  "priorities": [
+    "office",
+    "whole utterances",
+    "HSK words"
+  ],
+  "sourcePolicy": {
+    "commons": "exact Lingua Libre cmn complete source title, or pinyin filename plus explicit Mandarin, exact Han transcript and self-recorded evidence; individual allowed CC licenses; source SHA1 and SHA256; no known synthetic recording",
+    "excluded": [
+      "OpenSLR 38, 47, 68, 123: CC BY-NC-ND",
+      "AISHELL-1: Apache label but academic-use wording requires clarification",
+      "VoxCPM2: no independent language and rights approval"
+    ]
+  },
+  "batch": {
+    "limit": 48,
+    "oneRecordingPerTarget": true,
+    "dualAsr": "same pinned models and exact normalized text",
+    "technical": "same RC2 criteria",
+    "rateLimit": "stop on HTTP 429",
+    "commercial": "unchanged",
+    "review": "not independently certified",
+    "publication": "only eligible native learning preview, existing registry entries unchanged; no promise of 50% from one batch"
+  },
+  "scope": {
+    "MP-001": "expand discovery",
+    "MP-002": "bounded MP3 batch",
+    "MP-003": "automated eligible preview",
+    "MP-004": "complete example targets eligible",
+    "MP-005": "complete correct answer targets eligible",
+    "MP-006": "office prioritized",
+    "MP-007": "existing player regression plus deployment check"
+  },
+  "blockers": [
+    "Exact corpus coverage unknown; native sources may not cover 266 more targets.",
+    "Independent Mandarin reviewer and authorized AI rights reviewer unavailable; no mass synthetic publication.",
+    "Android playback still requires real device check."
+  ]
+}
