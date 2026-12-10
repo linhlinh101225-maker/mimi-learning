@@ -1,0 +1,85 @@
+name: MIMI 02E dual ASR cross-check
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02e-asr.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  production:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        route: [h1, h2]
+        voice: [zf_001, zm_009]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      ROUTE: ${{ matrix.route }}
+      VOICE: ${{ matrix.voice }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned runtime
+        run: |
+          python -m pip install sherpa-onnx==1.12.26 onnx==1.17.0 numpy==1.26.4 soundfile==0.13.1
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          command -v ffmpeg
+          command -v ffprobe
+          ffmpeg -version
+          ffprobe -version
+          python -c "import shutil; assert shutil.which('ffmpeg') and shutil.which('ffprobe')"
+      - name: Download official model package
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/mimi-model" "$RUNNER_TEMP/mimi-candidates"
+          curl --fail --location --retry 2 --max-time 240 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2 -o "$RUNNER_TEMP/mimi-model/model.tar.bz2"
+          echo "259c9c8bc906d6078e4e0570421885dabb68b539c2f970fcbb890a58eeaf3e9c  $RUNNER_TEMP/mimi-model/model.tar.bz2" | sha256sum -c
+          tar -xjf "$RUNNER_TEMP/mimi-model/model.tar.bz2" -C "$RUNNER_TEMP/mimi-model"
+          find "$RUNNER_TEMP/mimi-model" -name model.int8.onnx -type f
+      - name: Verify model metadata and voice IDs
+        run: |
+          python - <<'PY'
+          import os, pathlib, onnx, json
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"mimi-model"
+          paths=list(root.rglob("model.int8.onnx"))
+          assert len(paths)==1, paths
+          meta={p.key:p.value for p in onnx.load(str(paths[0]),load_external_data=False).metadata_props}
+          print("Metadata:", {k:meta.get(k) for k in ["model_type","language","sample_rate","n_speakers","model_url"]})
+          speakers=dict(item.split("->") for item in meta["speaker2id"].split(","))
+          data=json.loads(pathlib.Path("audio/production-targets.json").read_text())
+          for v in data["voices"]:
+              assert int(speakers[v["id"]])==v["sid"], (v,speakers.get(v["id"]))
+              print("Verified speaker:",v["id"],v["sid"])
+          PY
+      - name: Download independent recognition models
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/asr"
+          cd "$RUNNER_TEMP/asr"
+          for model in sherpa-onnx-paraformer-zh-small-2024-03-09 sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17; do
+            curl --fail --location --retry 2 --max-time 300 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$model.tar.bz2" -o "$model.tar.bz2"
+            sha256sum "$model.tar.bz2"
+            tar -xjf "$model.tar.bz2"
+            test -s "$model/model.int8.onnx"
+            test -s "$model/tokens.txt"
+            sha256sum "$model/model.int8.onnx" "$model/tokens.txt"
+          done
+      - name: Reproduce candidate audio and verify original identity
+        run: |
+          set -eu
+          MODEL="$(dirname "$(find "$RUNNER_TEMP/mimi-model" -name model.int8.onnx -type f)")"
+          python tools/generate_hsk_audio.py --model "$MODEL" --targets audio/production-targets.json --out "$RUNNER_TEMP/mimi-candidates" --route "$ROUTE" --voice "$VOICE"
+      - name: Blind dual ASR and compare exact original hashes
+        run: |
+          python tools/validate_hsk_asr_02e.py --candidates "$RUNNER_TEMP/mimi-candidates" --paraformer "$RUNNER_TEMP/asr/sherpa-onnx-paraformer-zh-small-2024-03-09" --sensevoice "$RUNNER_TEMP/asr/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17" --route "$ROUTE" --voice "$VOICE"
+      - name: Clean all unreleased audio
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/mimi-candidates" "$RUNNER_TEMP/mimi-model" "$RUNNER_TEMP/asr"
