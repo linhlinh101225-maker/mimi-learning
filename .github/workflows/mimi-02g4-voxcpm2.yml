@@ -1,0 +1,54 @@
+name: MIMI 02G.4 VoxCPM2 CPU feasibility
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02g4-voxcpm2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [office, hsk]
+    env:
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_XET: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+      CUDA_VISIBLE_DEVICES: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install standard CPU-only runtime
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.8.0 torchaudio==2.8.0
+          python -m pip install voxcpm==2.0.3
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Generate eight diagnostic utterances on CPU
+        run: python tools/diagnostic_02g4_voxcpm2.py "$RUNNER_TEMP/vox" "${{ matrix.group }}"
+      - name: Encrypt candidate pack
+        run: |
+          set -eu
+          echo "bca2508886fdba0aaf2ce924e2af3437c006d0debe351e42bcd86b96623039c6  audio/review-cert-02c.pem" | sha256sum -c
+          tar -czf "$RUNNER_TEMP/vox.tar.gz" -C "$RUNNER_TEMP/vox" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/vox.tar.gz" -out "$RUNNER_TEMP/mimi-02g4-vox-${{ matrix.group }}.cms" audio/review-cert-02c.pem
+          sha256sum "$RUNNER_TEMP/mimi-02g4-vox-${{ matrix.group }}.cms"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02g4-vox-${{ matrix.group }}-encrypted
+          path: ${{ runner.temp }}/mimi-02g4-vox-${{ matrix.group }}.cms
+          retention-days: 1
+          if-no-files-found: error
+      - name: Remove staging plaintext
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/vox" "$RUNNER_TEMP/vox.tar.gz"
