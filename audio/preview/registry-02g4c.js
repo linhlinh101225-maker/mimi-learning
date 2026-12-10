@@ -4696,6 +4696,33 @@ const MIMI_AUDIO_PREVIEW=Object.freeze({
         "commercialApproved": false,
         "toneCertified": false
       }
+    ],
+    "h1-024-word": [
+      {
+        "id": "LL-h1-024-word",
+        "text": "在",
+        "pinyin": "zài",
+        "path": "audio/preview/lingua-libre/h1-024-word.mp3",
+        "sha256": "cff87017a69e3c347625d55629611d51e486c5e89912f27cfc741657ae945ad1",
+        "source": "Lingua Libre / Wikimedia Commons",
+        "sourceTitle": "File:LL-Q9192 (cmn)-Levi Highway (列维劳德)-在.wav",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%9C%A8.wav",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/LL-Q9192_%28cmn%29-Levi_Highway_%28%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7%29-%E5%9C%A8.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceSha256": "e8cac2ed900952fb892161a399e85f215e9e4dcd2ca78d5bffb945e48fe03cc6",
+        "sourceSha1": "5af2da48a8883c88abcf476b2289136a866ccfaa",
+        "license": "CC0-1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "artist": "Speaker: Levi Highway\nRecorder: 列维劳德",
+        "credit": "Own work",
+        "speakerLabel": "Levi Highway (列维劳德)",
+        "modification": "mono 24kHz 64kbps MP3 conversion only",
+        "readingScreen": "exact_pinyin_dual_asr",
+        "automaticPassed": true,
+        "learningPreview": true,
+        "independentReview": false,
+        "commercialApproved": false,
+        "toneCertified": false
+      }
     ]
   }
 });

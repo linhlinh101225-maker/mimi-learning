@@ -145,3 +145,14 @@ Credit: Own work (Lingua Libre)
 Source: https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Jouketou-%E8%B6%8A%E5%8D%97.wav
 License: CC-BY-SA-4.0 https://creativecommons.org/licenses/by-sa/4.0
 Modification: mono 24kHz 64kbps MP3 conversion only
+
+
+## RC2 alternate recording additions
+
+LL-h1-024-word — 在
+Creator: Speaker: Levi Highway
+Recorder: 列维劳德
+Credit: Own work
+Source: https://commons.wikimedia.org/wiki/File:LL-Q9192_(cmn)-Levi_Highway_(%E5%88%97%E7%BB%B4%E5%8A%B3%E5%BE%B7)-%E5%9C%A8.wav
+License: CC0-1.0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Modification: mono 24kHz 64kbps MP3 conversion only
