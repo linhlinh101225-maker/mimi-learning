@@ -1,0 +1,131 @@
+name: MIMI audio 02C full candidate production
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-audio-02c.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  production:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        route: [h1, h2]
+        voice: [zf_001, zm_009]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      ROUTE: ${{ matrix.route }}
+      VOICE: ${{ matrix.voice }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned runtime
+        run: |
+          python -m pip install sherpa-onnx==1.12.26 onnx==1.17.0 numpy==1.26.4 soundfile==0.13.1
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          command -v ffmpeg
+          command -v ffprobe
+          ffmpeg -version
+          ffprobe -version
+          python -c "import shutil; assert shutil.which('ffmpeg') and shutil.which('ffprobe')"
+      - name: Download official model package
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/mimi-model" "$RUNNER_TEMP/mimi-candidates"
+          curl --fail --location --retry 2 --max-time 240 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2 -o "$RUNNER_TEMP/mimi-model/model.tar.bz2"
+          echo "259c9c8bc906d6078e4e0570421885dabb68b539c2f970fcbb890a58eeaf3e9c  $RUNNER_TEMP/mimi-model/model.tar.bz2" | sha256sum -c
+          echo "bca2508886fdba0aaf2ce924e2af3437c006d0debe351e42bcd86b96623039c6  audio/review-cert-02c.pem" | sha256sum -c
+          tar -xjf "$RUNNER_TEMP/mimi-model/model.tar.bz2" -C "$RUNNER_TEMP/mimi-model"
+          find "$RUNNER_TEMP/mimi-model" -name model.int8.onnx -type f
+      - name: Verify model metadata and voice IDs
+        run: |
+          python - <<'PY'
+          import os, pathlib, onnx, json
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"mimi-model"
+          paths=list(root.rglob("model.int8.onnx"))
+          assert len(paths)==1, paths
+          meta={p.key:p.value for p in onnx.load(str(paths[0]),load_external_data=False).metadata_props}
+          print("Metadata:", {k:meta.get(k) for k in ["model_type","language","sample_rate","n_speakers","model_url"]})
+          speakers=dict(item.split("->") for item in meta["speaker2id"].split(","))
+          data=json.loads(pathlib.Path("audio/production-targets.json").read_text())
+          for v in data["voices"]:
+              assert int(speakers[v["id"]])==v["sid"], (v,speakers.get(v["id"]))
+              print("Verified speaker:",v["id"],v["sid"])
+          PY
+      - name: Render and verify candidate MP3 batch
+        run: |
+          set -eu
+          MODEL="$(dirname "$(find "$RUNNER_TEMP/mimi-model" -name model.int8.onnx -type f)")"
+          GEN_STATUS=0
+          python tools/generate_hsk_audio.py --model "$MODEL" --targets audio/production-targets.json --out "$RUNNER_TEMP/mimi-candidates" --route "$ROUTE" --voice "$VOICE" || GEN_STATUS=$?
+          python - <<'PY'
+          import os, pathlib, json, subprocess, hashlib
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"mimi-candidates"
+          r=json.loads((root/"candidate-report.json").read_text())
+          route,voice=os.environ["ROUTE"],os.environ["VOICE"]
+          manifest=json.loads(pathlib.Path("audio/production-targets.json").read_text())
+          expected={t["id"]:t for t in manifest["targets"] if t["route"]==route}
+          assert len(expected)==(364 if route=="h1" else 242)
+          assert len(r["records"])==len(expected)
+          assert r["target_hash"]==hashlib.sha256(pathlib.Path("audio/production-targets.json").read_bytes()).hexdigest()
+          assert len({a["id"] for a in r["records"]})==len(expected)
+          seen=set()
+          total_bytes=0
+          passed=0
+          for a in r["records"]:
+              if a["status"]!="candidate":
+                  print("FAILED CANDIDATE",a["id"],a["voice"],a.get("error"))
+                  continue
+              t=expected[a["id"]]
+              assert a["voice"]==voice and a["text"]==t["text"] and a["expectedPinyin"]==t["expectedPinyin"]
+              assert a["file"]==a["id"]+"-"+voice+".mp3"
+              p=root/a["file"]
+              seen.add(p.name)
+              total_bytes+=p.stat().st_size
+              assert a["status"]=="candidate" and not a["reviewed"] and not a["rightsCleared"]
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==a["sha256"]
+              probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(p)]))
+              assert any(s["codec_name"]=="mp3" and s.get("sample_rate")=="24000" and s.get("channels")==1 for s in probe["streams"])
+              assert float(probe["format"]["duration"])>0.08
+              subprocess.run(["ffmpeg","-v","error","-i",str(p),"-f","null","-"],check=True)
+              passed+=1
+              print("CANDIDATE",a["id"],a["voice"],p.stat().st_size,"bytes",round(float(probe["format"]["duration"]),3),"s",a["sha256"])
+          print("PRODUCTION RESULT:",route,voice,passed,"of",len(expected),"real MP3 candidates verified; NOT reviewed, NOT released.")
+          assert passed==len(expected)
+          assert seen=={p.name for p in root.glob("*.mp3")}
+          assert total_bytes<40*1024*1024
+          (root/"technical-report.json").write_text(json.dumps({"route":route,"voice":voice,"verified":passed,"expected":len(expected),"bytes":total_bytes,"reviewed":False,"rightsCleared":False},indent=2))
+          PY
+          test "$GEN_STATUS" = 0
+      - name: Encrypt review bundle before any upload
+        run: |
+          set -eu
+          MODEL="$(dirname "$(find "$RUNNER_TEMP/mimi-model" -name model.int8.onnx -type f)")"
+          cp "$MODEL/LICENSE" "$RUNNER_TEMP/mimi-candidates/model-LICENSE"
+          cp "$MODEL/README.md" "$RUNNER_TEMP/mimi-candidates/model-README.md"
+          mkdir -p "$RUNNER_TEMP/mimi-encrypted"
+          tar -czf "$RUNNER_TEMP/mimi-review.tar.gz" -C "$RUNNER_TEMP/mimi-candidates" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/mimi-review.tar.gz" -out "$RUNNER_TEMP/mimi-encrypted/$ROUTE-$VOICE.cms" audio/review-cert-02c.pem
+          test -s "$RUNNER_TEMP/mimi-encrypted/$ROUTE-$VOICE.cms"
+          sha256sum "$RUNNER_TEMP/mimi-encrypted/$ROUTE-$VOICE.cms"
+          rm -f "$RUNNER_TEMP/mimi-review.tar.gz"
+      - name: Store encrypted bundle only
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02c-${{ matrix.route }}-${{ matrix.voice }}-encrypted
+          path: ${{ runner.temp }}/mimi-encrypted/*.cms
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+      - name: Remove unreleased candidates
+        if: always()
+        run: |
+          rm -rf "$RUNNER_TEMP/mimi-candidates" "$RUNNER_TEMP/mimi-model" "$RUNNER_TEMP/mimi-encrypted" "$RUNNER_TEMP/mimi-review.tar.gz"
