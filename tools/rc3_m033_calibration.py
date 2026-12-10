@@ -129,12 +129,16 @@ def run(src):
         "gateB":"LOCKED","independentApproved":0,"commercialApproved":0,"released":0,
         "status":"HOLD_EXTERNAL_CORPUS_AND_EXPERT_CANDIDATE_VALIDATION"}
 
+def json_scalar(value):
+    if isinstance(value,np.generic):return value.item()
+    raise TypeError("Unsupported report value: "+type(value).__name__)
+
 def main():
     p=argparse.ArgumentParser();p.add_argument("--source",type=pathlib.Path,required=True);p.add_argument("--out",type=pathlib.Path);p.add_argument("--plan-only",action="store_true");a=p.parse_args()
     if a.plan_only:
         dev,test,_,_=split(a.source)
         print("\n".join(["/LICENSE","/README.md","/native_scores.json","/train/*_scores.json","/test/*_scores.json"]+["/wav/"+s+"/" for s in sorted({m02.speaker(i) for i,_ in dev+test})]));return
     if not a.out:p.error("--out required")
-    r=run(a.source);a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(r,ensure_ascii=False,indent=2)+"\n")
-    print("M033_QA_SUMMARY",json.dumps({k:v for k,v in r.items() if k not in ("candidateRows","sourceSha256")}),flush=True)
+    r=run(a.source);a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(r,ensure_ascii=False,indent=2,default=json_scalar,allow_nan=False)+"\n")
+    print("M033_QA_SUMMARY",json.dumps({k:v for k,v in r.items() if k not in ("candidateRows","sourceSha256")},default=json_scalar,allow_nan=False),flush=True)
 if __name__=="__main__":main()
