@@ -1,4 +1,4 @@
-name: MIMI UPDATE 02 RC3 batch 2 Tatoeba exact sentences
+name: MIMI UPDATE 02 RC3 batch 2 Tatoeba schema fix
 on:
   push:
     paths:
@@ -25,7 +25,8 @@ jobs:
           sudo apt-get install -y --no-install-recommends ffmpeg
           ffmpeg -version | head -n 1
           ffprobe -version | head -n 1
-          python -m py_compile tools/stage_02_rc3_tatoeba.py tools/publish_02_rc3_tatoeba.py tools/validate_vox_pilot.py
+          python -m py_compile tools/stage_02_rc3_tatoeba.py tools/publish_02_rc3_tatoeba.py tools/validate_vox_pilot.py tools/tatoeba_rc3_tsv.py
+          python tools/test_tatoeba_rc3_tsv.py
           python tools/stage_02_rc3_tatoeba.py "$RUNNER_TEMP/native"
           count=$(python -c 'import json,sys;print(len(json.load(open(sys.argv[1]))["records"]))' "$RUNNER_TEMP/native/manifest.json")
           echo "count=$count" >> "$GITHUB_OUTPUT"

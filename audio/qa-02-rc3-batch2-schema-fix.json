@@ -1,0 +1,23 @@
+{
+  "stage": "RC3 batch 2 schema fix; no publication yet",
+  "failedRun": 48576134496,
+  "failedJob": 149257022962,
+  "reason": "AssertionError at user_languages row shape check, after all 3 exports downloaded. Exact malformed rows not logged in original run.",
+  "upstreamSchema": "https://github.com/Tatoeba/tatoeba2/blob/a4ac8b693a21f4b851152b03d539bd68a04ce471/docs/cron/export.sh",
+  "changes": [
+    "split on physical newline rather than Python splitlines",
+    "accept missing optional details only; require exact cmn, explicit level 5, valid username",
+    "reject conflicting levels and conflicting audio metadata",
+    "log row-width and rejection counts without exposing user identities",
+    "test parser fixtures before production"
+  ],
+  "unchanged": [
+    "exact sentence text and punctuation",
+    "individual allowed audio license",
+    "two pinned ASRs and technical criteria",
+    "no independent or commercial approval",
+    "Gate B and curriculum"
+  ],
+  "baseline": 231,
+  "target": 494
+}

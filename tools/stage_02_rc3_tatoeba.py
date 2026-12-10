@@ -1,6 +1,7 @@
 """RC3 batch 2: exact complete Mandarin sentences from official Tatoeba exports.
 No synthetic speech, no new curriculum text, no independent approval."""
 import bz2,collections,hashlib,json,pathlib,re,subprocess,sys,time,unicodedata,urllib.request,urllib.error,urllib.parse
+from tatoeba_rc3_tsv import split_tsv,native_users,audio_rows
 root=pathlib.Path(sys.argv[1]);root.mkdir(parents=True,exist_ok=False)
 base="https://downloads.tatoeba.org/exports/per_language/cmn/"
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -25,7 +26,7 @@ def table(name):
     url=base+"cmn_"+name+".tsv.bz2"
     b=get(url,8_000_000,{"downloads.tatoeba.org"})
     exports[name]={"url":url,"sha256":sha(b)}
-    return [x.split("\t") for x in bz2.decompress(b).decode("utf-8-sig").splitlines() if x]
+    return split_tsv(bz2.decompress(b).decode("utf-8-sig"))
 # Strict known licenses, no NC, ND, unknown or empty.
 licenses={}
 for code,path in [("CC-BY-4.0","licenses/by/4.0"),("CC-BY-SA-4.0","licenses/by-sa/4.0"),("CC-BY-3.0","licenses/by/3.0"),("CC-BY-SA-3.0","licenses/by-sa/3.0"),("CC-BY-2.0-FR","licenses/by/2.0/fr"),("CC0-1.0","publicdomain/zero/1.0")]:
@@ -46,9 +47,10 @@ audio=table("sentences_with_audio")
 users=table("user_languages")
 assert sentences and audio and users
 assert all(len(x)>=4 and x[0].isdigit() and x[1]=="cmn" for x in sentences)
-assert all(len(x)>=4 and x[0]=="cmn" for x in users)
-assert all(len(x)==5 and x[0].isdigit() and x[1].isdigit() for x in audio)
-native={x[2] for x in users if x[1]=="5" and x[2]}
+native,user_stats=native_users(users)
+audio,audio_rejected=audio_rows(audio)
+print("TATOEBA_SCHEMA",json.dumps({"users":user_stats,"audioValid":len(audio),"audioRejected":audio_rejected},ensure_ascii=False),flush=True)
+assert native and audio,"No valid native speaker or audio metadata; hold all"
 matches={x[0]:x for x in sentences if norm(x[2]) in wanted and x[3] not in ("","\\N")}
 candidates=collections.defaultdict(list);held=collections.Counter()
 for sid,aid,user,lic,attr in audio:
