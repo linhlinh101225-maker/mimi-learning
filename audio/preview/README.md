@@ -26,3 +26,7 @@ Added 18 exact native word recordings, technical and dual ASR pass, dictionary P
 ## 02 RC2 alternate native recordings
 
 Added 1 exact native word recordings, technical and dual ASR pass, dictionary Pinyin match, individual source license and attribution retained in lingua-libre/NOTICE.md and evidence-rc2-retry.json. No independent acoustic tone or commercial approval. Coverage 228/988. Gate B unchanged.
+
+## 02 RC3 Commons batch 1
+
+Added 3 exact native word recordings, technical and dual ASR pass, dictionary Pinyin match, individual source license and attribution retained in commons-rc3/NOTICE.md and evidence-rc3-batch1.json. No independent acoustic tone or commercial approval. Coverage 231/988. Gate B unchanged.
