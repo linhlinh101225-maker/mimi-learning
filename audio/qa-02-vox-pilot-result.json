@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "stage": "diagnostic only; no release",
+  "sourceRun": 48505476208,
+  "sourceCommit": "4add5f5acd26923be265ab147c06704347e37bb3",
+  "summary": {
+    "total": 16,
+    "technicalPassed": 16,
+    "dualAsrExact": 10,
+    "held": 6,
+    "toneCertified": 0,
+    "commercialApproved": 0,
+    "previewTargets": 209,
+    "totalTargets": 988
+  },
+  "records": [
+    {
+      "id": "office-001-word",
+      "text": "您好。",
+      "pinyin": "Nín hǎo.",
+      "sha256": "3c33529f96edd0131ac2040f8aa5e306719fbea71852215208e95010da4227ce",
+      "seconds": 0.64,
+      "rmsDbfs": -26.46,
+      "peak": 0.42390114068984985,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "你好",
+        "sensevoice": "你好"
+      },
+      "exactVotes": 0,
+      "screenPassed": false,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "office-001-example",
+      "text": "陈经理，您好。",
+      "pinyin": null,
+      "sha256": "a5c4a9b8b49cb8a78107ac0bee01d4cd876f38620a67a8681c2d5e26317adcfe",
+      "seconds": 1.12,
+      "rmsDbfs": -32.44,
+      "peak": 0.141610249876976,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "陈经理你好",
+        "sensevoice": "陈经理你好"
+      },
+      "exactVotes": 0,
+      "screenPassed": false,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "office-002-word",
+      "text": "早上好。",
+      "pinyin": "Zǎoshang hǎo.",
+      "sha256": "e1517a4d30d3ff0c1cdc477d9d32a63a5bb2b65dda203a334328bb57ebfa8546",
+      "seconds": 1.12,
+      "rmsDbfs": -22.44,
+      "peak": 0.5086336135864258,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "早上好",
+        "sensevoice": "早上好"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "office-002-example",
+      "text": "大家早上好。",
+      "pinyin": null,
+      "sha256": "2839d6d56f0acf6c0b20e0373b7422c80fdf00251b192802bd47cc19006f175e",
+      "seconds": 1.28,
+      "rmsDbfs": -28.79,
+      "peak": 0.20088903605937958,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "大家早上好",
+        "sensevoice": "大家早上好"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "office-003-word",
+      "text": "谢谢您。",
+      "pinyin": "Xièxie nín.",
+      "sha256": "49716a3163807810cf306aa7d5c03201ae009ba18bd2fa8dd283bc5a65e4f156",
+      "seconds": 0.8,
+      "rmsDbfs": -31.33,
+      "peak": 0.16773822903633118,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "谢谢您",
+        "sensevoice": "谢谢您"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "office-003-example",
+      "text": "谢谢您的帮助。",
+      "pinyin": null,
+      "sha256": "1a33d681d2b266ecc4f04160b899b4c5c2a6a33a44694fbbc750e9b607dbf3c4",
+      "seconds": 1.44,
+      "rmsDbfs": -24.06,
+      "peak": 0.3314030170440674,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "谢谢您的帮助",
+        "sensevoice": "谢谢您的帮助"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "unit-office-002",
+      "text": "我明白了。",
+      "pinyin": null,
+      "sha256": "7a42e331f07265f902132a910cc4c4129138c4dcfffdc6d3e35a3a40b348bb19",
+      "seconds": 0.96,
+      "rmsDbfs": -27.42,
+      "peak": 0.35832202434539795,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "我明白了",
+        "sensevoice": "我明白了"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "unit-office-003",
+      "text": "我正在处理。",
+      "pinyin": null,
+      "sha256": "ccb28a379c4992eb62a896b5e307e24938d3fe3714243b0ccad1b6ba6ad0e6eb",
+      "seconds": 1.92,
+      "rmsDbfs": -34.3,
+      "peak": 0.09969428181648254,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "我正在处理",
+        "sensevoice": "我正在处理"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h1-003-word",
+      "text": "吗",
+      "pinyin": "ma",
+      "sha256": "b26bd9a054dd7dd97879f32e8393bb4396884777eb944f795069635c5c2f3056",
+      "seconds": 1.12,
+      "rmsDbfs": -29.81,
+      "peak": 0.15779343247413635,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "嗯嗯嗯嗯嗯",
+        "sensevoice": "嗯嗯嗯嗯"
+      },
+      "exactVotes": 0,
+      "screenPassed": false,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h1-004-word",
+      "text": "不",
+      "pinyin": "bù",
+      "sha256": "637d2fbf09e3265f95a9f7f93ddb3302345e23df8c7a8354e0006936a8fd8a35",
+      "seconds": 0.64,
+      "rmsDbfs": -29.42,
+      "peak": 0.1560034155845642,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "不",
+        "sensevoice": "不"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h1-007-word",
+      "text": "好",
+      "pinyin": "hǎo",
+      "sha256": "1503829663e41f638ad7f0b751a8773277e38807d5c4d058494300227b214a7e",
+      "seconds": 0.64,
+      "rmsDbfs": -23.56,
+      "peak": 0.500863790512085,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "好",
+        "sensevoice": "好"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h2-001-word",
+      "text": "姓",
+      "pinyin": "xìng",
+      "sha256": "dc33c139f164ff46745fdcbc385a9302e7985303ca02c51bdab3ac00e8965737",
+      "seconds": 0.64,
+      "rmsDbfs": -34.19,
+      "peak": 0.11222251504659653,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "屁",
+        "sensevoice": "性"
+      },
+      "exactVotes": 0,
+      "screenPassed": false,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h2-012-word",
+      "text": "贵",
+      "pinyin": "guì",
+      "sha256": "87fd2fb62f45df9e0c68eb4f2e72162a2a1541300c2808c203318a877c460dc9",
+      "seconds": 0.64,
+      "rmsDbfs": -29.94,
+      "peak": 0.18315818905830383,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "鬼",
+        "sensevoice": "鬼"
+      },
+      "exactVotes": 0,
+      "screenPassed": false,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h2-014-word",
+      "text": "休息",
+      "pinyin": "xiūxi",
+      "sha256": "aa41729899f9ea45ae5c85e268cacd4fe7161073c4871f12b48e392c6480cddb",
+      "seconds": 0.96,
+      "rmsDbfs": -28.74,
+      "peak": 0.26536935567855835,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "休息",
+        "sensevoice": "休息"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h1-003-example",
+      "text": "是妈妈吗？",
+      "pinyin": null,
+      "sha256": "66c09d3a314009c3a30fdb46c1b716fd46c286093cd9ff5946318cc4657b5d3b",
+      "seconds": 1.44,
+      "rmsDbfs": -19.19,
+      "peak": 0.845098614692688,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "是妈妈吗",
+        "sensevoice": "是妈妈吗"
+      },
+      "exactVotes": 2,
+      "screenPassed": true,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    },
+    {
+      "id": "h1-005-example",
+      "text": "八个苹果。",
+      "pinyin": null,
+      "sha256": "890ac7b167888804a21a43ba3b7b4222a80c5641a5f2e176850bb8bd9e6abc4c",
+      "seconds": 1.12,
+      "rmsDbfs": -31.07,
+      "peak": 0.30923742055892944,
+      "technicalPassed": true,
+      "asr": {
+        "paraformer": "打个苹果",
+        "sensevoice": "八个苹果"
+      },
+      "exactVotes": 1,
+      "screenPassed": false,
+      "toneCertified": false,
+      "independentReview": false,
+      "commercialApproved": false
+    }
+  ],
+  "decision": "No mass production. Two bounded candidate variants for six held targets; exact ASR disagreement is a screening signal, not proof of mispronunciation (including homophones). No change to release or preview. Independent reviewer and rights decision remain required."
+}
