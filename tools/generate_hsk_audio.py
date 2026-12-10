@@ -1,5 +1,5 @@
 """Generate HSK audio candidates locally. Never publishes or grants release clearance.
-Requires Python 3, sherpa-onnx==1.12.19, numpy, soundfile, ffmpeg.
+Requires Python 3, sherpa-onnx==1.12.26, numpy, soundfile, ffmpeg.
 Use an independently obtained, reviewed Kokoro int8 v1.1-zh model directory.
 Output directory MUST be outside the public repository. Review every clip before release.
 """
@@ -36,8 +36,7 @@ def main():
             kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(
                 model=str(m/"model.int8.onnx"), voices=str(m/"voices.bin"),
                 tokens=str(m/"tokens.txt"), data_dir=str(m/"espeak-ng-data"),
-                lexicon=",".join(str(m/f) for f in ["lexicon-us-en.txt","lexicon-zh.txt"]),
-                dict_dir=str(m/"dict")),
+                lexicon=",".join(str(m/f) for f in ["lexicon-us-en.txt","lexicon-zh.txt"])),
             provider="cpu", num_threads=2, debug=False),
         rule_fsts=",".join(str(m/f) for f in ["phone-zh.fst","date-zh.fst","number-zh.fst"]),
         max_num_sentences=1)
@@ -62,9 +61,11 @@ def main():
                     sf.write(wav, x, audio.sample_rate, subtype="PCM_16")
                     subprocess.run(["ffmpeg","-nostdin","-v","error","-y","-i",str(wav),"-ac","1","-b:a","64k",str(f)],check=True)
                 record.update(file=f.name, sha256=sha(f), duration=len(x)/audio.sample_rate, status="candidate")
+                print("RENDERED", key, f.stat().st_size, "bytes", record["duration"], "seconds", flush=True)
             except Exception as e:
                 f.unlink(missing_ok=True)
                 record.update(status="failed", error=str(e))
+                print("FAILED", key, type(e).__name__, str(e), flush=True)
             records.append(record)
             (out/"candidate-report.json").write_text(json.dumps({"model_hashes":provenance,"target_hash":sha(a.targets),"records":records},ensure_ascii=False,indent=2),encoding="utf-8")
     if any(x["status"]!="candidate" for x in records):
