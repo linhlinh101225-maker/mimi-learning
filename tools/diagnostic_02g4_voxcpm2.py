@@ -1,5 +1,5 @@
 """02G.4 alternative voice-design feasibility. No cloning, no automatic release."""
-import hashlib,importlib.metadata,json,pathlib,sys,time,subprocess,unicodedata,collections
+import hashlib,importlib.metadata,json,pathlib,sys,time,subprocess,unicodedata,collections,inspect
 import numpy as np,torch,soundfile as sf
 from huggingface_hub import HfApi,snapshot_download
 from voxcpm import VoxCPM
@@ -12,7 +12,7 @@ ids={
 by={r["id"]:r for r in json.loads(pathlib.Path("audio/qa-02g1-all-targets.json").read_text())["targets"]}
 assert importlib.metadata.version("voxcpm")=="2.0.3"
 # Capture exact upstream revision and local file hashes, do not redistribute weights.
-info=HfApi().model_info("openbmb/VoxCPM2")
+info=HfApi().model_info("openbmb/VoxCPM2",revision="7936080b41163874f38610f46f438e2c0757f9fd")
 revision=info.sha;assert revision and len(revision)==40
 card=info.card_data
 assert card and getattr(card,"license",None)=="apache-2.0"
@@ -27,7 +27,13 @@ for id in ids:
     try:
         # Generic designed Mandarin voice. No speaker reference or identity, no voice clone.
         prompt="(普通话标准，温和清晰的成年女声，教学朗读，自然停顿，语速适中)"+t["text"]
-        a=model.generate(text=prompt,cfg_value=2.0,inference_timesteps=10,seed=42,max_len=128,retry_badcase=False)
+        torch.manual_seed(42); np.random.seed(42)
+        params=inspect.signature(model._generate).parameters
+        kwargs={"text":prompt,"cfg_value":2.0,"inference_timesteps":10}
+        assert all(k in params for k in kwargs),str(params)
+        if "max_len" in params: kwargs["max_len"]=128
+        if "retry_badcase" in params: kwargs["retry_badcase"]=False
+        a=model.generate(**kwargs)
         arr=np.asarray(a,dtype=np.float32).squeeze()
         assert arr.ndim==1 and np.all(np.isfinite(arr)) and len(arr)>0
         sr=int(model.tts_model.sample_rate)
@@ -42,3 +48,5 @@ for id in ids:
         print("VOX_ERROR",id,repr(e),flush=True)
 (root/"manifest.json").write_text(json.dumps({"schema":1,"stage":"candidate-only","model":"openbmb/VoxCPM2","version":"2.0.3","revision":revision,"outputRightsEvidence":"https://github.com/OpenBMB/VoxCPM/issues/409#issuecomment-6128148537","voiceDesign":"generic synthetic Mandarin female; no reference audio","records":records,"modelLicense":"Apache-2.0"},ensure_ascii=False,indent=2))
 print("VOX_RESULT",group,sum("sha256" in r for r in records),len(ids),flush=True)
+
+assert all("sha256" in r for r in records), "Pilot incomplete: see VOX_ERROR"
