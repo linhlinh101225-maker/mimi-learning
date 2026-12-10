@@ -9,3 +9,7 @@ Producer authorization 2026-12-10: separate learning preview after rights eviden
 ## 02G.4 native sentence batch
 
 Four AISHELL-3 recordings added for four example sentences and three correct-answer exercise sentences. Source: Beijing Shell Shell Technology Co., Ltd.; Apache-2.0; pinned source SSB04700050 and other IDs listed in qa-02g4-sentences.json. Two files had constant gain applied and were re-encoded; two are source bytes unchanged. All four output files were actually decoded and screened by two ASR models. One exact homophone equivalence (他/她) accepted on source transcript/pinyin evidence. Source and output SHA256, changes and results retained. No independent clip-specific or commercial approval. Prior 192 MP3 files and player unchanged. Current total 196 distinct files for 198 curriculum targets. No Tatoeba audio released. No Kokoro originals released. Gate B commercial registry remains empty.
+
+## 02G.4 phrase additions
+
+Ten additional curriculum targets matched complete Shtooka / Yue Tan phrases, ignoring only terminal full stop or exclamation punctuation. Two new files (再见 and 没关系) and eight exact previously screened file reuses. Original bytes unchanged and source attribution under CC BY-SA 3.0 US retained. Both ASR systems matched all ten phrases, no technical flags, no independent tone or sentence prosody certification. Private QC SHA256 a6ded1d5308a5cd1064dac7b64fe8a877dd8a8f9759c69ac284c50a588006beb; acquisition run 48496580028. Total 198 unique MP3 files for 208 curriculum targets, commercial release unchanged.

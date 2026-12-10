@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "stage": "learning-preview",
+  "run": 48496580028,
+  "qcSha256": "a6ded1d5308a5cd1064dac7b64fe8a877dd8a8f9759c69ac284c50a588006beb",
+  "rows": [
+    {
+      "id": "h1-001-example",
+      "text": "爸爸",
+      "reuse": "h1-001-word",
+      "sourceBlob": "4b0b35a708974c7085178913a3823d587b3c6111",
+      "sha256": "36090e54548ceae9466954c670bd42f92e448feed7d85115cba740360237b74f",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "h1-002-example",
+      "text": "妈妈",
+      "reuse": "h1-002-word",
+      "sourceBlob": "79a9902735686353c2fca211d2cc914e94f356d3",
+      "sha256": "79e275d65845ae0cc99862afeb9ce00bf7ea9f02c32f7485049ae98ff5579a1e",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "office-004-word",
+      "text": "再见",
+      "reuse": null,
+      "sourceBlob": "2f8401a3a572f49cbf52aa7852fd15f14be19ab0",
+      "sha256": "d1b03dc012ec510a6d11efd604418b9972ca851608abe5ae17c88dd9677920e0",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "unit-h1-002",
+      "text": "谢谢",
+      "reuse": "h1-008-word",
+      "sourceBlob": "746279554cf0ed6733517c4cf961af60b58be01e",
+      "sha256": "284c1028187b32e5029b0ba7dd09a017c2445ca9d3770b9b0a6b8174af30ff32",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "unit-h1-012",
+      "text": "学习",
+      "reuse": "h1-038-word",
+      "sourceBlob": "19d1808503012b55f16bea83e0e03b441d7c00c6",
+      "sha256": "90a3586aca2c32240401b7c58f7c61d1b16ad4d88145380d445883e07903d027",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "unit-h1-014",
+      "text": "医院",
+      "reuse": "h1-044-word",
+      "sourceBlob": "94e244b80af35f3ac8af13ae8ff81703481a0806",
+      "sha256": "6a16445fa59b3d1ab0af1d24acbab3172e9a0d77cc471814371f99b15262c1bd",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "unit-h1-035",
+      "text": "没关系",
+      "reuse": null,
+      "sourceBlob": "6616b3896a4e87af91898452bd43b8eab57e088c",
+      "sha256": "f153594cd50c19077cd1181482ff77aca80891ca6537d77b74583162644eb767",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "unit-h2-002",
+      "text": "到达",
+      "reuse": "h2-006-word",
+      "sourceBlob": "97c8dd2a7896342446e58570c30438945eaa674d",
+      "sha256": "5d916f48f6e20f5be1c790585d7c27292d474cb0c0bf66355a2a485d54e54c22",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "unit-h2-007",
+      "text": "所以",
+      "reuse": "h2-021-word",
+      "sourceBlob": "dd533e63905934acc55def9a406dd91a2d27091a",
+      "sha256": "408fbfb35028662c669aa0507f2583d54f713212e1e629a48e7a0f29e2cb99a7",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    },
+    {
+      "id": "unit-h2-023",
+      "text": "最后",
+      "reuse": "h2-070-word",
+      "sourceBlob": "801af9cc2c1ea1e39577e64916d66bbc91e1eb3e",
+      "sha256": "6bf5a7b373d1a4243e3f1037892ac393f19b2de84f1db13fc5bf47ecb5c6c473",
+      "dualAsrExact": true,
+      "technicalPassed": true,
+      "independentReview": false
+    }
+  ]
+}
