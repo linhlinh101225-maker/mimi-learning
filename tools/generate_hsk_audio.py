@@ -22,6 +22,8 @@ def main():
     p.add_argument("--targets", type=pathlib.Path, required=True)
     p.add_argument("--out", type=pathlib.Path, required=True)
     p.add_argument("--limit", type=int, default=0)
+    p.add_argument("--route", choices=["h1","h2"])
+    p.add_argument("--voice", choices=["zf_001","zm_009"])
     a = p.parse_args()
     repo = pathlib.Path(__file__).resolve().parents[1]
     out = a.out.resolve()
@@ -44,10 +46,15 @@ def main():
         raise ValueError("Invalid model configuration")
     tts = sherpa_onnx.OfflineTts(cfg)
     data = json.loads(a.targets.read_text(encoding="utf-8"))
-    targets = data["targets"][:a.limit] if a.limit > 0 else data["targets"]
+    targets = [t for t in data["targets"] if not a.route or t["route"] == a.route]
+    if a.limit > 0:
+        targets = targets[:a.limit]
+    voices = [v for v in data["voices"] if not a.voice or v["id"] == a.voice]
+    if not targets or not voices:
+        raise ValueError("Empty production batch")
     records = []
     for t in targets:
-        for voice in data["voices"]:
+        for voice in voices:
             key = t["id"]+"-"+voice["id"]
             f = out/(key+".mp3")
             record = dict(t, voice=voice["id"], sid=voice["sid"], reviewed=False, rightsCleared=False)
