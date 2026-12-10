@@ -1,0 +1,41 @@
+name: MIMI 02G.3 publish screened native learning preview
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02g3-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Stage exact pinned files
+        run: python tools/stage_02g3_shtooka.py "$RUNNER_TEMP/shtooka"
+      - name: Build only screened preview files
+        run: python tools/publish_02g3_preview.py "$RUNNER_TEMP/shtooka"
+      - name: Validate publication diff and commit
+        run: |
+          set -eu
+          git add audio/preview/shtooka audio/preview/registry-02g3.js
+          python - <<'PY'
+          import subprocess
+          p=subprocess.check_output(["git","diff","--cached","--name-only"],text=True).splitlines()
+          assert len(p)==180,len(p)
+          assert all(x=="audio/preview/registry-02g3.js" or x.startswith("audio/preview/shtooka/") for x in p)
+          assert sum(x.endswith(".mp3") for x in p)==176
+          PY
+          git diff --exit-code -- audio/release.js index.html web-update02g2-mp3.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "02G.3: 176 licensed screened Shtooka learning-preview recordings"
+          git push origin HEAD:main
+          git rev-parse HEAD
+      - name: Remove plaintext staging
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/shtooka"
