@@ -1,0 +1,93 @@
+name: MIMI UPDATE 02 RC3 batch 2 Tatoeba exact sentences
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02-rc3-batch2.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Index exact Mandarin sentences and per-audio licenses
+        id: stage
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+          python -m py_compile tools/stage_02_rc3_tatoeba.py tools/publish_02_rc3_tatoeba.py tools/validate_vox_pilot.py
+          python tools/stage_02_rc3_tatoeba.py "$RUNNER_TEMP/native"
+          count=$(python -c 'import json,sys;print(len(json.load(open(sys.argv[1]))["records"]))' "$RUNNER_TEMP/native/manifest.json")
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+      - name: Install pinned recognition runtime
+        if: steps.stage.outputs.count != '0'
+        run: python -m pip install sherpa-onnx==1.12.26 onnx==1.17.0
+      - name: Download recognition models
+        if: steps.stage.outputs.count != '0'
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/asr"
+          cd "$RUNNER_TEMP/asr"
+          for model in sherpa-onnx-paraformer-zh-small-2024-03-09 sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17; do
+            curl --fail --location --retry 2 --max-time 240 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$model.tar.bz2" -o "$model.tar.bz2"
+            tar -xjf "$model.tar.bz2"
+          done
+      - name: Blind technical and ASR screen
+        if: steps.stage.outputs.count != '0'
+        run: python tools/validate_vox_pilot.py --candidates "$RUNNER_TEMP/native" --paraformer "$RUNNER_TEMP/asr/sherpa-onnx-paraformer-zh-small-2024-03-09" --sensevoice "$RUNNER_TEMP/asr/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17" --expected-count "${{ steps.stage.outputs.count }}"
+      - name: Encrypt candidate pack
+        run: |
+          set -eu
+          echo "bca2508886fdba0aaf2ce924e2af3437c006d0debe351e42bcd86b96623039c6  audio/review-cert-02c.pem" | sha256sum -c
+          tar -czf "$RUNNER_TEMP/native.tar.gz" -C "$RUNNER_TEMP/native" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/native.tar.gz" -out "$RUNNER_TEMP/mimi-02-native-commons.cms" audio/review-cert-02c.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02-rc3-batch2-encrypted
+          path: ${{ runner.temp }}/mimi-02-native-commons.cms
+          retention-days: 7
+          if-no-files-found: error
+      - name: Build eligible learning preview only
+        if: steps.stage.outputs.count != '0'
+        id: preview
+        run: |
+          python tools/publish_02_rc3_tatoeba.py "$RUNNER_TEMP/native"
+          node tools/test_02_native_preview.js
+          if git diff --quiet -- audio/preview/registry-02g4c.js; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Commit only validated preview additions
+        if: steps.preview.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add audio/preview/tatoeba-rc3 audio/preview/registry-02g4c.js audio/preview/README.md index.html web-update02g4-mp3.js
+          python - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(["git","diff","--cached","--name-only"],text=True).splitlines()
+          allowed={"audio/preview/registry-02g4c.js","audio/preview/README.md","index.html","web-update02g4-mp3.js"}
+          assert all(x in allowed or x.startswith("audio/preview/tatoeba-rc3/") for x in paths)
+          assert any(x.endswith(".mp3") for x in paths)
+          PY
+          git diff HEAD --exit-code -- audio/release.js web-update01-data.js web-update01-pron.js web03-local.js audio/preview/lingua-libre audio/preview/commons-rc3
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "02 RC3: screened Tatoeba exact sentences batch 2"
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" push origin HEAD:main
+          git rev-parse HEAD
+      - name: Remove staging plaintext
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/native" "$RUNNER_TEMP/native.tar.gz" "$RUNNER_TEMP/asr"
