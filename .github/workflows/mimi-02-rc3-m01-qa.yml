@@ -1,0 +1,39 @@
+name: MIMI RC3 M01 experimental acoustic QA
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02-rc3-m01-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free CPU analysis dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python -m pip install numpy==1.26.4 praat-parselmouth==0.4.5 pypinyin==0.53.0
+          python -m py_compile tools/rc3_m01_audio_qa.py tools/test_rc3_m01_audio_qa.py
+      - name: Unit tests (not audio acceptance)
+        run: python tools/test_rc3_m01_audio_qa.py
+      - name: Evaluate real existing MP3 and wrong-label controls
+        run: python tools/rc3_m01_audio_qa.py --out "$RUNNER_TEMP/m01/report.json"
+      - name: Verify no publication or curriculum changes
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain --untracked-files=no)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-rc3-m01-diagnostic-report
+          path: ${{ runner.temp }}/m01/report.json
+          retention-days: 7
+          if-no-files-found: error
