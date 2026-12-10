@@ -1,0 +1,25 @@
+{
+  "stage": "Tatoeba source closed for exact current scope; no eligible audio",
+  "run": 48576664037,
+  "tests": 3,
+  "results": {
+    "sentences": 89381,
+    "audioRows": 5826,
+    "nativeLevelUsers": 1054,
+    "exactSentenceIds": 49,
+    "eligibleTargets": 0,
+    "staged": 0,
+    "integrated": 0
+  },
+  "held": {
+    "no_self_reported_native_level": 1,
+    "unknown_or_restricted_license:CC BY-NC 4.0": 1
+  },
+  "baseline": {
+    "targets": 988,
+    "preview": 231,
+    "files": 220,
+    "commercial": 0
+  },
+  "next": "Bounded Batch 02B rights recheck only. No repeat Tatoeba crawl; no synthetic publication without actual independent review."
+}

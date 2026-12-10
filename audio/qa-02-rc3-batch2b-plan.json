@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "stage": "RC3 Batch 02B targeted rights recheck",
+  "sourceRun": 48574493981,
+  "failedTatoebaRun": 48576664037,
+  "baseline": 231,
+  "files": [
+    {
+      "id": "h1-027-word",
+      "title": "File:Zh-mǎi.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h2-025-word",
+      "title": "File:Zh-cónglái.ogg",
+      "licenseLabel": "CC BY-SA 3.0 us"
+    },
+    {
+      "id": "h1-145-word",
+      "title": "File:Zh-zài.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h1-066-word",
+      "title": "File:Zh-suì.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h1-123-word",
+      "title": "File:Zh-xīn.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h1-124-word",
+      "title": "File:Zh-jiù.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h1-012-word",
+      "title": "File:Zh-shuǐ.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h1-105-word",
+      "title": "File:Zh-qǐng.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h2-100-word",
+      "title": "File:Zh-jìn.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    },
+    {
+      "id": "h2-047-word",
+      "title": "File:Zh-yùdìng.ogg",
+      "licenseLabel": "CC BY-SA 3.0 us"
+    },
+    {
+      "id": "h1-140-word",
+      "title": "File:Zh-è.ogg",
+      "licenseLabel": "CC BY 2.0 fr"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "unit-h1-015",
+      "reason": "pinyin filename does not prove full answer"
+    },
+    {
+      "id": "unit-h2-020",
+      "reason": "pinyin filename does not prove full answer"
+    }
+  ],
+  "policy": "Only verify exact ported CC BY 2.0 FR and CC BY-SA 3.0 US terms, explicit Mandarin and exact Han transcript, own recording provenance, existing Pinyin and dual ASR screen. No automatic independent or commercial approval."
+}
