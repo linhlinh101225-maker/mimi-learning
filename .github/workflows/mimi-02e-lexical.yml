@@ -1,4 +1,4 @@
-name: MIMI 02E lexical cross-check
+name: MIMI 02E lexical cross-check corrected
 on:
   push:
     paths:
