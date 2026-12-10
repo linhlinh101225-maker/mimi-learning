@@ -1,0 +1,33 @@
+name: MIMI 02G.4 full phrase source discovery
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02g4-phrase.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Stage exact complete phrase recordings
+        run: python tools/stage_02g4_phrase.py "$RUNNER_TEMP/phrase"
+      - name: Encrypt staging package
+        run: |
+          set -eu
+          echo "bca2508886fdba0aaf2ce924e2af3437c006d0debe351e42bcd86b96623039c6  audio/review-cert-02c.pem" | sha256sum -c
+          tar -czf "$RUNNER_TEMP/phrase.tar.gz" -C "$RUNNER_TEMP/phrase" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/phrase.tar.gz" -out "$RUNNER_TEMP/mimi-02g4-phrase.cms" audio/review-cert-02c.pem
+          sha256sum "$RUNNER_TEMP/mimi-02g4-phrase.cms"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02g4-phrase-encrypted
+          path: ${{ runner.temp }}/mimi-02g4-phrase.cms
+          retention-days: 1
+      - name: Cleanup plaintext
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/phrase" "$RUNNER_TEMP/phrase.tar.gz"
