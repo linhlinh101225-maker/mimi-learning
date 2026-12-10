@@ -1,6 +1,6 @@
 """Native-source discovery and bounded screening for missing MIMI words.
 No candidate publication. Preserve source licence and exact target identity."""
-import collections, hashlib, json, pathlib, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
+import collections, hashlib, json, pathlib, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request, html
 from pypinyin import pinyin, Style
 root=pathlib.Path(sys.argv[1]);root.mkdir(parents=True,exist_ok=False)
 api="https://commons.wikimedia.org/w/api.php"
@@ -18,7 +18,7 @@ def sha(b):return hashlib.sha256(b).hexdigest()
 def norm(s):return "".join(c for c in unicodedata.normalize("NFC",s).lower() if c.isalpha())
 targets=json.loads(pathlib.Path("audio/qa-02g1-all-targets.json").read_text())["targets"]
 reg=json.loads(re.search(r"Object\.freeze\(([\s\S]*)\);\s*$",pathlib.Path("audio/preview/registry-02g4c.js").read_text()).group(1))["entries"]
-assert len(targets)==988 and len(reg)==209
+assert len(targets)==988 and set(reg).issubset({t["id"] for t in targets})
 wanted=collections.defaultdict(list)
 for t in targets:
     s=t["text"]
@@ -37,30 +37,55 @@ while True:
     if not cont:break
     time.sleep(.25)
 print("NATIVE_DISCOVERY",json.dumps({"matchedTexts":len(files),"matchedTargets":sum(len(wanted[s]) for s in files),"files":sum(map(len,files.values()))},ensure_ascii=False),flush=True)
-allowed={"CC0":"CC0-1.0","CC BY 4.0":"CC-BY-4.0","CC BY-SA 4.0":"CC-BY-SA-4.0","CC BY 3.0":"CC-BY-3.0","CC BY-SA 3.0":"CC-BY-SA-3.0"}
+allowed={"CC0":"CC0-1.0","CC0 1.0":"CC0-1.0","CC BY 4.0":"CC-BY-4.0","CC BY-SA 4.0":"CC-BY-SA-4.0","CC BY 3.0":"CC-BY-3.0","CC BY-SA 3.0":"CC-BY-SA-3.0"}
+license_paths={"CC0-1.0":"/publicdomain/zero/1.0","CC-BY-4.0":"/licenses/by/4.0","CC-BY-SA-4.0":"/licenses/by-sa/4.0","CC-BY-3.0":"/licenses/by/3.0","CC-BY-SA-3.0":"/licenses/by-sa/3.0"}
+def text_value(v):
+    return html.unescape(re.sub(r"<[^>]*>","",str(v))).strip()
+def check_license(meta):
+    val=lambda k:text_value(meta.get(k,{}).get("value",""))
+    name=val("LicenseShortName");url=val("LicenseUrl");u=urllib.parse.urlparse(url)
+    lic=allowed.get(name)
+    if not lic:raise ValueError("license_label:"+name)
+    if u.scheme not in ("https","http") or u.hostname!="creativecommons.org":raise ValueError("license_host")
+    prefix=license_paths[lic]
+    if not (u.path.rstrip("/")==prefix or u.path.startswith(prefix+"/deed") or u.path.startswith(prefix+"/legalcode")):raise ValueError("license_path")
+    if not val("Artist"):raise ValueError("missing_artist")
+    if val("Restrictions").lower() not in ("","false","none"):raise ValueError("restrictions:"+val("Restrictions"))
+    return lic,url
+def verify_sha1(data,expected):
+    actual=hashlib.sha1(data).hexdigest()
+    expected=expected.strip().lower()
+    if re.fullmatch(r"[0-9a-f]{40}",expected):ok=actual==expected
+    elif re.fullmatch(r"[0-9a-z]{1,31}",expected):ok=int(actual,16)==int(expected,36)
+    else:ok=False
+    if not ok:raise ValueError("source_sha1_mismatch")
+    return actual
+assert verify_sha1(b"abc","a9993e364706816aba3e25717850c26c9cd0d89d")=="a9993e364706816aba3e25717850c26c9cd0d89d"
 rows=[];held=[]
 for s in sorted(files,key=lambda s:(-len(wanted[s]),s)):
-    if len(rows)>=24:break
+    if len(rows)>=32:break
     t=wanted[s][0]
     for speaker,title in sorted(files[s],key=lambda v:(v[0]!="CanonNi",v[0],v[1])):
         try:
             page=query(titles=title,prop="imageinfo",iiprop="url|sha1|size|mime|extmetadata",iiextmetadatalanguage="en")["query"]["pages"][0]
             ii=page["imageinfo"][0];meta=ii["extmetadata"]
             val=lambda k:meta.get(k,{}).get("value","")
-            lic=allowed.get(val("LicenseShortName"));url=val("LicenseUrl")
-            if not lic or not url.startswith(("https://creativecommons.org/","http://creativecommons.org/")) or not val("Artist") or val("Restrictions"):continue
-            if not ii["url"].startswith("https://upload.wikimedia.org/") or ii["size"]>2_000_000:continue
-            b=get(ii["url"],2_000_000);assert len(b)==ii["size"]
-            assert hashlib.sha1(b).hexdigest()==ii["sha1"]
+            lic,url=check_license(meta)
+            if not ii["url"].startswith("https://upload.wikimedia.org/") or ii["size"]>2_000_000:raise ValueError("source_url_or_size")
+            b=get(ii["url"],2_000_000)
+            if len(b)!=ii["size"]:raise ValueError("source_size_mismatch")
+            source_sha1=verify_sha1(b,ii["sha1"])
             src=root/(t["id"]+".wav");src.write_bytes(b)
             dst=root/(t["id"]+".mp3")
             subprocess.run(["ffmpeg","-nostdin","-v","error","-i",str(src),"-ac","1","-ar","24000","-b:a","64k",str(dst)],check=True)
             src.unlink()
-            row={"id":t["id"],"text":t["text"],"pinyin":t["pinyin"],"file":dst.name,"sha256":sha(dst.read_bytes()),"sourceSha256":sha(b),"sourceSha1":ii["sha1"],"sourceTitle":title,"sourceUrl":ii["url"],"sourcePage":ii["descriptionurl"],"license":lic,"licenseUrl":url,"artist":val("Artist"),"credit":val("Credit"),"speakerLabel":speaker,"otherExactTargets":[x["id"] for x in wanted[s][1:]],"dictionaryScreen":"exact expected pinyin; not acoustic tone review","modification":"mono 24kHz 64kbps MP3 conversion only","independentReview":False,"commercialApproved":False}
+            row={"id":t["id"],"text":t["text"],"pinyin":t["pinyin"],"file":dst.name,"sha256":sha(dst.read_bytes()),"sourceSha256":sha(b),"sourceSha1":source_sha1,"sourceApiSha1":ii["sha1"],"sourceTitle":title,"sourceUrl":ii["url"],"sourcePage":ii["descriptionurl"],"license":lic,"licenseUrl":url,"artist":val("Artist"),"credit":val("Credit"),"speakerLabel":speaker,"otherExactTargets":[x["id"] for x in wanted[s][1:]],"dictionaryScreen":"exact expected pinyin; not acoustic tone review","modification":"mono 24kHz 64kbps MP3 conversion only","independentReview":False,"commercialApproved":False}
             rows.append(row);print("NATIVE_STAGED",json.dumps({k:row[k] for k in ("id","sourceTitle","sourcePage","license","sha256")},ensure_ascii=False),flush=True);break
         except Exception as e:
             held.append({"id":t["id"],"title":title,"error":str(e)[:300]})
+            print("NATIVE_HELD",json.dumps(held[-1],ensure_ascii=False),flush=True)
             for ext in (".wav",".mp3"):(root/(t["id"]+ext)).unlink(missing_ok=True)
         finally:time.sleep(.3)
 (root/"manifest.json").write_text(json.dumps({"stage":"candidate-only","records":rows,"held":held,"matchedTexts":len(files),"matchedTargets":sum(len(wanted[s]) for s in files)},ensure_ascii=False,indent=2))
 print("NATIVE_COUNT",len(rows),flush=True)
+print("NATIVE_REJECTION_SUMMARY",json.dumps(dict(collections.Counter(x["error"] for x in held)),ensure_ascii=False),flush=True)

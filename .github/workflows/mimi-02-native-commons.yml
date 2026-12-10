@@ -1,4 +1,4 @@
-name: MIMI UPDATE 02 licensed native source screening
+name: MIMI UPDATE 02 native source blocker fix
 on:
   push:
     paths:
@@ -21,6 +21,7 @@ jobs:
         id: stage
         run: |
           python -m pip install pypinyin==0.53.0
+          python -m py_compile tools/stage_02_native_commons.py tools/validate_vox_pilot.py
           python tools/stage_02_native_commons.py "$RUNNER_TEMP/native"
           count=$(python -c 'import json,sys;print(len(json.load(open(sys.argv[1]))["records"]))' "$RUNNER_TEMP/native/manifest.json")
           echo "count=$count" >> "$GITHUB_OUTPUT"
@@ -50,7 +51,7 @@ jobs:
         with:
           name: mimi-02-native-commons-encrypted
           path: ${{ runner.temp }}/mimi-02-native-commons.cms
-          retention-days: 1
+          retention-days: 7
           if-no-files-found: error
       - name: Remove staging plaintext
         if: always()
