@@ -1,0 +1,120 @@
+name: MIMI 02E.1 public ASR runtime transfer
+on:
+  push:
+    paths:
+      - '.github/workflows/mimi-02e1-runtime.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [paraformer, sensevoice, wheels]
+    env:
+      PACKAGE: ${{ matrix.package }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Fetch only public upstream packages
+        id: pack
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir -p transfer
+          case "$PACKAGE" in
+            paraformer)
+              source=sherpa-onnx-paraformer-zh-small-2024-03-09.tar.bz2
+              digest=da92b3db5218c5be53aad53e57d1b6e63e7fc98a0e054fbdd6dbe18e9c6b1450
+              ;;
+            sensevoice)
+              source=sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2
+              digest=7d1efa2138a65b0b488df37f8b89e3d91a60676e416f515b952358d83dfd347e
+              ;;
+            wheels)
+              mkdir wheels
+              python -m pip download --only-binary=:all: --dest wheels sherpa-onnx==1.12.26
+              tar -czf wheels.tar.gz wheels
+              source=wheels.tar.gz
+              digest="$(sha256sum "$source" | cut -d ' ' -f 1)"
+              ;;
+          esac
+          if [ "$PACKAGE" != wheels ]; then
+            curl --fail --location --retry 2 --max-time 240 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$source" -o "$source"
+          fi
+          echo "$digest  $source" | sha256sum -c
+          stat -c '%n %s' "$source"
+          test "$(stat -c '%s' "$source")" -lt 200000000
+          split -b 32M -d -a 2 "$source" "transfer/$PACKAGE.part-"
+          (cd transfer && sha256sum "$PACKAGE".part-*) > transfer/parts.sha256
+          printf '%s  %s\n' "$digest" "$source" > transfer/source.sha256
+          cat transfer/parts.sha256 transfer/source.sha256
+          for i in 00 01 02 03 04 05; do
+            if [ -f "transfer/$PACKAGE.part-$i" ]; then echo "part$i=true" >> "$GITHUB_OUTPUT"; fi
+          done
+      - name: Transfer package checksums
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e1-${{ matrix.package }}-checksums
+          path: ${{ runner.temp }}/transfer/*.sha256
+          retention-days: 1
+          compression-level: 0
+      - name: Transfer public package part 00
+        if: steps.pack.outputs.part00 == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e1-${{ matrix.package }}-part-00
+          path: ${{ runner.temp }}/transfer/${{ matrix.package }}.part-00
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+      - name: Transfer public package part 01
+        if: steps.pack.outputs.part01 == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e1-${{ matrix.package }}-part-01
+          path: ${{ runner.temp }}/transfer/${{ matrix.package }}.part-01
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+      - name: Transfer public package part 02
+        if: steps.pack.outputs.part02 == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e1-${{ matrix.package }}-part-02
+          path: ${{ runner.temp }}/transfer/${{ matrix.package }}.part-02
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+      - name: Transfer public package part 03
+        if: steps.pack.outputs.part03 == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e1-${{ matrix.package }}-part-03
+          path: ${{ runner.temp }}/transfer/${{ matrix.package }}.part-03
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+      - name: Transfer public package part 04
+        if: steps.pack.outputs.part04 == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e1-${{ matrix.package }}-part-04
+          path: ${{ runner.temp }}/transfer/${{ matrix.package }}.part-04
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+      - name: Transfer public package part 05
+        if: steps.pack.outputs.part05 == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimi-02e1-${{ matrix.package }}-part-05
+          path: ${{ runner.temp }}/transfer/${{ matrix.package }}.part-05
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
