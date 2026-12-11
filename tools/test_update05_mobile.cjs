@@ -16,14 +16,14 @@ async function run(engine,device){
   await page.locator("#review05scope").selectOption("h1");
   assert.match(await page.locator("section").first().innerText(),/2 thẻ đến hạn/);
   const record=()=>page.evaluate(()=>({key:review05Key,word:DATA[review05Key.split(":")[0]].items[Number(review05Key.split(":")[1])],record:MIMI_RETENTION05.get(review05Key)}));
-  let a=await record();let wrong=await page.locator('[data-act="review05answer"]').evaluateAll((nodes,c)=>nodes.find(n=>n.dataset.val!==c).dataset.val,a.word[2]);
-  await page.locator('[data-act="review05answer"]').filter({hasText:wrong}).first().click();
-  assert.match(await page.locator('[role="status"]').last().innerText(),/Chưa đúng/);
+  let a=await record();const wrongChoices=page.locator('[data-act="review05answer"]');const wrongIndex=await wrongChoices.evaluateAll((nodes,c)=>nodes.findIndex(n=>n.dataset.val!==c),a.word[2]);assert(wrongIndex>=0);
+  await wrongChoices.nth(wrongIndex).click();
+  assert.match(await page.locator('p.answer[role="status"]').innerText(),/Chưa đúng/);
   assert.equal((await record()).record.level,0);assert.equal((await record()).record.wrong,1);
   await page.locator('[data-act="review05next"]').click();
   let b=await record();assert.notEqual(a.key,b.key);
   const correct=page.locator('[data-act="review05answer"]');const index=await correct.evaluateAll((nodes,c)=>nodes.findIndex(n=>n.dataset.val===c),b.word[2]);assert(index>=0);await correct.nth(index).click();
-  assert.match(await page.locator('[role="status"]').last().innerText(),/Đúng!/);
+  assert.match(await page.locator('p.answer[role="status"]').innerText(),/Đúng!/);
   const result=await record();assert.equal(result.record.level,1);assert.equal(result.record.correct,1);assert.equal(result.record.due-result.record.last,86400000);
   await page.locator('[data-act="review05next"]').click();assert.match(await page.locator("main").innerText(),/Đã hết lượt ôn này/);
   assert.equal(await page.evaluate(k=>localStorage.getItem(k),KEY),old);
