@@ -2,7 +2,7 @@
 const MIMI_LEARN02=(()=>{
 "use strict";
 const KEY="mimi_fr02_learning_v1";
-let s={book:{},spoken:{},days:{},goal:10,mode:"silent"},data={},ok=true,locked=false;
+let s={book:{},spoken:{},days:{},goal:10,mode:"standard"},data={},ok=true,locked=false;
 const valid=k=>{const m=/^(h1|h2|office):([0-9]+)$/.exec(k);return !!(m&&data[m[1]]?.items[Number(m[2])]&&String(Number(m[2]))===m[2])};
 const count=n=>Number.isSafeInteger(n)&&n>=0?n:0;
 function load(d){data=d;try{const raw=JSON.parse(localStorage.getItem(KEY)||"{}");if(!raw||typeof raw!=="object"||Array.isArray(raw))throw Error("bad data");for(const k of Object.keys(raw.book||{}))if(valid(k)&&raw.book[k]===true)s.book[k]=true;for(const [k,v] of Object.entries(raw.spoken||{}))if(valid(k))s.spoken[k]=count(v);for(const [k,v] of Object.entries(raw.days||{}))if(/^\d{4}-\d{2}-\d{2}$/.test(k))s.days[k]=count(v);if([5,10,20].includes(raw.goal))s.goal=raw.goal;if(["silent","standard"].includes(raw.mode))s.mode=raw.mode}catch(e){ok=false;locked=true}}
