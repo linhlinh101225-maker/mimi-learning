@@ -2,10 +2,10 @@
 const MIMI_PERSONAL06=(()=>{
 "use strict";
 const KEY="mimi_personal06_v1",GOALS=[5,10,15,20],FOCUS=["balanced","review","office"],DAY=86400000;
-let state={goal:10,focus:"balanced",tutor:{}},ok=true;
+let state={goal:10,focus:"balanced",tutor:{}},ok=true,readOnly=false;
 const validScenario=id=>typeof id==="string"&&/^S(0[1-9]|1[0-9]|20)$/.test(id);
-function load(){try{const r=JSON.parse(localStorage.getItem(KEY)||"{}");state={goal:GOALS.includes(r.goal)?r.goal:10,focus:FOCUS.includes(r.focus)?r.focus:"balanced",tutor:{}};for(const [id,x] of Object.entries(r.tutor||{})){if(validScenario(id)&&x&&Number.isInteger(x.completed)&&x.completed>=0&&Number.isInteger(x.wrong)&&x.wrong>=0&&Number.isInteger(x.right)&&x.right>=0)state.tutor[id]={completed:x.completed,wrong:x.wrong,right:x.right,last:Number.isFinite(x.last)?x.last:0}}}catch(e){ok=false}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){ok=false}}
+function load(){readOnly=false;ok=true;try{const r=JSON.parse(localStorage.getItem(KEY)||"{}");if(!r||typeof r!=="object"||Array.isArray(r)||("tutor" in r&&(!r.tutor||typeof r.tutor!=="object"||Array.isArray(r.tutor))))throw Error("Unreadable preferences");state={goal:GOALS.includes(r.goal)?r.goal:10,focus:FOCUS.includes(r.focus)?r.focus:"balanced",tutor:{}};for(const [id,x] of Object.entries(r.tutor||{})){if(validScenario(id)&&x&&Number.isInteger(x.completed)&&x.completed>=0&&Number.isInteger(x.wrong)&&x.wrong>=0&&Number.isInteger(x.right)&&x.right>=0)state.tutor[id]={completed:x.completed,wrong:x.wrong,right:x.right,last:Number.isFinite(x.last)?x.last:0}}}catch(e){ok=false;readOnly=true}}
+function save(){if(readOnly)return;try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){ok=false}}
 function configure(field,value){if(field==="goal"&&GOALS.includes(Number(value)))state.goal=Number(value);else if(field==="focus"&&FOCUS.includes(value))state.focus=value;else return false;save();return true}
 function tutorEvent(id,type,now=Date.now()){if(!validScenario(id)||!["wrong","right","completed"].includes(type))return;const r=state.tutor[id]||{completed:0,wrong:0,right:0,last:0};r[type]++;r.last=now;state.tutor[id]=r;save()}
 function snapshot(){return JSON.parse(JSON.stringify({...state,storageOK:ok}))}
