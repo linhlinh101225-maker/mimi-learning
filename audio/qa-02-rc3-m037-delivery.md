@@ -6,9 +6,8 @@ Status: DELIVERY_VERIFIED / HOLD_EXTERNAL_REVIEW. Gate B LOCKED.
 
 - M03.6 run 48688724953; artifact 16476281390; commit 77dcefcd6cbed24d93f28e13ab266c6793bec980.
 - Archive SHA-256 2bcc399ae1f0dd0a8394756922d91e442690aa96d1c81adbdc528d2653845643.
-- Decrypted review ZIP SHA-256 96bfe28e1cc763d756c6205ed37b9c2f4549f3def961883ee2eb48895e28ff (see correction below).
+- Decrypted review ZIP SHA-256 96bfe28e1cc763d756c6205ed37b9c9f2b4549f3def961883ee2eb48895e28ff.
 - HTML SHA-256 4a25df2ffec0b81cb83d26a992fdb692bae48eb1ce276ffabc82fd230bb53cb6.
-- Correct decrypted ZIP SHA-256: 96bfe28e1cc763d756c6205ed37b9c9f2b4549f3def961883ee2eb48895e28ff.
 - AES-GCM authentication succeeded in isolated workspace. 24/24 audio SHA-256 values matched report. FFmpeg strict decoding succeeded for 24/24; ffprobe codec MP3; 24/24 embedded HTML audio hashes matched report. 48/48 review rows bound to exact audio identifiers/hashes and PENDING. Duration range 0.816–3.000 s; total 38.328 s.
 - Exact original audio delivered privately as standalone HTML and ZIP in conversation; no decrypted audio or private key committed, no deployment. Browser playback on user's device not yet verified.
 
