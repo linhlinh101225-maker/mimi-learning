@@ -12,3 +12,6 @@ Retain FR-07 AUD-001–016 register in its entirety. Exact original 105-row audi
 
 ## Final gate
 Verify official Pages deployment for release SHA, production page and assets, smoke tests and progress preservation; record actual evidence, not inferred success. FR-08 remains OPEN pending production verification. No application or audio files modified by this documentation commit.
+
+## FR-08.1 production deployment evidence
+Pages deployment #114 (FR-07 release) run 48807951992 and #115 (FR-08 documentation) run 48809976763 both completed successfully. Run #115 build, report-build-status and deploy jobs all succeeded. Direct production URL access from the available web tool failed; this is not evidence of website outage. Live browser smoke test and real-device progress verification remain pending. No 105/105 claim; Gate B remains held.
