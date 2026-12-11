@@ -1,0 +1,37 @@
+name: MIMI FR-01 Curriculum restoration QA
+on:
+  push:
+    branches: ['qa/fr01-curriculum-restoration']
+    paths:
+      - '.github/workflows/mimi-fr01-qa.yml'
+      - 'tools/test_fr01_curriculum.cjs'
+      - 'index.html'
+      - 'web-update03-office-tutor.js'
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check web-update03-office-tutor.js
+          node tools/test_update05_scheduler.cjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/mimi-fr01-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr01_curriculum.cjs
+          node tools/test_update08_acceptance.cjs
+          node tools/test_update07_stability.cjs
+          node tools/test_update03_office.cjs
+          node tools/test_update04_lesson.cjs
+          node tools/test_update05_mobile.cjs
+          node tools/test_update06_personal.cjs

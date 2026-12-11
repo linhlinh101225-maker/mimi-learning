@@ -33,5 +33,6 @@ function action(a,v){
  else{MIMI_PERSONAL06.tutorEvent(d.scenarios[scenario].id,"right");history.push({boss:currentBoss(q),reply:x,hint:q.hint});if(item.route==="alternate")route="alternate";turn++;if(turn===d.scenarios[scenario].turns.length)MIMI_PERSONAL06.tutorEvent(d.scenarios[scenario].id,"completed");feedback=""}}
 }
 function openScenario(id){const n=d.scenarios.findIndex(x=>x.id===id);if(n>=0)reset(n)}
-return {view,action,core,boss,options,openScenario};
+function openLesson(id){const n=d.lessons.findIndex(x=>x.id===id);if(n<0)return false;lesson=n;section="core";position=0;return true}
+return {view,action,core,boss,options,openScenario,openLesson};
 })();
