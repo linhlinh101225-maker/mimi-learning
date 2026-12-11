@@ -1,0 +1,47 @@
+name: MIMI RC3 M05 final quality reference and mobile QA
+on:
+  push:
+    branches: ['qa/rc3-m05']
+    paths:
+      - '.github/workflows/mimi-02-rc3-m05-quality.yml'
+      - 'tools/rc3_m05_qc_reference.py'
+      - 'tools/test_rc3_m05_mobile.cjs'
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pypinyin==0.53.0
+      - run: python tools/rc3_m05_qc_reference.py --out "$RUNNER_TEMP/qc/reference.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-m05-reference-candidates
+          path: ${{ runner.temp }}/qc/reference.json
+          retention-days: 30
+          if-no-files-found: error
+  mobile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Locked gate and browser regression
+        run: |
+          node tools/test_rc3_m05_web.cjs
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/m05-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_rc3_m05_mobile.cjs
