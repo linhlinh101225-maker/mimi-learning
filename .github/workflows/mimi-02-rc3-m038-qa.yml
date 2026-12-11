@@ -39,7 +39,7 @@ jobs:
           python -m pip install 'kokoro==0.9.4' 'misaki[zh]==0.9.4' soundfile
           python -m pip install cryptography==44.0.3
           python tools/test_rc3_m036_listening.py
-          python -m pip install sherpa-onnx==1.12.20
+          python -m pip install sherpa-onnx==1.12.26
           python tools/test_rc3_m038_natural_voice.py
           python -m pip freeze
       - name: Generate matched natural voice comparison and encrypted listening review
