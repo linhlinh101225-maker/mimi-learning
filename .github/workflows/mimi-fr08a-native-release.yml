@@ -1,0 +1,81 @@
+name: MIMI FR-08A verified native preview release gate
+on:
+  push:
+    branches: ['qa/fr08a-native-preview-release']
+    paths:
+      - '.github/workflows/mimi-fr08a-native-release.yml'
+      - 'tools/publish_fr08a_native.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release-candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify baseline and regenerate the exact verified MP3
+        run: |
+          git diff --exit-code dd2aabac16f72da1f36480d210807d7a73c31f1c HEAD -- audio/ web-update03-mp3.js web-update03-office-data.js web-fr03-strokes.js web-fr04-messages.js
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python tools/stage_fr08a_native.py "$RUNNER_TEMP/native"
+          python tools/publish_fr08a_native.py "$RUNNER_TEMP/native"
+          node tools/audit_fr08a_audio.cjs "$RUNNER_TEMP/fr08a-release-inventory.json"
+          node -e 'const r=require(process.argv[1]);if(r.main.eligible!==232||r.main.uniqueFiles!==221||r.commercialApproved!==0||r.fullCoverage!==false)process.exit(1)' "$RUNNER_TEMP/fr08a-release-inventory.json"
+          git diff --exit-code HEAD -- audio/release.js web-update03-office-data.js web-fr03-strokes.js web-fr04-messages.js
+          node tools/test_update05_scheduler.cjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Regression and actual native preview playback
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/fr08a-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr07_regression.cjs
+          node tools/test_update08_acceptance.cjs
+          node <<'NODE'
+          const {chromium,webkit,devices}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{for(const [engine,device] of [[chromium,"Pixel 5"],[webkit,"iPhone 12"]]){
+            const b=await engine.launch();
+            try{
+              const p=await b.newPage({...devices[device]});
+              await p.goto("http://127.0.0.1:8765/");
+              await p.locator('#nav [data-act="tab"][data-val="search"]').click();
+              await p.locator('#query').fill("好");
+              const btn=p.locator('[data-mp3-action="preview"][data-id="h1-007-word"][data-recording="FR08A-h1-007-word"]');
+              assert.equal(await btn.count(),1);
+              const response=p.waitForResponse(r=>r.url().includes("/audio/preview/fr08a-native/h1-007-word.mp3")&&r.ok());
+              await btn.click();await response;
+              await p.waitForFunction(()=>[...document.querySelectorAll(".mp3-status")].some(x=>/Đang phát bản thu học thử|Đã phát xong/.test(x.textContent)),{},{timeout:15000});
+              assert.equal(await p.locator('.flag').innerText(),"FR-08A · HỌC THỬ");
+              console.log("FR08A_NATIVE_PLAYBACK_PASS",device);
+            }finally{await b.close()}
+          }})().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-fr08a-native-release-evidence
+          path: ${{ runner.temp }}/fr08a-release-inventory.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Commit only validated preview and label on QA release branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- index.html web-update03-mp3.js audio/preview/registry-02g4c.js audio/preview/fr08a-native/h1-007-word.mp3 audio/preview/fr08a-native/NOTICE.md audio/preview/fr08a-native/evidence.json
+          git diff --cached --check
+          git commit -m 'FR-08A verified native learning preview for Hao and synchronized label; Gate B held'
+          gh auth setup-git
+          git push origin HEAD:refs/heads/qa/fr08a-native-preview-release
+      - name: Remove staging plaintext
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/native"
