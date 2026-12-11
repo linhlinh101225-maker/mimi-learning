@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "stage": "candidate-only",
+  "priorRun": 48543860793,
+  "groups": {
+    "h1": [
+      "h1-003-word",
+      "h1-004-word",
+      "h1-007-example",
+      "h1-003-example",
+      "h1-005-example",
+      "h1-008-example",
+      "unit-h1-005",
+      "unit-h1-007"
+    ],
+    "h2": [
+      "h2-001-word",
+      "h2-014-word",
+      "h2-001-example",
+      "h2-006-example",
+      "h2-007-example",
+      "h2-008-example",
+      "unit-h2-001",
+      "unit-h2-004"
+    ],
+    "office": [
+      "office-001-word",
+      "office-002-word",
+      "office-001-example",
+      "office-002-example",
+      "office-003-example",
+      "office-008-example",
+      "unit-office-002",
+      "unit-office-003"
+    ]
+  },
+  "variantsByRoute": {
+    "h1": "seed43",
+    "h2": "clear42",
+    "office": "seed43"
+  },
+  "candidateCount": 24,
+  "policy": "Synthetic speech candidate, not human recording; no publication, no change to existing MP3, no independent or commercial approval. Missing and failed targets remain open. No paid API, standard CPU runner."
+}
