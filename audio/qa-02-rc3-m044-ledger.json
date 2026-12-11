@@ -987,11 +987,12 @@
     "h2-081-example": "45617e352a252a47a9365259ab98d8fddf6cc7fc4d2c9a0787d37518b4170fb7",
     "h2-082-example": "5fc6d3c513bd7e5d8471b7fb16382de869df3c8d167d7afc17f01b337b0226fe",
     "h2-083-example": "b6ba4b3f03d833d28809a37f326cdfdb0ebe45223730994a06603089ecb92731",
-    "h2-084-example": "19872ba232279068a999af06dd60fdd0a7aeb9e9433957d38371684099807623"
+    "h2-084-example": "19872ba232279068a999af06dd60fdd0a7aeb9e9433957d38371684099807623",
+    "office-113-word": "7013b064ab53145cf9d5507e7a18516efc1ea0ebc13e6f765622ab8d8a3b6daa"
   },
   "sourceRun": 48690906881,
   "archiveSha256": "d370c7b5da23503ca6cb6f80eb9a8958e66f3c4722ce676345131a2dc252b80e",
-  "storageVerification": "66 previously verified; 921 AES-GCM exact MP3 SHA-256, original CI strict decode and Drive archive SHA-256 readback",
+  "storageVerification": "988 distinct candidates; private Drive archive checksums and exact-byte AES-GCM/SHA-256 verification; original CI strict decode",
   "gateB": "LOCKED",
   "released": 0,
   "batch0": {
@@ -1002,7 +1003,7 @@
     "method": "authenticated private Drive readback, AES-GCM, SHA-256, FFmpeg"
   },
   "qualityStatus": "HOLD",
-  "verifiedCount": 987,
+  "verifiedCount": 988,
   "productionBatches": [
     {
       "batch": 18,
@@ -1114,5 +1115,13 @@
       "count": 53,
       "failed": []
     }
-  ]
+  ],
+  "m05Recovery": {
+    "targetId": "office-113-word",
+    "run": 48756374726,
+    "artifact": 16505967397,
+    "archiveSha256": "098b1eb3fac9041c86bf4c3e6722f5427a94c324e4ccf187b16963d562e91dba",
+    "prosodyReviewRequired": true,
+    "status": "HOLD"
+  }
 }
