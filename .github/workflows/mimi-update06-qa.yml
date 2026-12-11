@@ -1,0 +1,35 @@
+name: MIMI UPDATE 06 Personalization and tutor QA
+on:
+  push:
+    branches: ['qa/update06-personalization']
+    paths:
+      - '.github/workflows/mimi-update06-qa.yml'
+      - 'tools/test_update06_personal.cjs'
+      - 'web-update06-personal.js'
+      - 'web-update03-office-tutor.js'
+      - 'index.html'
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check web-update06-personal.js
+          node --check web-update03-office-tutor.js
+          node tools/test_update05_scheduler.cjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/mimi06-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_update06_personal.cjs
+          node tools/test_update04_lesson.cjs
+          node tools/test_update05_mobile.cjs
