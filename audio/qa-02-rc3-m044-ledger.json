@@ -1,0 +1,22 @@
+{
+  "schema": "verified-private-storage-v1",
+  "verifiedTargets": {
+    "h1-001-word": "be00a0ddc8abdb0b48735c6caceb0a994a7bf816c42f69050e4dce2022ce8457",
+    "h1-092-word": "f01a74d941b0790746fadaebb638003c42a9282d39ff2ea432233319279836b8",
+    "h1-182-word": "7b36dfad74424377e5397b5ad8fcd328b570b6bc45d6f2ae627d7ba740a8f7a1",
+    "h1-001-example": "36ca842edd03b65a7b62951996e25d508538edcd4b183f7d78be9c460b66f47d",
+    "h1-092-example": "a0a41c5a1b56f12ae9fd6e8e26ce7b065993fe6cc217423524c49797bf9e1c50",
+    "h1-182-example": "4d03def7de5a5c9d09392cab6c9dd62c7dd97a029230f2add4102678cd4d88ab",
+    "h2-001-word": "fbe2e288430b5c0e20a95e594c647b122488c66b4e030b1bd84e59542269fece",
+    "h2-061-word": "fa32ef4e6e22e78513f2531ea81f2b91708808723ebb40cb4c9563f77e1b3cca",
+    "h2-121-word": "8e1d562c27230ab471168ff0ab8098250f88519d840fcd4bdebc446109f6e6fd",
+    "h2-001-example": "8c3248d0260a0c01ca8ecce1752ee86d55d0f27b45d8ae85bba6090531c48351",
+    "h2-061-example": "900291464f959141a3c937032b1dd0a1e7fa25e9aeba5885ad124600f8a9f8fe",
+    "h2-121-example": "48da47193f4652e3528ee851012e425eb00854f40a9602ecc0efc6f86bf7f2b7"
+  },
+  "sourceRun": 48690906881,
+  "archiveSha256": "d370c7b5da23503ca6cb6f80eb9a8958e66f3c4722ce676345131a2dc252b80e",
+  "storageVerification": "READBACK_SHA256_AND_FFMPEG_12_OF_12",
+  "gateB": "LOCKED",
+  "released": 0
+}
