@@ -10,7 +10,12 @@ def only_failed(targets):
     return [selected]
 def variants(text):
     if text!=TEXT:raise ValueError("unexpected target")
-    return [text]*4+[text[:-1]+"！",text[:-1]+"，",text[:-1]]
+    # Only punctuation and spaces are added; the ordered Han characters must remain identical.
+    import re
+    candidates=[text.replace("以下是","以下是 "),text.replace("本周","本周 "),text.replace("工作","工作 "),text.replace("以下是","以下是，"),text.replace("本周","本周，"),text.replace("工作","工作，")]
+    han=lambda s:"".join(re.findall(r"[\u3400-\u9fff]",s))
+    if any(han(c)!=han(text) for c in candidates):raise ValueError("lexical identity changed")
+    return candidates
 def run(out):
     m.batch.plan=only_failed
     m.candidates=variants
