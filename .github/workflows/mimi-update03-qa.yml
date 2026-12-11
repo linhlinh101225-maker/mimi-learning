@@ -1,0 +1,31 @@
+name: MIMI UPDATE 03 Office and tutor experience QA
+on:
+  push:
+    branches: ['qa/update03-office-tutor']
+    paths:
+      - '.github/workflows/mimi-update03-qa.yml'
+      - 'tools/test_update03_office.cjs'
+      - 'web-update03-*.js'
+      - 'index.html'
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          node --check web-update03-office-data.js
+          node --check web-update03-office-tutor.js
+          node --check web-update03-mp3.js
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/mimi03-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_update03_office.cjs
