@@ -1,0 +1,43 @@
+name: MIMI FR-07 Full regression QA
+on:
+  push:
+    branches: ['qa/fr07-full-regression']
+    paths:
+      - '.github/workflows/mimi-fr07-qa.yml'
+      - 'tools/test_fr07_regression.cjs'
+      - 'index.html'
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          git diff --exit-code c27ded2d40b775556fabfad12ba639ad271de5b8 HEAD -- audio/ web-update03-office-data.js web-fr03-strokes.js web-fr04-messages.js
+          node tools/test_update05_scheduler.cjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/mimi-fr07-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr07_regression.cjs
+          node tools/test_fr06_integration.cjs
+          node tools/test_fr05_adaptive.cjs
+          node tools/test_fr04_tutor.cjs
+          node tools/test_fr03_practice.cjs
+          node tools/test_fr02_learning.cjs
+          node tools/test_fr01_curriculum.cjs
+          node tools/test_update08_acceptance.cjs
+          node tools/test_update07_stability.cjs
+          node tools/test_update03_office.cjs
+          node tools/test_update04_lesson.cjs
+          node tools/test_update05_mobile.cjs
+          node tools/test_update06_personal.cjs
