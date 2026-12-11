@@ -10,7 +10,7 @@ async function run(engine,device){
   const legacy={route:"h1",pos:{h1:2,h2:1,office:0},done:{h1:false,h2:false,office:false},miss:{"office:0":2},unitPass:{"h1:0":true},webVersion:8};
   await page.evaluate(({KEY,legacy})=>localStorage.setItem(KEY,JSON.stringify(legacy)),{KEY,legacy});await page.reload();
   const old=await page.evaluate(k=>localStorage.getItem(k),KEY);
-  await page.locator('[data-act="tab"][data-val="review"]').click();
+  await page.locator('#nav [data-act="tab"][data-val="review"]').click();
   assert.equal(await page.locator("h1").innerText(),"Ôn luyện ngắt quãng");
   assert.match(await page.locator("section").first().innerText(),/4 thẻ đến hạn/);
   await page.locator("#review05scope").selectOption("h1");
@@ -27,8 +27,8 @@ async function run(engine,device){
   const result=await record();assert.equal(result.record.level,1);assert.equal(result.record.correct,1);assert.equal(result.record.due-result.record.last,86400000);
   await page.locator('[data-act="review05next"]').click();assert.match(await page.locator("main").innerText(),/Đã hết lượt ôn này/);
   assert.equal(await page.evaluate(k=>localStorage.getItem(k),KEY),old);
-  await page.reload();await page.locator('[data-act="tab"][data-val="review"]').click();assert.equal(await page.evaluate(k=>MIMI_RETENTION05.get(k).level,b.key),1);
-  await page.locator('[data-act="tab"][data-val="learn"]').click();await page.locator('[data-act="lesson"]').click();
+  await page.reload();await page.locator('#nav [data-act="tab"][data-val="review"]').click();assert.equal(await page.evaluate(k=>MIMI_RETENTION05.get(k).level,b.key),1);
+  await page.locator('#nav [data-act="tab"][data-val="learn"]').click();await page.locator('[data-act="lesson"]').click();
   await page.locator('[data-act="lesson04stage"][data-val="1"]').click();await page.locator('[data-act="lesson04stage"][data-val="2"]').click();
   const w=await page.evaluate(()=>DATA.h1.items[state.pos.h1]);const choices=page.locator('[data-act="answer"]');const ix=await choices.evaluateAll((nodes,c)=>nodes.findIndex(n=>n.dataset.val===c),w[2]);assert(ix>=0);await choices.nth(ix).click();await page.locator('[data-act="next"]').click();
   assert(await page.evaluate(()=>MIMI_RETENTION05.get("h1:2")!==null));
