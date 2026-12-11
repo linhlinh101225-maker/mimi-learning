@@ -1,0 +1,3372 @@
+{
+  "schema": 1,
+  "scope": "existing office supplemental content only",
+  "officeSourceBlob": "ecd94816587a74f30957a2f12e3e74a6deb3ad73",
+  "mainManifestBlob": "293f7cf7a9f454c2c6f4e99bd93eb2946a3b960b",
+  "gateB": "LOCKED",
+  "rightsStatus": "HOLD",
+  "releaseAuthorized": false,
+  "occurrences": 329,
+  "uniqueTextReadings": 245,
+  "counts": {
+    "REUSE_CANDIDATE_HOLD": 19,
+    "CONTEXT_REVIEW_HOLD": 1,
+    "PRODUCE_CANDIDATE_HOLD": 225
+  },
+  "records": [
+    {
+      "id": "office-supp-001",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您好。",
+      "pinyin": "Nín hǎo.",
+      "occurrences": [
+        "OC-L001:core:1"
+      ],
+      "existingTargetIds": [
+        "office-001-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-001-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-002",
+      "route": "office",
+      "kind": "supplement",
+      "text": "早上好。",
+      "pinyin": "Zǎoshang hǎo.",
+      "occurrences": [
+        "OC-L001:core:2"
+      ],
+      "existingTargetIds": [
+        "office-002-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-002-word",
+        "unit-office-001"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-003",
+      "route": "office",
+      "kind": "supplement",
+      "text": "王经理，您好。",
+      "pinyin": "Wáng jīnglǐ, nín hǎo.",
+      "occurrences": [
+        "OC-L001:core:3",
+        "OC-L001:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-004",
+      "route": "office",
+      "kind": "supplement",
+      "text": "再见。",
+      "pinyin": "Zàijiàn.",
+      "occurrences": [
+        "OC-L001:core:4",
+        "OC-L001:dialogue:4"
+      ],
+      "existingTargetIds": [
+        "office-004-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-004-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-005",
+      "route": "office",
+      "kind": "supplement",
+      "text": "早上好，小李。",
+      "pinyin": "Zǎoshang hǎo, Xiǎo Lǐ.",
+      "occurrences": [
+        "OC-L001:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-006",
+      "route": "office",
+      "kind": "supplement",
+      "text": "下午见。",
+      "pinyin": "Xiàwǔ jiàn.",
+      "occurrences": [
+        "OC-L001:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-007",
+      "route": "office",
+      "kind": "supplement",
+      "text": "收到。",
+      "pinyin": "Shōudào.",
+      "occurrences": [
+        "OC-L002:core:1",
+        "OC-L002:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-008",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我知道了。",
+      "pinyin": "Hǎo de, wǒ zhīdào le.",
+      "occurrences": [
+        "OC-L002:core:2",
+        "OC-L002:dialogue:2",
+        "OC-L004:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-009",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我明白了。",
+      "pinyin": "Wǒ míngbai le.",
+      "occurrences": [
+        "OC-L002:core:3"
+      ],
+      "existingTargetIds": [
+        "office-005-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-005-word",
+        "unit-office-002"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-010",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我还不太明白。",
+      "pinyin": "Wǒ hái bú tài míngbai.",
+      "occurrences": [
+        "OC-L002:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-011",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天下午三点开会。",
+      "pinyin": "Jīntiān xiàwǔ sān diǎn kāihuì.",
+      "occurrences": [
+        "OC-L002:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-012",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我把通知发给你了。",
+      "pinyin": "Wǒ bǎ tōngzhī fā gěi nǐ le.",
+      "occurrences": [
+        "OC-L002:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-013",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请您再说一遍。",
+      "pinyin": "Qǐng nín zài shuō yí biàn.",
+      "occurrences": [
+        "OC-L003:core:1"
+      ],
+      "existingTargetIds": [
+        "office-011-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-011-word",
+        "unit-office-004"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-014",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请您说慢一点儿。",
+      "pinyin": "Qǐng nín shuō màn yìdiǎnr.",
+      "occurrences": [
+        "OC-L003:core:2",
+        "OC-L003:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-015",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您能再说一遍吗？",
+      "pinyin": "Nín néng zài shuō yí biàn ma?",
+      "occurrences": [
+        "OC-L003:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-016",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请您等一下。",
+      "pinyin": "Qǐng nín děng yíxià.",
+      "occurrences": [
+        "OC-L003:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-017",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请把资料整理一下。",
+      "pinyin": "Qǐng bǎ zīliào zhěnglǐ yíxià.",
+      "occurrences": [
+        "OC-L003:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-018",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我慢慢说。",
+      "pinyin": "Hǎo de, wǒ mànmàn shuō.",
+      "occurrences": [
+        "OC-L003:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-019",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，谢谢您。",
+      "pinyin": "Hǎo de, xièxie nín.",
+      "occurrences": [
+        "OC-L003:dialogue:4",
+        "OC-L005:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-020",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这是什么意思？",
+      "pinyin": "Zhè shì shénme yìsi?",
+      "occurrences": [
+        "OC-L004:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-021",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您能解释一下吗？",
+      "pinyin": "Nín néng jiěshì yíxià ma?",
+      "occurrences": [
+        "OC-L004:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-022",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我有一个问题。",
+      "pinyin": "Wǒ yǒu yí ge wèntí.",
+      "occurrences": [
+        "OC-L004:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-023",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您能举个例子吗？",
+      "pinyin": "Nín néng jǔ ge lìzi ma?",
+      "occurrences": [
+        "OC-L004:core:4",
+        "OC-L004:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-024",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请做一份报告。",
+      "pinyin": "Qǐng zuò yí fèn bàogào.",
+      "occurrences": [
+        "OC-L004:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-025",
+      "route": "office",
+      "kind": "supplement",
+      "text": "比如，写一下今天完成了什么。",
+      "pinyin": "Bǐrú, xiě yíxià jīntiān wánchéng le shénme.",
+      "occurrences": [
+        "OC-L004:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-026",
+      "route": "office",
+      "kind": "supplement",
+      "text": "收到，谢谢。",
+      "pinyin": "Shōudào, xièxie.",
+      "occurrences": [
+        "OC-L005:core:1",
+        "OC-L005:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-027",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我晚一点儿回复您。",
+      "pinyin": "Wǒ wǎn yìdiǎnr huífù nín.",
+      "occurrences": [
+        "OC-L005:core:3",
+        "OC-L005:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-028",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我看一下。",
+      "pinyin": "Wǒ kàn yíxià.",
+      "occurrences": [
+        "OC-L005:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-029",
+      "route": "office",
+      "kind": "supplement",
+      "text": "文件发给你了。",
+      "pinyin": "Wénjiàn fā gěi nǐ le.",
+      "occurrences": [
+        "OC-L005:dialogue:1",
+        "OC-L032:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-030",
+      "route": "office",
+      "kind": "supplement",
+      "text": "看完告诉我。",
+      "pinyin": "Kàn wán gàosu wǒ.",
+      "occurrences": [
+        "OC-L005:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-031",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我来处理。",
+      "pinyin": "Hǎo de, wǒ lái chǔlǐ.",
+      "occurrences": [
+        "OC-L006:core:1",
+        "OC-L006:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-032",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我现在就开始。",
+      "pinyin": "Wǒ xiànzài jiù kāishǐ.",
+      "occurrences": [
+        "OC-L006:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-033",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这是我负责的吗？",
+      "pinyin": "Zhè shì wǒ fùzé de ma?",
+      "occurrences": [
+        "OC-L006:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-034",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我先了解一下情况。",
+      "pinyin": "Wǒ xiān liǎojiě yíxià qíngkuàng.",
+      "occurrences": [
+        "OC-L006:core:4",
+        "OC-L006:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-035",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个问题交给你处理。",
+      "pinyin": "Zhège wèntí jiāo gěi nǐ chǔlǐ.",
+      "occurrences": [
+        "OC-L006:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-036",
+      "route": "office",
+      "kind": "supplement",
+      "text": "可以先看看资料。",
+      "pinyin": "Kěyǐ xiān kànkan zīliào.",
+      "occurrences": [
+        "OC-L006:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-037",
+      "route": "office",
+      "kind": "supplement",
+      "text": "具体要求是什么？",
+      "pinyin": "Jùtǐ yāoqiú shì shénme?",
+      "occurrences": [
+        "OC-L007:core:1",
+        "OC-L007:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-038",
+      "route": "office",
+      "kind": "supplement",
+      "text": "需要我做什么？",
+      "pinyin": "Xūyào wǒ zuò shénme?",
+      "occurrences": [
+        "OC-L007:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-039",
+      "route": "office",
+      "kind": "supplement",
+      "text": "需要什么格式？",
+      "pinyin": "Xūyào shénme géshì?",
+      "occurrences": [
+        "OC-L007:core:3",
+        "OC-L007:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-040",
+      "route": "office",
+      "kind": "supplement",
+      "text": "有参考资料吗？",
+      "pinyin": "Yǒu cānkǎo zīliào ma?",
+      "occurrences": [
+        "OC-L007:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-041",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请做一份表格。",
+      "pinyin": "Qǐng zuò yí fèn biǎogé.",
+      "occurrences": [
+        "OC-L007:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-042",
+      "route": "office",
+      "kind": "supplement",
+      "text": "把姓名和电话写进去。",
+      "pinyin": "Bǎ xìngmíng hé diànhuà xiě jìnqu.",
+      "occurrences": [
+        "OC-L007:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-043",
+      "route": "office",
+      "kind": "supplement",
+      "text": "什么时候需要完成？",
+      "pinyin": "Shénme shíhou xūyào wánchéng?",
+      "occurrences": [
+        "OC-L008:core:1",
+        "OC-L008:dialogue:2"
+      ],
+      "existingTargetIds": [
+        "office-020-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-020-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-044",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天下班前吗？",
+      "pinyin": "Jīntiān xiàbān qián ma?",
+      "occurrences": [
+        "OC-L008:core:2",
+        "OC-L008:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-045",
+      "route": "office",
+      "kind": "supplement",
+      "text": "明天下午可以吗？",
+      "pinyin": "Míngtiān xiàwǔ kěyǐ ma?",
+      "occurrences": [
+        "OC-L008:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-046",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我会按时完成。",
+      "pinyin": "Wǒ huì ànshí wánchéng.",
+      "occurrences": [
+        "OC-L008:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-047",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请准备这份报告。",
+      "pinyin": "Qǐng zhǔnbèi zhè fèn bàogào.",
+      "occurrences": [
+        "OC-L008:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-048",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天下班前给我。",
+      "pinyin": "Jīntiān xiàbān qián gěi wǒ.",
+      "occurrences": [
+        "OC-L008:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-049",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我先做哪一项？",
+      "pinyin": "Wǒ xiān zuò nǎ yí xiàng?",
+      "occurrences": [
+        "OC-L009:core:1",
+        "OC-L009:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-050",
+      "route": "office",
+      "kind": "supplement",
+      "text": "哪个比较急？",
+      "pinyin": "Nǎ ge bǐjiào jí?",
+      "occurrences": [
+        "OC-L009:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-051",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这件事优先吗？",
+      "pinyin": "Zhè jiàn shì yōuxiān ma?",
+      "occurrences": [
+        "OC-L009:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-052",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我先做这个。",
+      "pinyin": "Hǎo de, wǒ xiān zuò zhège.",
+      "occurrences": [
+        "OC-L009:core:4",
+        "OC-L009:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-053",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这两份文件都要改。",
+      "pinyin": "Zhè liǎng fèn wénjiàn dōu yào gǎi.",
+      "occurrences": [
+        "OC-L009:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-054",
+      "route": "office",
+      "kind": "supplement",
+      "text": "先改第一份。",
+      "pinyin": "Xiān gǎi dì yī fèn.",
+      "occurrences": [
+        "OC-L009:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-055",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我确认一下。",
+      "pinyin": "Wǒ quèrèn yíxià.",
+      "occurrences": [
+        "OC-L010:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-056",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我先整理资料，对吗？",
+      "pinyin": "Wǒ xiān zhěnglǐ zīliào, duì ma?",
+      "occurrences": [
+        "OC-L010:core:2",
+        "OC-L010:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-057",
+      "route": "office",
+      "kind": "supplement",
+      "text": "明天下午发给您，对吗？",
+      "pinyin": "Míngtiān xiàwǔ fā gěi nín, duì ma?",
+      "occurrences": [
+        "OC-L010:core:3",
+        "OC-L010:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-058",
+      "route": "office",
+      "kind": "supplement",
+      "text": "还有其他要求吗？",
+      "pinyin": "Hái yǒu qítā yāoqiú ma?",
+      "occurrences": [
+        "OC-L010:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-059",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请先整理资料。",
+      "pinyin": "Qǐng xiān zhěnglǐ zīliào.",
+      "occurrences": [
+        "OC-L010:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-060",
+      "route": "office",
+      "kind": "supplement",
+      "text": "对，明天下午发给我。",
+      "pinyin": "Duì, míngtiān xiàwǔ fā gěi wǒ.",
+      "occurrences": [
+        "OC-L010:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-061",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天下午三点。",
+      "pinyin": "Jīntiān xiàwǔ sān diǎn.",
+      "occurrences": [
+        "OC-L011:core:1",
+        "OC-L011:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-062",
+      "route": "office",
+      "kind": "supplement",
+      "text": "明天上午九点。",
+      "pinyin": "Míngtiān shàngwǔ jiǔ diǎn.",
+      "occurrences": [
+        "OC-L011:core:2",
+        "OC-L011:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-063",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天星期几？",
+      "pinyin": "Jīntiān xīngqī jǐ?",
+      "occurrences": [
+        "OC-L011:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [
+        "h1-030-example",
+        "unit-h1-010"
+      ],
+      "action": "CONTEXT_REVIEW_HOLD"
+    },
+    {
+      "id": "office-supp-064",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天是十二月十号。",
+      "pinyin": "Jīntiān shì shí'èr yuè shí hào.",
+      "occurrences": [
+        "OC-L011:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-065",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们今天几点见面？",
+      "pinyin": "Wǒmen jīntiān jǐ diǎn jiànmiàn?",
+      "occurrences": [
+        "OC-L011:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-066",
+      "route": "office",
+      "kind": "supplement",
+      "text": "明天呢？",
+      "pinyin": "Míngtiān ne?",
+      "occurrences": [
+        "OC-L011:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-067",
+      "route": "office",
+      "kind": "supplement",
+      "text": "可以改到明天吗？",
+      "pinyin": "Kěyǐ gǎi dào míngtiān ma?",
+      "occurrences": [
+        "OC-L012:core:1",
+        "OC-L012:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-068",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您什么时候方便？",
+      "pinyin": "Nín shénme shíhou fāngbiàn?",
+      "occurrences": [
+        "OC-L012:core:2"
+      ],
+      "existingTargetIds": [
+        "office-014-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-014-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-069",
+      "route": "office",
+      "kind": "supplement",
+      "text": "下午两点可以吗？",
+      "pinyin": "Xiàwǔ liǎng diǎn kěyǐ ma?",
+      "occurrences": [
+        "OC-L012:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-070",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，那就明天见。",
+      "pinyin": "Hǎo de, nà jiù míngtiān jiàn.",
+      "occurrences": [
+        "OC-L012:core:4",
+        "OC-L012:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-071",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们今天见面吧。",
+      "pinyin": "Wǒmen jīntiān jiànmiàn ba.",
+      "occurrences": [
+        "OC-L012:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-072",
+      "route": "office",
+      "kind": "supplement",
+      "text": "可以，明天上午十点。",
+      "pinyin": "Kěyǐ, míngtiān shàngwǔ shí diǎn.",
+      "occurrences": [
+        "OC-L012:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-073",
+      "route": "office",
+      "kind": "supplement",
+      "text": "会议几点开始？",
+      "pinyin": "Huìyì jǐ diǎn kāishǐ?",
+      "occurrences": [
+        "OC-L013:core:1",
+        "OC-L013:dialogue:2"
+      ],
+      "existingTargetIds": [
+        "office-015-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-015-word",
+        "unit-office-005"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-074",
+      "route": "office",
+      "kind": "supplement",
+      "text": "在哪里开会？",
+      "pinyin": "Zài nǎlǐ kāihuì?",
+      "occurrences": [
+        "OC-L013:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-075",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请把会议链接发给我。",
+      "pinyin": "Qǐng bǎ huìyì liànjiē fā gěi wǒ.",
+      "occurrences": [
+        "OC-L013:core:3",
+        "OC-L013:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-076",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我会准时参加。",
+      "pinyin": "Wǒ huì zhǔnshí cānjiā.",
+      "occurrences": [
+        "OC-L013:core:4"
+      ],
+      "existingTargetIds": [
+        "office-016-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-016-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-077",
+      "route": "office",
+      "kind": "supplement",
+      "text": "下午有个线上会议。",
+      "pinyin": "Xiàwǔ yǒu ge xiànshàng huìyì.",
+      "occurrences": [
+        "OC-L013:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-078",
+      "route": "office",
+      "kind": "supplement",
+      "text": "三点开始。",
+      "pinyin": "Sān diǎn kāishǐ.",
+      "occurrences": [
+        "OC-L013:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-079",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我想请一天假。",
+      "pinyin": "Wǒ xiǎng qǐng yì tiān jià.",
+      "occurrences": [
+        "OC-L014:core:1",
+        "OC-L014:dialogue:2"
+      ],
+      "existingTargetIds": [
+        "office-044-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-044-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-080",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我今天身体不太舒服。",
+      "pinyin": "Wǒ jīntiān shēntǐ bú tài shūfu.",
+      "occurrences": [
+        "OC-L014:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-081",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我可以出去一下吗？",
+      "pinyin": "Wǒ kěyǐ chūqu yíxià ma?",
+      "occurrences": [
+        "OC-L014:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-082",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我会提前安排好工作。",
+      "pinyin": "Wǒ huì tíqián ānpái hǎo gōngzuò.",
+      "occurrences": [
+        "OC-L014:core:4",
+        "OC-L014:dialogue:4"
+      ],
+      "existingTargetIds": [
+        "office-046-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-046-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-083",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你今天有什么事吗？",
+      "pinyin": "Nǐ jīntiān yǒu shénme shì ma?",
+      "occurrences": [
+        "OC-L014:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-084",
+      "route": "office",
+      "kind": "supplement",
+      "text": "可以，先把工作安排好。",
+      "pinyin": "Kěyǐ, xiān bǎ gōngzuò ānpái hǎo.",
+      "occurrences": [
+        "OC-L014:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-085",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我可能会晚一点到。",
+      "pinyin": "Wǒ kěnéng huì wǎn yìdiǎn dào.",
+      "occurrences": [
+        "OC-L015:core:1",
+        "OC-L015:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-086",
+      "route": "office",
+      "kind": "supplement",
+      "text": "路上有点儿堵车。",
+      "pinyin": "Lùshang yǒudiǎnr dǔchē.",
+      "occurrences": [
+        "OC-L015:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-087",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我大概十分钟后到。",
+      "pinyin": "Wǒ dàgài shí fēnzhōng hòu dào.",
+      "occurrences": [
+        "OC-L015:core:3",
+        "OC-L015:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-088",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我今天不能参加会议。",
+      "pinyin": "Wǒ jīntiān bù néng cānjiā huìyì.",
+      "occurrences": [
+        "OC-L015:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-089",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你到公司了吗？",
+      "pinyin": "Nǐ dào gōngsī le ma?",
+      "occurrences": [
+        "OC-L015:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-090",
+      "route": "office",
+      "kind": "supplement",
+      "text": "大概多久能到？",
+      "pinyin": "Dàgài duōjiǔ néng dào?",
+      "occurrences": [
+        "OC-L015:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-091",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我正在处理。",
+      "pinyin": "Wǒ zhèngzài chǔlǐ.",
+      "occurrences": [
+        "OC-L016:core:1"
+      ],
+      "existingTargetIds": [
+        "office-008-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-008-word",
+        "unit-office-003"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-092",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我正在整理资料。",
+      "pinyin": "Wǒ zhèngzài zhěnglǐ zīliào.",
+      "occurrences": [
+        "OC-L016:core:2",
+        "OC-L016:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-093",
+      "route": "office",
+      "kind": "supplement",
+      "text": "现在完成了一半。",
+      "pinyin": "Xiànzài wánchéng le yíbàn.",
+      "occurrences": [
+        "OC-L016:core:3",
+        "OC-L016:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-094",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我还在检查。",
+      "pinyin": "Wǒ hái zài jiǎnchá.",
+      "occurrences": [
+        "OC-L016:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-095",
+      "route": "office",
+      "kind": "supplement",
+      "text": "报告做得怎么样了？",
+      "pinyin": "Bàogào zuò de zěnmeyàng le?",
+      "occurrences": [
+        "OC-L016:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-096",
+      "route": "office",
+      "kind": "supplement",
+      "text": "完成多少了？",
+      "pinyin": "Wánchéng duōshao le?",
+      "occurrences": [
+        "OC-L016:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-097",
+      "route": "office",
+      "kind": "supplement",
+      "text": "已经完成了。",
+      "pinyin": "Yǐjīng wánchéng le.",
+      "occurrences": [
+        "OC-L017:core:1"
+      ],
+      "existingTargetIds": [
+        "office-009-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-009-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-098",
+      "route": "office",
+      "kind": "supplement",
+      "text": "报告已经写好了。",
+      "pinyin": "Bàogào yǐjīng xiě hǎo le.",
+      "occurrences": [
+        "OC-L017:core:2",
+        "OC-L017:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-099",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我已经检查过了。",
+      "pinyin": "Wǒ yǐjīng jiǎnchá guo le.",
+      "occurrences": [
+        "OC-L017:core:3",
+        "OC-L017:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-100",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请您确认一下。",
+      "pinyin": "Qǐng nín quèrèn yíxià.",
+      "occurrences": [
+        "OC-L017:core:4"
+      ],
+      "existingTargetIds": [
+        "office-013-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-013-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-101",
+      "route": "office",
+      "kind": "supplement",
+      "text": "报告写好了吗？",
+      "pinyin": "Bàogào xiě hǎo le ma?",
+      "occurrences": [
+        "OC-L017:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-102",
+      "route": "office",
+      "kind": "supplement",
+      "text": "检查过了吗？",
+      "pinyin": "Jiǎnchá guo le ma?",
+      "occurrences": [
+        "OC-L017:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-103",
+      "route": "office",
+      "kind": "supplement",
+      "text": "还没有完成。",
+      "pinyin": "Hái méiyǒu wánchéng.",
+      "occurrences": [
+        "OC-L018:core:1",
+        "OC-L018:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-104",
+      "route": "office",
+      "kind": "supplement",
+      "text": "还需要一点时间。",
+      "pinyin": "Hái xūyào yìdiǎn shíjiān.",
+      "occurrences": [
+        "OC-L018:core:2"
+      ],
+      "existingTargetIds": [
+        "office-010-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-010-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-105",
+      "route": "office",
+      "kind": "supplement",
+      "text": "预计明天下午完成。",
+      "pinyin": "Yùjì míngtiān xiàwǔ wánchéng.",
+      "occurrences": [
+        "OC-L018:core:3",
+        "OC-L018:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-106",
+      "route": "office",
+      "kind": "supplement",
+      "text": "如果有变化，我会告诉您。",
+      "pinyin": "Rúguǒ yǒu biànhuà, wǒ huì gàosu nín.",
+      "occurrences": [
+        "OC-L018:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-107",
+      "route": "office",
+      "kind": "supplement",
+      "text": "工作完成了吗？",
+      "pinyin": "Gōngzuò wánchéng le ma?",
+      "occurrences": [
+        "OC-L018:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-108",
+      "route": "office",
+      "kind": "supplement",
+      "text": "预计什么时候能完成？",
+      "pinyin": "Yùjì shénme shíhou néng wánchéng?",
+      "occurrences": [
+        "OC-L018:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-109",
+      "route": "office",
+      "kind": "supplement",
+      "text": "文件已经发给您了。",
+      "pinyin": "Wénjiàn yǐjīng fā gěi nín le.",
+      "occurrences": [
+        "OC-L019:core:1",
+        "OC-L019:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-110",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您收到文件了吗？",
+      "pinyin": "Nín shōudào wénjiàn le ma?",
+      "occurrences": [
+        "OC-L019:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-111",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请您看一下附件。",
+      "pinyin": "Qǐng nín kàn yíxià fùjiàn.",
+      "occurrences": [
+        "OC-L019:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-112",
+      "route": "office",
+      "kind": "supplement",
+      "text": "如果需要修改，请告诉我。",
+      "pinyin": "Rúguǒ xūyào xiūgǎi, qǐng gàosu wǒ.",
+      "occurrences": [
+        "OC-L019:core:4",
+        "OC-L019:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-113",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请把文件发给我。",
+      "pinyin": "Qǐng bǎ wénjiàn fā gěi wǒ.",
+      "occurrences": [
+        "OC-L019:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-114",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我现在看。",
+      "pinyin": "Hǎo de, wǒ xiànzài kàn.",
+      "occurrences": [
+        "OC-L019:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-115",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天已经完成了第一项工作。",
+      "pinyin": "Jīntiān yǐjīng wánchéng le dì yī xiàng gōngzuò.",
+      "occurrences": [
+        "OC-L020:core:1",
+        "OC-L020:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-116",
+      "route": "office",
+      "kind": "supplement",
+      "text": "目前正在处理第二项工作。",
+      "pinyin": "Mùqián zhèngzài chǔlǐ dì èr xiàng gōngzuò.",
+      "occurrences": [
+        "OC-L020:core:2",
+        "OC-L020:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-117",
+      "route": "office",
+      "kind": "supplement",
+      "text": "接下来我会继续处理。",
+      "pinyin": "Jiēxiàlái wǒ huì jìxù chǔlǐ.",
+      "occurrences": [
+        "OC-L020:core:3",
+        "OC-L020:dialogue:5"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-118",
+      "route": "office",
+      "kind": "supplement",
+      "text": "以上是今天的工作进展。",
+      "pinyin": "Yǐshàng shì jīntiān de gōngzuò jìnzhǎn.",
+      "occurrences": [
+        "OC-L020:core:4",
+        "OC-L020:dialogue:6"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-119",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天完成了什么？",
+      "pinyin": "Jīntiān wánchéng le shénme?",
+      "occurrences": [
+        "OC-L020:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-120",
+      "route": "office",
+      "kind": "supplement",
+      "text": "现在在做什么？",
+      "pinyin": "Xiànzài zài zuò shénme?",
+      "occurrences": [
+        "OC-L020:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-121",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我发现了一个问题。",
+      "pinyin": "Wǒ fāxiàn le yí ge wèntí.",
+      "occurrences": [
+        "OC-L021:core:1",
+        "OC-L021:dialogue:2"
+      ],
+      "existingTargetIds": [
+        "office-023-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-023-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-122",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个数据不对。",
+      "pinyin": "Zhège shùjù bú duì.",
+      "occurrences": [
+        "OC-L021:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-123",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个问题会影响进度。",
+      "pinyin": "Zhège wèntí huì yǐngxiǎng jìndù.",
+      "occurrences": [
+        "OC-L021:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-124",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我还在确认原因。",
+      "pinyin": "Wǒ hái zài quèrèn yuányīn.",
+      "occurrences": [
+        "OC-L021:core:4",
+        "OC-L021:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-125",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天的工作怎么样？",
+      "pinyin": "Jīntiān de gōngzuò zěnmeyàng?",
+      "occurrences": [
+        "OC-L021:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-126",
+      "route": "office",
+      "kind": "supplement",
+      "text": "知道原因了吗？",
+      "pinyin": "Zhīdào yuányīn le ma?",
+      "occurrences": [
+        "OC-L021:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-127",
+      "route": "office",
+      "kind": "supplement",
+      "text": "现在打不开这个文件。",
+      "pinyin": "Xiànzài dǎ bu kāi zhège wénjiàn.",
+      "occurrences": [
+        "OC-L022:core:1",
+        "OC-L022:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-128",
+      "route": "office",
+      "kind": "supplement",
+      "text": "页面一直没有反应。",
+      "pinyin": "Yèmiàn yìzhí méiyǒu fǎnyìng.",
+      "occurrences": [
+        "OC-L022:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-129",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个问题刚刚出现。",
+      "pinyin": "Zhège wèntí gānggāng chūxiàn.",
+      "occurrences": [
+        "OC-L022:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-130",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我试了两次，还是不行。",
+      "pinyin": "Wǒ shì le liǎng cì, háishi bù xíng.",
+      "occurrences": [
+        "OC-L022:core:4",
+        "OC-L022:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-131",
+      "route": "office",
+      "kind": "supplement",
+      "text": "文件打开了吗？",
+      "pinyin": "Wénjiàn dǎkāi le ma?",
+      "occurrences": [
+        "OC-L022:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-132",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你后来又试了吗？",
+      "pinyin": "Nǐ hòulái yòu shì le ma?",
+      "occurrences": [
+        "OC-L022:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-133",
+      "route": "office",
+      "kind": "supplement",
+      "text": "能请您帮我确认一下吗？",
+      "pinyin": "Néng qǐng nín bāng wǒ quèrèn yíxià ma?",
+      "occurrences": [
+        "OC-L023:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-134",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我需要更多信息。",
+      "pinyin": "Wǒ xūyào gèng duō xìnxī.",
+      "occurrences": [
+        "OC-L023:core:2",
+        "OC-L023:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-135",
+      "route": "office",
+      "kind": "supplement",
+      "text": "可以给我一个例子吗？",
+      "pinyin": "Kěyǐ gěi wǒ yí ge lìzi ma?",
+      "occurrences": [
+        "OC-L023:core:3",
+        "OC-L023:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-136",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我需要技术支持。",
+      "pinyin": "Wǒ xūyào jìshù zhīchí.",
+      "occurrences": [
+        "OC-L023:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-137",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个任务清楚了吗？",
+      "pinyin": "Zhège rènwu qīngchu le ma?",
+      "occurrences": [
+        "OC-L023:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-138",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你还需要什么？",
+      "pinyin": "Nǐ hái xūyào shénme?",
+      "occurrences": [
+        "OC-L023:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-139",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们可以先试试这个方法。",
+      "pinyin": "Wǒmen kěyǐ xiān shìshi zhège fāngfǎ.",
+      "occurrences": [
+        "OC-L024:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-140",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我建议先检查数据。",
+      "pinyin": "Wǒ jiànyì xiān jiǎnchá shùjù.",
+      "occurrences": [
+        "OC-L024:core:2",
+        "OC-L024:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-141",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这样可以节省时间。",
+      "pinyin": "Zhèyàng kěyǐ jiéshěng shíjiān.",
+      "occurrences": [
+        "OC-L024:core:3",
+        "OC-L024:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-142",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您觉得这个方法怎么样？",
+      "pinyin": "Nín juéde zhège fāngfǎ zěnmeyàng?",
+      "occurrences": [
+        "OC-L024:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-143",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个问题怎么解决？",
+      "pinyin": "Zhège wèntí zěnme jiějué?",
+      "occurrences": [
+        "OC-L024:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-144",
+      "route": "office",
+      "kind": "supplement",
+      "text": "为什么先检查数据？",
+      "pinyin": "Wèishénme xiān jiǎnchá shùjù?",
+      "occurrences": [
+        "OC-L024:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-145",
+      "route": "office",
+      "kind": "supplement",
+      "text": "抱歉，可能需要多一点时间。",
+      "pinyin": "Bàoqiàn, kěnéng xūyào duō yìdiǎn shíjiān.",
+      "occurrences": [
+        "OC-L025:core:1",
+        "OC-L025:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-146",
+      "route": "office",
+      "kind": "supplement",
+      "text": "因为资料还没到，所以会晚一点。",
+      "pinyin": "Yīnwèi zīliào hái méi dào, suǒyǐ huì wǎn yìdiǎn.",
+      "occurrences": [
+        "OC-L025:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-147",
+      "route": "office",
+      "kind": "supplement",
+      "text": "预计后天上午完成。",
+      "pinyin": "Yùjì hòutiān shàngwǔ wánchéng.",
+      "occurrences": [
+        "OC-L025:core:3",
+        "OC-L025:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-148",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我可以先提交已完成的部分。",
+      "pinyin": "Wǒ kěyǐ xiān tíjiāo yǐ wánchéng de bùfen.",
+      "occurrences": [
+        "OC-L025:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-149",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天能完成吗？",
+      "pinyin": "Jīntiān néng wánchéng ma?",
+      "occurrences": [
+        "OC-L025:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-150",
+      "route": "office",
+      "kind": "supplement",
+      "text": "预计什么时候完成？",
+      "pinyin": "Yùjì shénme shíhou wánchéng?",
+      "occurrences": [
+        "OC-L025:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-151",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我想说一下这个问题。",
+      "pinyin": "Wǒ xiǎng shuō yíxià zhège wèntí.",
+      "occurrences": [
+        "OC-L026:core:1",
+        "OC-L026:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-152",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天主要讨论两个问题。",
+      "pinyin": "Jīntiān zhǔyào tǎolùn liǎng ge wèntí.",
+      "occurrences": [
+        "OC-L026:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-153",
+      "route": "office",
+      "kind": "supplement",
+      "text": "首先，我们需要确认时间。",
+      "pinyin": "Shǒuxiān, wǒmen xūyào quèrèn shíjiān.",
+      "occurrences": [
+        "OC-L026:core:3",
+        "OC-L026:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-154",
+      "route": "office",
+      "kind": "supplement",
+      "text": "还有一个重点。",
+      "pinyin": "Hái yǒu yí ge zhòngdiǎn.",
+      "occurrences": [
+        "OC-L026:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-155",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你想先说什么？",
+      "pinyin": "Nǐ xiǎng xiān shuō shénme?",
+      "occurrences": [
+        "OC-L026:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-156",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好，先说重点。",
+      "pinyin": "Hǎo, xiān shuō zhòngdiǎn.",
+      "occurrences": [
+        "OC-L026:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-157",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我同意，还有一点想补充。",
+      "pinyin": "Wǒ tóngyì, hái yǒu yìdiǎn xiǎng bǔchōng.",
+      "occurrences": [
+        "OC-L027:core:1",
+        "OC-L027:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-158",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个建议很好。",
+      "pinyin": "Zhège jiànyì hěn hǎo.",
+      "occurrences": [
+        "OC-L027:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-159",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们还需要考虑成本。",
+      "pinyin": "Wǒmen hái xūyào kǎolǜ chéngběn.",
+      "occurrences": [
+        "OC-L027:core:3",
+        "OC-L027:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-160",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我可以举个例子。",
+      "pinyin": "Wǒ kěyǐ jǔ ge lìzi.",
+      "occurrences": [
+        "OC-L027:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-161",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我建议先做第一项。",
+      "pinyin": "Wǒ jiànyì xiān zuò dì yī xiàng.",
+      "occurrences": [
+        "OC-L027:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-162",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你还想补充什么？",
+      "pinyin": "Nǐ hái xiǎng bǔchōng shénme?",
+      "occurrences": [
+        "OC-L027:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-163",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我有一个不同的想法。",
+      "pinyin": "Wǒ yǒu yí ge bùtóng de xiǎngfǎ.",
+      "occurrences": [
+        "OC-L028:core:1",
+        "OC-L028:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-164",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我理解您的意思。",
+      "pinyin": "Wǒ lǐjiě nín de yìsi.",
+      "occurrences": [
+        "OC-L028:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-165",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我担心时间不够。",
+      "pinyin": "Wǒ dānxīn shíjiān bú gòu.",
+      "occurrences": [
+        "OC-L028:core:3",
+        "OC-L028:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-166",
+      "route": "office",
+      "kind": "supplement",
+      "text": "能不能再讨论一下？",
+      "pinyin": "Néng bu néng zài tǎolùn yíxià?",
+      "occurrences": [
+        "OC-L028:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-167",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们今天就完成吧。",
+      "pinyin": "Wǒmen jīntiān jiù wánchéng ba.",
+      "occurrences": [
+        "OC-L028:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-168",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你担心什么？",
+      "pinyin": "Nǐ dānxīn shénme?",
+      "occurrences": [
+        "OC-L028:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-169",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们就按这个方案做吗？",
+      "pinyin": "Wǒmen jiù àn zhège fāng'àn zuò ma?",
+      "occurrences": [
+        "OC-L029:core:1",
+        "OC-L029:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-170",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个方案已经确定了吗？",
+      "pinyin": "Zhège fāng'àn yǐjīng quèdìng le ma?",
+      "occurrences": [
+        "OC-L029:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-171",
+      "route": "office",
+      "kind": "supplement",
+      "text": "最后由谁负责？",
+      "pinyin": "Zuìhòu yóu shéi fùzé?",
+      "occurrences": [
+        "OC-L029:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-172",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我按这个方案执行。",
+      "pinyin": "Hǎo de, wǒ àn zhège fāng'àn zhíxíng.",
+      "occurrences": [
+        "OC-L029:core:4",
+        "OC-L029:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-173",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我建议用第二个方案。",
+      "pinyin": "Wǒ jiànyì yòng dì èr ge fāng'àn.",
+      "occurrences": [
+        "OC-L029:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-174",
+      "route": "office",
+      "kind": "supplement",
+      "text": "对，就用第二个方案。",
+      "pinyin": "Duì, jiù yòng dì èr ge fāng'àn.",
+      "occurrences": [
+        "OC-L029:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-175",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我来总结一下。",
+      "pinyin": "Wǒ lái zǒngjié yíxià.",
+      "occurrences": [
+        "OC-L030:core:1",
+        "OC-L030:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-176",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这项工作由我负责。",
+      "pinyin": "Zhè xiàng gōngzuò yóu wǒ fùzé.",
+      "occurrences": [
+        "OC-L030:core:2",
+        "OC-L030:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-177",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们需要在周五前完成。",
+      "pinyin": "Wǒmen xūyào zài zhōuwǔ qián wánchéng.",
+      "occurrences": [
+        "OC-L030:core:3",
+        "OC-L030:dialogue:5"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-178",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我会把会议记录发给大家。",
+      "pinyin": "Wǒ huì bǎ huìyì jìlù fā gěi dàjiā.",
+      "occurrences": [
+        "OC-L030:core:4",
+        "OC-L030:dialogue:6"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-179",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们今天就讨论到这里。",
+      "pinyin": "Wǒmen jīntiān jiù tǎolùn dào zhèlǐ.",
+      "occurrences": [
+        "OC-L030:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-180",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好，谁负责这项工作？",
+      "pinyin": "Hǎo, shéi fùzé zhè xiàng gōngzuò?",
+      "occurrences": [
+        "OC-L030:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-181",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您好，打扰了。",
+      "pinyin": "Nín hǎo, dǎrǎo le.",
+      "occurrences": [
+        "OC-L031:core:1",
+        "OC-L031:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-182",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我想请问一下。",
+      "pinyin": "Wǒ xiǎng qǐngwèn yíxià.",
+      "occurrences": [
+        "OC-L031:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-183",
+      "route": "office",
+      "kind": "supplement",
+      "text": "关于这项工作，我有一个问题。",
+      "pinyin": "Guānyú zhè xiàng gōngzuò, wǒ yǒu yí ge wèntí.",
+      "occurrences": [
+        "OC-L031:core:3",
+        "OC-L031:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-184",
+      "route": "office",
+      "kind": "supplement",
+      "text": "谢谢您的回复。",
+      "pinyin": "Xièxie nín de huífù.",
+      "occurrences": [
+        "OC-L031:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-185",
+      "route": "office",
+      "kind": "supplement",
+      "text": "有什么事？",
+      "pinyin": "Yǒu shénme shì?",
+      "occurrences": [
+        "OC-L031:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-186",
+      "route": "office",
+      "kind": "supplement",
+      "text": "是什么问题？",
+      "pinyin": "Shì shénme wèntí?",
+      "occurrences": [
+        "OC-L031:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-187",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这是最新版本吗？",
+      "pinyin": "Zhè shì zuìxīn bǎnběn ma?",
+      "occurrences": [
+        "OC-L032:core:1",
+        "OC-L032:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-188",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我已经更新了文件。",
+      "pinyin": "Wǒ yǐjīng gēngxīn le wénjiàn.",
+      "occurrences": [
+        "OC-L032:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-189",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请以这个版本为准。",
+      "pinyin": "Qǐng yǐ zhège bǎnběn wéi zhǔn.",
+      "occurrences": [
+        "OC-L032:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-190",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我需要旧版本。",
+      "pinyin": "Wǒ xūyào jiù bǎnběn.",
+      "occurrences": [
+        "OC-L032:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-191",
+      "route": "office",
+      "kind": "supplement",
+      "text": "对，请用这个版本。",
+      "pinyin": "Duì, qǐng yòng zhège bǎnběn.",
+      "occurrences": [
+        "OC-L032:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-192",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我用这个版本。",
+      "pinyin": "Hǎo de, wǒ yòng zhège bǎnběn.",
+      "occurrences": [
+        "OC-L032:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-193",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请问，有消息了吗？",
+      "pinyin": "Qǐngwèn, yǒu xiāoxi le ma?",
+      "occurrences": [
+        "OC-L033:core:1",
+        "OC-L033:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-194",
+      "route": "office",
+      "kind": "supplement",
+      "text": "您方便的时候，麻烦回复一下。",
+      "pinyin": "Nín fāngbiàn de shíhou, máfan huífù yíxià.",
+      "occurrences": [
+        "OC-L033:core:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-195",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我想提醒一下截止时间。",
+      "pinyin": "Wǒ xiǎng tíxǐng yíxià jiézhǐ shíjiān.",
+      "occurrences": [
+        "OC-L033:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-196",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我会继续跟进。",
+      "pinyin": "Wǒ huì jìxù gēnjìn.",
+      "occurrences": [
+        "OC-L033:core:4",
+        "OC-L033:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-197",
+      "route": "office",
+      "kind": "supplement",
+      "text": "还没有消息。",
+      "pinyin": "Hái méiyǒu xiāoxi.",
+      "occurrences": [
+        "OC-L033:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-198",
+      "route": "office",
+      "kind": "supplement",
+      "text": "有消息我会告诉你。",
+      "pinyin": "Yǒu xiāoxi wǒ huì gàosu nǐ.",
+      "occurrences": [
+        "OC-L033:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-199",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们一起做吧。",
+      "pinyin": "Wǒmen yìqǐ zuò ba.",
+      "occurrences": [
+        "OC-L034:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-200",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们怎么分工？",
+      "pinyin": "Wǒmen zěnme fēngōng?",
+      "occurrences": [
+        "OC-L034:core:2",
+        "OC-L034:dialogue:2"
+      ],
+      "existingTargetIds": [
+        "office-047-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-047-word",
+        "unit-office-016"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-201",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我负责这一部分。",
+      "pinyin": "Wǒ fùzé zhè yí bùfen.",
+      "occurrences": [
+        "OC-L034:core:3",
+        "OC-L034:dialogue:4"
+      ],
+      "existingTargetIds": [
+        "office-048-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-048-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-202",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们有问题及时沟通。",
+      "pinyin": "Wǒmen yǒu wèntí jíshí gōutōng.",
+      "occurrences": [
+        "OC-L034:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-203",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个任务需要两个人。",
+      "pinyin": "Zhège rènwu xūyào liǎng ge rén.",
+      "occurrences": [
+        "OC-L034:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-204",
+      "route": "office",
+      "kind": "supplement",
+      "text": "你负责数据，小李负责报告。",
+      "pinyin": "Nǐ fùzé shùjù, Xiǎo Lǐ fùzé bàogào.",
+      "occurrences": [
+        "OC-L034:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-205",
+      "route": "office",
+      "kind": "supplement",
+      "text": "谢谢您的建议。",
+      "pinyin": "Xièxie nín de jiànyì.",
+      "occurrences": [
+        "OC-L035:core:1"
+      ],
+      "existingTargetIds": [
+        "office-038-word"
+      ],
+      "existingTextOnlyIds": [
+        "office-038-word"
+      ],
+      "action": "REUSE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-206",
+      "route": "office",
+      "kind": "supplement",
+      "text": "需要修改哪些地方？",
+      "pinyin": "Xūyào xiūgǎi nǎxiē dìfang?",
+      "occurrences": [
+        "OC-L035:core:2",
+        "OC-L035:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-207",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我会按照您的意见修改。",
+      "pinyin": "Wǒ huì ànzhào nín de yìjiàn xiūgǎi.",
+      "occurrences": [
+        "OC-L035:core:3",
+        "OC-L035:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-208",
+      "route": "office",
+      "kind": "supplement",
+      "text": "修改后，我再发给您确认。",
+      "pinyin": "Xiūgǎi hòu, wǒ zài fā gěi nín quèrèn.",
+      "occurrences": [
+        "OC-L035:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-209",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个报告需要修改。",
+      "pinyin": "Zhège bàogào xūyào xiūgǎi.",
+      "occurrences": [
+        "OC-L035:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-210",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请修改第二部分。",
+      "pinyin": "Qǐng xiūgǎi dì èr bùfen.",
+      "occurrences": [
+        "OC-L035:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-211",
+      "route": "office",
+      "kind": "supplement",
+      "text": "收到，我先确认一下要求。",
+      "pinyin": "Shōudào, wǒ xiān quèrèn yíxià yāoqiú.",
+      "occurrences": [
+        "OC-L036:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-212",
+      "route": "office",
+      "kind": "supplement",
+      "text": "报告需要用什么格式？",
+      "pinyin": "Bàogào xūyào yòng shénme géshì?",
+      "occurrences": [
+        "OC-L036:core:2",
+        "OC-L036:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-213",
+      "route": "office",
+      "kind": "supplement",
+      "text": "是今天下午五点前，对吗？",
+      "pinyin": "Shì jīntiān xiàwǔ wǔ diǎn qián, duì ma?",
+      "occurrences": [
+        "OC-L036:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-214",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好的，我按要求准备。",
+      "pinyin": "Hǎo de, wǒ àn yāoqiú zhǔnbèi.",
+      "occurrences": [
+        "OC-L036:core:4",
+        "OC-L036:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-215",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请在今天下午五点前把报告发给我。",
+      "pinyin": "Qǐng zài jīntiān xiàwǔ wǔ diǎn qián bǎ bàogào fā gěi wǒ.",
+      "occurrences": [
+        "OC-L036:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-216",
+      "route": "office",
+      "kind": "supplement",
+      "text": "用表格就可以。",
+      "pinyin": "Yòng biǎogé jiù kěyǐ.",
+      "occurrences": [
+        "OC-L036:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-217",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我汇报一下今天的进度。",
+      "pinyin": "Wǒ huìbào yíxià jīntiān de jìndù.",
+      "occurrences": [
+        "OC-L037:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-218",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天已经完成了数据整理。",
+      "pinyin": "Jīntiān yǐjīng wánchéng le shùjù zhěnglǐ.",
+      "occurrences": [
+        "OC-L037:core:2",
+        "OC-L037:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-219",
+      "route": "office",
+      "kind": "supplement",
+      "text": "剩下的工作是检查报告。",
+      "pinyin": "Shèngxià de gōngzuò shì jiǎnchá bàogào.",
+      "occurrences": [
+        "OC-L037:core:3",
+        "OC-L037:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-220",
+      "route": "office",
+      "kind": "supplement",
+      "text": "明天我会继续检查。",
+      "pinyin": "Míngtiān wǒ huì jìxù jiǎnchá.",
+      "occurrences": [
+        "OC-L037:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-221",
+      "route": "office",
+      "kind": "supplement",
+      "text": "今天进展怎么样？",
+      "pinyin": "Jīntiān jìnzhǎn zěnmeyàng?",
+      "occurrences": [
+        "OC-L037:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-222",
+      "route": "office",
+      "kind": "supplement",
+      "text": "还有什么工作没完成？",
+      "pinyin": "Hái yǒu shénme gōngzuò méi wánchéng?",
+      "occurrences": [
+        "OC-L037:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-223",
+      "route": "office",
+      "kind": "supplement",
+      "text": "这个问题可能会影响交付时间。",
+      "pinyin": "Zhège wèntí kěnéng huì yǐngxiǎng jiāofù shíjiān.",
+      "occurrences": [
+        "OC-L038:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-224",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我暂时还不能确认完成时间。",
+      "pinyin": "Wǒ zànshí hái bù néng quèrèn wánchéng shíjiān.",
+      "occurrences": [
+        "OC-L038:core:2",
+        "OC-L038:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-225",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我可以先发给您现有的结果。",
+      "pinyin": "Wǒ kěyǐ xiān fā gěi nín xiànyǒu de jiéguǒ.",
+      "occurrences": [
+        "OC-L038:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-226",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我下午四点再向您汇报。",
+      "pinyin": "Wǒ xiàwǔ sì diǎn zài xiàng nín huìbào.",
+      "occurrences": [
+        "OC-L038:core:4",
+        "OC-L038:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-227",
+      "route": "office",
+      "kind": "supplement",
+      "text": "还能按时交付吗？",
+      "pinyin": "Hái néng ànshí jiāofù ma?",
+      "occurrences": [
+        "OC-L038:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-228",
+      "route": "office",
+      "kind": "supplement",
+      "text": "什么时候能告诉我最新进展？",
+      "pinyin": "Shénme shíhou néng gàosu wǒ zuìxīn jìnzhǎn?",
+      "occurrences": [
+        "OC-L038:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-229",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我们已经确定了方案。",
+      "pinyin": "Wǒmen yǐjīng quèdìng le fāng'àn.",
+      "occurrences": [
+        "OC-L039:core:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-230",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我负责准备报告。",
+      "pinyin": "Wǒ fùzé zhǔnbèi bàogào.",
+      "occurrences": [
+        "OC-L039:core:2",
+        "OC-L039:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-231",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我会在周五之前提交。",
+      "pinyin": "Wǒ huì zài zhōuwǔ zhīqián tíjiāo.",
+      "occurrences": [
+        "OC-L039:core:3",
+        "OC-L039:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-232",
+      "route": "office",
+      "kind": "supplement",
+      "text": "大家还有其他意见吗？",
+      "pinyin": "Dàjiā hái yǒu qítā yìjiàn ma?",
+      "occurrences": [
+        "OC-L039:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-233",
+      "route": "office",
+      "kind": "supplement",
+      "text": "就按这个方案做。",
+      "pinyin": "Jiù àn zhège fāng'àn zuò.",
+      "occurrences": [
+        "OC-L039:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-234",
+      "route": "office",
+      "kind": "supplement",
+      "text": "周五之前提交，可以吗？",
+      "pinyin": "Zhōuwǔ zhīqián tíjiāo, kěyǐ ma?",
+      "occurrences": [
+        "OC-L039:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-235",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我先确认要求，再开始做。",
+      "pinyin": "Wǒ xiān quèrèn yāoqiú, zài kāishǐ zuò.",
+      "occurrences": [
+        "OC-L040:core:1",
+        "OC-L040:dialogue:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-236",
+      "route": "office",
+      "kind": "supplement",
+      "text": "如果有问题，我会及时告诉您。",
+      "pinyin": "Rúguǒ yǒu wèntí, wǒ huì jíshí gàosu nín.",
+      "occurrences": [
+        "OC-L040:core:2",
+        "OC-L040:dialogue:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-237",
+      "route": "office",
+      "kind": "supplement",
+      "text": "我已经按要求修改了。",
+      "pinyin": "Wǒ yǐjīng àn yāoqiú xiūgǎi le.",
+      "occurrences": [
+        "OC-L040:core:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-238",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请问，下一步怎么做？",
+      "pinyin": "Qǐngwèn, xià yí bù zěnme zuò?",
+      "occurrences": [
+        "OC-L040:core:4"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-239",
+      "route": "office",
+      "kind": "supplement",
+      "text": "请先看一下新的要求。",
+      "pinyin": "Qǐng xiān kàn yíxià xīn de yāoqiú.",
+      "occurrences": [
+        "OC-L040:dialogue:1"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-240",
+      "route": "office",
+      "kind": "supplement",
+      "text": "有问题及时告诉我。",
+      "pinyin": "Yǒu wèntí jíshí gàosu wǒ.",
+      "occurrences": [
+        "OC-L040:dialogue:3"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-241",
+      "route": "office",
+      "kind": "supplement",
+      "text": "那我们下午见。",
+      "pinyin": "Nà wǒmen xiàwǔ jiàn.",
+      "occurrences": [
+        "S01:alternateBoss:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-242",
+      "route": "office",
+      "kind": "supplement",
+      "text": "好，请把资料整理一下。",
+      "pinyin": "Hǎo, qǐng bǎ zīliào zhěnglǐ yíxià.",
+      "occurrences": [
+        "S04:alternateBoss:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-243",
+      "route": "office",
+      "kind": "supplement",
+      "text": "用表格，不用写长报告。",
+      "pinyin": "Yòng biǎogé, bú yòng xiě cháng bàogào.",
+      "occurrences": [
+        "S07:alternateBoss:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-244",
+      "route": "office",
+      "kind": "supplement",
+      "text": "第一份比较急。",
+      "pinyin": "Dì yī fèn bǐjiào jí.",
+      "occurrences": [
+        "S09:alternateBoss:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    },
+    {
+      "id": "office-supp-245",
+      "route": "office",
+      "kind": "supplement",
+      "text": "那你什么时候能再汇报？",
+      "pinyin": "Nà nǐ shénme shíhou néng zài huìbào?",
+      "occurrences": [
+        "S19:alternateBoss:2"
+      ],
+      "existingTargetIds": [],
+      "existingTextOnlyIds": [],
+      "action": "PRODUCE_CANDIDATE_HOLD"
+    }
+  ]
+}
