@@ -1,0 +1,54 @@
+{
+  "sourceRun": 48743580916,
+  "sourceArtifact": 16500696122,
+  "archiveSha256": "3950ce08eb3f3f4affd06e91a8c1e7d8a5ae4a524ddc3168841a1c0f9d770b50",
+  "vaultSha256": "4186658e6be3a98f51152647da6b01b8da9110e88117a89cc7529e9dd7439b2e",
+  "sourceCount": 54,
+  "untouchedCount": 51,
+  "sourceVaultStatus": "CIPHERTEXT_HASH_VERIFIED_DECRYPTION_HOLD",
+  "targets": [
+    {
+      "id": "unit-h1-024",
+      "text": "五月十二号",
+      "sha256": "3957b6c1198f2ac1ca8c1a996d8e2b4f0c27416a50006bc7597bc567edc9274e",
+      "rms": 0.04198197721112172,
+      "durationSeconds": 0.83425,
+      "clippedFraction": 0,
+      "reasons": [
+        "model audio quality hold",
+        "tone diagnostic flag"
+      ]
+    },
+    {
+      "id": "h1-181-word",
+      "text": "都",
+      "sha256": "84135e2c4b272143780e2a6f6d1cbf10c0c4d850c82cf22f0082f40bfaba7122",
+      "rms": 0.0025449770945011343,
+      "durationSeconds": 0.197125,
+      "clippedFraction": 0,
+      "reasons": [
+        "model audio quality hold",
+        "tone diagnostic flag",
+        "phoneme_consonant diagnostic flag",
+        "phoneme_vowel diagnostic flag"
+      ]
+    },
+    {
+      "id": "h2-073-word",
+      "text": "非常",
+      "sha256": "96e393149d5185692111412d9819a1f00a12dcb9693a5e531143882cf022aee8",
+      "rms": 0.006033803895217307,
+      "durationSeconds": 0.338,
+      "clippedFraction": 0,
+      "reasons": [
+        "model audio quality hold",
+        "tone diagnostic flag",
+        "phoneme_consonant diagnostic flag",
+        "phoneme_vowel diagnostic flag",
+        "tone diagnostic flag",
+        "phoneme_consonant diagnostic flag",
+        "phoneme_vowel diagnostic flag"
+      ]
+    }
+  ]
+}
