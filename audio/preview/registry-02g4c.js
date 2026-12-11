@@ -4813,6 +4813,38 @@ const MIMI_AUDIO_PREVIEW=Object.freeze({
         "commercialApproved": false,
         "toneCertified": false
       }
+    ],
+    "h1-007-word": [
+      {
+        "id": "FR08A-h1-007-word",
+        "route": "h1",
+        "kind": "word",
+        "text": "好",
+        "pinyin": "hǎo",
+        "sha256": "998a8ff7a36d0aa341858a919a7cbf90b38f0152a889df04c4ed0047a6bdd3bb",
+        "sourceSha256": "d490fdc48559f2f374622cf1caecfccae38d5968ace53391db5866d589a4fcc3",
+        "sourceSha1": "ba2ae7e4ab2df9b653c95f3ac5442aa3688a1a5b",
+        "sourceTitle": "File:Zh-hǎo.ogg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Eo.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Zh-h%C7%8Eo.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceDescription": "Pronunciation of \"hǎo\" (好) in Chinese. Male voice. Speaker from Pekin, China.",
+        "artist": "Wei Gao, Vion Nicolas",
+        "credit": "The Shtooka Project",
+        "license": "CC-BY-2.0-FR",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/deed.en",
+        "source": "Shtooka Project / Wikimedia Commons",
+        "modification": "mono 24kHz 64kbps MP3 conversion",
+        "readingEvidence": "Explicit hǎo (好) native source description; not independent acoustic tone review",
+        "independentReview": false,
+        "commercialApproved": false,
+        "path": "audio/preview/fr08a-native/h1-007-word.mp3",
+        "automaticPassed": true,
+        "learningPreview": true,
+        "toneCertified": false,
+        "readingScreen": "explicit_source_reading_dual_asr",
+        "evidenceRun": 48831540232,
+        "evidenceJob": 150146970559
+      }
     ]
   }
 });

@@ -1,0 +1,87 @@
+name: MIMI FR-08A audio inventory and native candidate
+on:
+  push:
+    branches: ['qa/fr08a-audio-coverage']
+    paths:
+      - '.github/workflows/mimi-fr08a-audio.yml'
+      - 'tools/audit_fr08a_audio.cjs'
+      - 'tools/stage_fr08a_native.py'
+      - 'index.html'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preserve existing audio and source assets
+        run: |
+          git diff --exit-code dd2aabac16f72da1f36480d210807d7a73c31f1c HEAD -- audio/ web-update03-office-data.js web-fr03-strokes.js web-fr04-messages.js web-update03-mp3.js
+          git diff --exit-code dd2aabac16f72da1f36480d210807d7a73c31f1c HEAD -- index.html > /tmp/mimi-label.diff || test "$(git diff --numstat dd2aabac16f72da1f36480d210807d7a73c31f1c HEAD -- index.html | cut -f1,2)" = "$(printf '1\t1')"
+          node tools/audit_fr08a_audio.cjs "$RUNNER_TEMP/fr08a-audio-inventory.json"
+          node tools/test_update05_scheduler.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-fr08a-audio-inventory
+          path: ${{ runner.temp }}/fr08a-audio-inventory.json
+          if-no-files-found: error
+          retention-days: 7
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Mobile regression
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/fr08a-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr07_regression.cjs
+          node tools/test_update08_acceptance.cjs
+  native-candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch exact documented native audio and convert to MP3
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python tools/stage_fr08a_native.py "$RUNNER_TEMP/native"
+      - name: Install recognition runtime
+        run: python -m pip install sherpa-onnx==1.12.26 onnx==1.17.0
+      - name: Download pinned recognition models
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/asr"
+          cd "$RUNNER_TEMP/asr"
+          for model in sherpa-onnx-paraformer-zh-small-2024-03-09 sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17; do
+            curl --fail --location --retry 2 --max-time 240 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$model.tar.bz2" -o "$model.tar.bz2"
+            tar -xjf "$model.tar.bz2"
+          done
+      - name: Blind technical and dual ASR screen, no approval
+        run: python tools/validate_vox_pilot.py --candidates "$RUNNER_TEMP/native" --paraformer "$RUNNER_TEMP/asr/sherpa-onnx-paraformer-zh-small-2024-03-09" --sensevoice "$RUNNER_TEMP/asr/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17" --expected-count 1
+      - name: Preserve review evidence
+        run: |
+          set -eu
+          echo "bca2508886fdba0aaf2ce924e2af3437c006d0debe351e42bcd86b96623039c6  audio/review-cert-02c.pem" | sha256sum -c
+          tar -czf "$RUNNER_TEMP/native.tar.gz" -C "$RUNNER_TEMP/native" .
+          openssl cms -encrypt -binary -aes-256-gcm -outform DER -in "$RUNNER_TEMP/native.tar.gz" -out "$RUNNER_TEMP/mimi-fr08a-native.cms" audio/review-cert-02c.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-fr08a-native-candidate-encrypted
+          path: ${{ runner.temp }}/mimi-fr08a-native.cms
+          if-no-files-found: error
+          retention-days: 7
+      - name: Remove staging plaintext
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/native" "$RUNNER_TEMP/native.tar.gz" "$RUNNER_TEMP/asr"
