@@ -1,0 +1,35 @@
+name: MIMI UPDATE 07 Stability and regression QA
+on:
+  push:
+    branches: ['qa/update07-stability']
+    paths:
+      - '.github/workflows/mimi-update07-qa.yml'
+      - 'tools/test_update*.cjs'
+      - 'web-update*.js'
+      - 'index.html'
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          for f in web-update*.js; do node --check "$f"; done
+          node tools/test_update05_scheduler.cjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/mimi07-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_update07_stability.cjs
+          node tools/test_update03_office.cjs
+          node tools/test_update04_lesson.cjs
+          node tools/test_update05_mobile.cjs
+          node tools/test_update06_personal.cjs
