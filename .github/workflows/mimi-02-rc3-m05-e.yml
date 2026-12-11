@@ -1,0 +1,23 @@
+name: MIMI RC3 M05-E staged web gate QA
+on:
+  push:
+    branches: ['qa/rc3-m05']
+    paths:
+      - '.github/workflows/mimi-02-rc3-m05-e.yml'
+      - 'tools/test_rc3_m05_web.cjs'
+      - 'web-update02-m05-mp3.js'
+      - 'audio/rc3-m05-release.js'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Syntax and gate tests
+        run: |
+          node --check web-update02-m05-mp3.js
+          node tools/test_rc3_m05_web.cjs
