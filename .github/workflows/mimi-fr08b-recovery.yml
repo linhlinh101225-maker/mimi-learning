@@ -1,0 +1,62 @@
+name: MIMI FR-08B FR-08B.1 targeted recovery (private candidates)
+on:
+  push:
+    branches: ['qa/fr08b-mass-audio']
+    paths:
+      - '.github/workflows/mimi-fr08b-recovery.yml'
+      - 'tools/fr08b_recovery.py'
+      - 'audio/fr08b-office-supplement-plan.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mimi-fr08b-recovery
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        batch: [0,1,2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install locked CPU speech runtime
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python -m pip install numpy==1.26.4 soundfile==0.13.1 sherpa-onnx==1.12.26 cryptography==44.0.3 huggingface_hub==0.30.2
+          python -m py_compile tools/fr08b_recovery.py
+      - name: Verify unchanged application and release assets
+        run: git diff --exit-code 7771d7a644a720f9981b582518ace03dfc0aa0d8 HEAD -- index.html web-update03-office-data.js web-update03-mp3.js audio/release.js audio/preview/
+      - name: Download and verify ASR reference models
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/asr"
+          cd "$RUNNER_TEMP/asr"
+          for model in sherpa-onnx-paraformer-zh-small-2024-03-09 sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17; do
+            curl --fail --location --retry 2 --max-time 240 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$model.tar.bz2" -o "$model.tar.bz2"
+            tar -xjf "$model.tar.bz2"
+          done
+      - name: Retry only 45 failed screen targets using locked voice D; preserve original archive
+        env:
+          BATCH_INDEX: ${{ matrix.batch }}
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          OMP_NUM_THREADS: '2'
+        run: python tools/fr08b_recovery.py --batch "$BATCH_INDEX" --asr "$RUNNER_TEMP/asr" --out "$RUNNER_TEMP/fr08b"
+      - name: Confirm no product or release files modified
+        run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimi-fr08b-recovery-batch-${{ matrix.batch }}-encrypted
+          path: ${{ runner.temp }}/fr08b/*.json
+          retention-days: 30
+          if-no-files-found: error
