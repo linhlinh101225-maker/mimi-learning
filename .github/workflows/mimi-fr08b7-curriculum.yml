@@ -1,0 +1,39 @@
+name: MIMI FR-08B.7 curriculum integration QA
+on:
+  push:
+    branches: ['qa/fr08b7-curriculum']
+    paths:
+      - '.github/workflows/mimi-fr08b7-curriculum.yml'
+      - 'qa/fr08b7-*'
+      - 'qa/fr08b6-player.mjs'
+      - 'index.html'
+      - 'web-update03-office-tutor.js'
+      - 'tools/test_fr08b7_*'
+      - 'audio/fr08b7-coverage-audit.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preserve released audio and source curriculum
+        run: |
+          git diff --exit-code 3a47511885a91913dcf5f7d6b5685de1255cd55b HEAD -- web-update03-mp3.js web-update03-office-data.js audio/release.js audio/preview/ qa/fr08b4-private-audio.mjs qa/fr08b5-inline-audio.mjs qa/fr08b6-batch.mjs
+          node --check qa/fr08b7-integrate.mjs
+          node --check qa/fr08b6-player.mjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Render all curriculum cards and exercises; verify owner-only inline QA boundaries
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/fr08b7-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr08b7_curriculum.cjs
