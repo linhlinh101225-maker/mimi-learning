@@ -1,0 +1,54 @@
+name: MIMI FR-08B.8 seamless audio and candidate discovery
+on:
+  push:
+    branches: ['qa/fr08b8-seamless']
+    paths:
+      - '.github/workflows/mimi-fr08b8-seamless.yml'
+      - 'tools/*fr08b8*'
+      - 'audio/fr08b8-*'
+      - 'index.html'
+      - 'web-update03-mp3.js'
+      - 'web-update03-office-tutor.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  direct-playback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preserve production assets and verify syntax
+        run: |
+          git diff --exit-code 1f15b1a2114526b2fe83d8f85ec513413414f101 HEAD -- audio/release.js audio/preview/ web-update03-office-data.js qa/
+          node --check web-update03-mp3.js
+          node --check web-update03-office-tutor.js
+          node --check audio/fr08b8-direct.js
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Check existing asset hashes, curriculum coverage and direct MP3 playback
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/fr08b8-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr08b8_seamless.cjs
+  candidate-discovery:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Discover exact licensed corpus matches without public audio release
+        run: python3 tools/fr08b8_discover.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fr08b8-tatoeba-candidate-hold
+          path: fr08b8-tatoeba-discovery.json
+          if-no-files-found: error
+          retention-days: 14
