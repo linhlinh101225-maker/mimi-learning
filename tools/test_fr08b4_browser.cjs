@@ -22,7 +22,7 @@ const bytes=fs.readFileSync("audio/preview/fr08a-native/h1-007-word.mp3"),hash=c
   a.id="fr08b4-test-audio";button.id="fr08b4-test-play";button.textContent="QA play";status.id="fr08b4-test-status";
   button.onclick=async()=>{try{a.src=await x.load("h1-007-word");await a.play();status.textContent="playing";}catch(e){status.textContent="error: "+e.message;}};
   a.onended=()=>{status.textContent="ended";x.clearMedia();};
-  document.body.append(a,button,status);
+  const panel=document.createElement("section");panel.setAttribute("aria-label","QA audio playback");panel.style.cssText="position:fixed;top:12px;left:12px;right:12px;z-index:2147483647;background:white;color:black;padding:16px;display:grid;gap:8px";panel.append(a,button,status);document.body.append(panel);
  },{hash,size:bytes.length});
  await p.locator("#fr08b4-test-play").click();
  await p.waitForFunction(()=>["playing","ended"].includes(document.querySelector("#fr08b4-test-status")?.textContent),{},{timeout:15000});
