@@ -1,0 +1,38 @@
+name: MIMI FR-08B.9.2 personal listening recovery
+on:
+  push:
+    branches: ['qa/fr08b9-personal']
+    paths:
+      - '.github/workflows/mimi-fr08b92-personal.yml'
+      - 'tools/test_fr08b92_personal.cjs'
+      - 'web-update03-mp3.js'
+      - 'web-update03-office-tutor.js'
+      - 'index.html'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  personal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preserve original audio and commercial registry
+        run: |
+          git diff --exit-code 78d100e313b85ed916386abde68c19523ed79670 HEAD -- audio/ web-update03-office-data.js qa/
+          node --check web-update03-mp3.js
+          node --check web-update03-office-tutor.js
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Existing MP3 playback and personal fallback routing
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/fr08b92-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr08b8_seamless.cjs
+          node tools/test_fr08b92_personal.cjs
