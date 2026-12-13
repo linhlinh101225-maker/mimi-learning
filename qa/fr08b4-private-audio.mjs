@@ -60,8 +60,8 @@ export function createPrivateAudio({fetcher=globalThis.fetch.bind(globalThis),su
 }
 // Optional OAuth adapter; requires an owner's real Web OAuth client ID and GIS script.
 // No credentials are stored or logged. Picker integration and consent must be verified separately.
-export function requestFileConsent(clientId,transport,done){
+export function requestFileConsent(clientId,transport,done,isCurrent=()=>true){
   if(!/^[0-9]+-[A-Za-z0-9_-]+\.apps\.googleusercontent\.com$/.test(clientId)||!globalThis.google?.accounts?.oauth2?.initTokenClient)throw fail("OAuth client not configured");
-  const client=google.accounts.oauth2.initTokenClient({client_id:clientId,scope:SCOPE,include_granted_scopes:false,callback:r=>{try{transport.session(r);done(null,r.access_token,r.expires_in);}catch(e){done(e);}},error_callback:()=>done(fail("Google consent unavailable"))});
+  const client=google.accounts.oauth2.initTokenClient({client_id:clientId,scope:SCOPE,include_granted_scopes:false,callback:r=>{if(!isCurrent())return;try{transport.session(r);done(null,r.access_token,r.expires_in);}catch(e){done(e);}},error_callback:()=>{if(isCurrent())done(fail("Google consent unavailable"));}});
   client.requestAccessToken({prompt:"consent"});
 }
