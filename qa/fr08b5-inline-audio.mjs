@@ -43,7 +43,7 @@ export function mountInlineQA({host,targets,transport=createPrivateAudio(),conse
   function disconnect(message="Đã ngắt kết nối."){
     epoch++;if(timer!==null){clearTimeout(timer);timer=null;}try{dialog?.setVisible(false);}catch{}dialog=null;resetMedia();transport.logout();token=null;expiry=0;ready=false;choose.disabled=true;play.disabled=true;logoutButton.disabled=true;connect.disabled=!config;status.textContent=message;
   }
-  function setConfig(input){disconnect();config=checkConfig({...input,origin});connect.disabled=false;status.textContent="Đã có cấu hình. Bấm Kết nối Google để cấp quyền từng tệp.";}
+  function setConfig(input){disconnect();config=null;connect.disabled=true;config=checkConfig({...input,origin});connect.disabled=false;status.textContent="Đã có cấu hình. Bấm Kết nối Google để cấp quyền từng tệp.";}
   connect.onclick=()=>{
     if(!config)return;
     disconnect();connect.disabled=true;const e=epoch;
@@ -78,8 +78,9 @@ export function mountInlineQA({host,targets,transport=createPrivateAudio(),conse
   };
   logoutButton.onclick=()=>disconnect();
   audio.onended=()=>{if(token)status.textContent="Đã phát xong bản kiểm thử."};
-  const visibility=()=>{if(document.hidden){disconnect("Đã khóa khi chuyển trang.");}};
-  document.addEventListener("visibilitychange",visibility);
+  const visibility=()=>{if(!document.hidden&&token&&now()>=expiry)disconnect("Phiên Google đã hết hạn.");};
+  const leave=()=>disconnect("Đã khóa khi rời trang.");
+  document.addEventListener("visibilitychange",visibility);window.addEventListener("pagehide",leave);
   panel.append(status,select,connect,choose,play,logoutButton,audio);host.append(panel);
-  return {setConfig,disconnect,destroy(){disconnect();document.removeEventListener("visibilitychange",visibility);panel.remove();}};
+  return {setConfig,disconnect,destroy(){disconnect();document.removeEventListener("visibilitychange",visibility);window.removeEventListener("pagehide",leave);panel.remove();}};
 }
