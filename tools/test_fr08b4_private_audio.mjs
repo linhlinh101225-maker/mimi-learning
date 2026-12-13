@@ -1,0 +1,33 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {createHash,webcrypto} from "node:crypto";
+import {createPrivateAudio} from "../qa/fr08b4-private-audio.mjs";
+const audio=readFileSync("audio/preview/fr08a-native/h1-007-word.mp3");
+const hash=createHash("sha256").update(audio).digest("hex");
+assert.equal(hash,"998a8ff7a36d0aa341858a919a7cbf90b38f0152a889df04c4ed0047a6bdd3bb");
+const fileId="qa_test_file_12345",targetId="h1-007-word",scope="https://www.googleapis.com/auth/drive.file";
+const data={targetId,fileId,sha256:hash,size:audio.length};
+let clock=0,mode="ok",calls=[],revoked=[],blobs=[];
+const x=createPrivateAudio({subtle:webcrypto.subtle,now:()=>clock,createURL:b=>{blobs.push(b);return "blob:qa-"+blobs.length;},revokeURL:u=>revoked.push(u),fetcher:async(url,opts)=>{
+  calls.push({url,method:opts.method,authorization:opts.headers.Authorization,cache:opts.cache,credentials:opts.credentials,redirect:opts.redirect});
+  assert.ok(url.startsWith("https://www.googleapis.com/drive/v3/files/"+fileId+"?"));
+  if(mode==="unauthorized")return new Response("",{status:401});
+  if(mode==="denied")return new Response("",{status:403});
+  if(url.includes("fields="))return Response.json({id:fileId,mimeType:"audio/mpeg",size:String(audio.length),ownedByMe:mode!=="other",shared:mode==="shared",trashed:false,capabilities:{canDownload:mode!=="nodownload"}});
+  const b=Buffer.from(audio);if(mode==="tamper")b[0]^=255;
+  return new Response(mode==="oversize"?Buffer.concat([b,Buffer.from([1])]):b,{headers:{"content-type":mode==="html"?"text/html":"audio/mpeg"}});
+}});
+const auth=()=>x.session({access_token:"qa-fake-token",scope,expires_in:120});
+await assert.rejects(x.load(targetId),/Sign-in/);
+assert.throws(()=>x.session({access_token:"qa",scope:scope+" https://www.googleapis.com/auth/drive.readonly",expires_in:120}),/scope/);
+auth();await assert.rejects(x.load(targetId),/Choose/);
+assert.throws(()=>x.select({...data,fileId:"https://evil.example"}),/binding/);
+x.select(data);assert.equal(await x.load(targetId),"blob:qa-1");
+assert.deepEqual(Buffer.from(await blobs[0].arrayBuffer()),audio);
+assert.ok(calls.every(c=>c.method==="GET"&&c.authorization==="Bearer qa-fake-token"&&c.cache==="no-store"&&c.credentials==="omit"&&c.redirect==="error"));
+for(const [m,err] of [["shared",/metadata/],["other",/metadata/],["nodownload",/metadata/],["tamper",/checksum/],["oversize",/size limit/],["html",/content/],["denied",/unavailable/]]){mode=m;await assert.rejects(x.load(targetId),err);}
+assert.equal(blobs.length,1);assert.deepEqual(revoked,["blob:qa-1"]);
+mode="ok";await x.load(targetId);x.logout();assert.deepEqual(revoked,["blob:qa-1","blob:qa-2"]);await assert.rejects(x.load(targetId),/Sign-in/);
+auth();x.select(data);mode="unauthorized";await assert.rejects(x.load(targetId),/Sign-in/);assert.throws(()=>x.select(data),/Sign-in/);
+mode="ok";auth();x.select(data);clock=100000;await assert.rejects(x.load(targetId),/Sign-in/);
+console.log("FR08B4_TRANSPORT_PASS: real public MP3 bytes, mocked Drive/OAuth; 12 rejection/cleanup checks; no private media or credentials");
