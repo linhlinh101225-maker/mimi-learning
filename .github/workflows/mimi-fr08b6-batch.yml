@@ -1,0 +1,35 @@
+name: MIMI FR-08B.6 automatic delivery QA
+on:
+  push:
+    branches: ['qa/fr08b6-batch-delivery']
+    paths:
+      - '.github/workflows/mimi-fr08b6-batch.yml'
+      - 'qa/fr08b6-*'
+      - 'tools/test_fr08b6_*'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preserve current production and verify batch logic
+        run: |
+          git diff --exit-code 2f808326acf7cbaf839f40f09755402af95a894b HEAD -- index.html web-update03-mp3.js web-update03-office-data.js audio/release.js audio/preview/ qa/fr08b4-private-audio.mjs qa/fr08b5-inline-audio.mjs qa/fr08b5-private-audio.html
+          node tools/test_fr08b6_batch.mjs
+          node --check qa/fr08b6-player.mjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Verify playback and reconnect using native public MP3 and mock Google responses
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/fr08b6-http.log" 2>&1 &
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node tools/test_fr08b6_browser.cjs
