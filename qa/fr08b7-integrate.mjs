@@ -39,7 +39,7 @@ export function installOwnerQA({app=document.getElementById("app"),mount=mountBa
  const id=host.dataset.fr08b7Target;if(!PILOT.some(t=>t.targetId===id))continue;
  const b=el("button","Nghe thử riêng tư (QA)");b.type="button";b.dataset.fr08b7Open="1";b.onclick=()=>attach(host,id);host.append(b);}}
  const observer=new MutationObserver(scan);observer.observe(app,{childList:true,subtree:true});scan();
- const stopOnPublic=e=>{if(e.target.closest("button[data-mp3-action]"))qa.stopPlayback();};
+ const stopOnPublic=e=>{if(e.target.closest("button[data-mp3-action]"))qa.stopPlayback();else if(panel.contains(e.target)&&e.target.closest("button")?.textContent==="Nghe kiểm thử"){try{if(typeof MIMI_BUILTIN_AUDIO!=="undefined")MIMI_BUILTIN_AUDIO.stop(false);}catch{}}};
  document.addEventListener("click",stopOnPublic,true);
  const api={marker(zh,py){const id=exactTarget(zh,py);return id?'<div data-fr08b7-target="'+id+'"></div>':"";},destroy(){configGeneration++;observer.disconnect();document.removeEventListener("click",stopOnPublic,true);detach();qa.destroy();delete globalThis.MIMI_FR08B7;}};
  globalThis.MIMI_FR08B7=api;return api;
