@@ -1,0 +1,2040 @@
+{
+  "schema": 1,
+  "baseline": "3a47511885a91913dcf5f7d6b5685de1255cd55b",
+  "sourceBlobs": {
+    "index": "c241ab0d2023acaf2141421708a4559e976a1a3a",
+    "preview": "da9c0d6ec6325463724787efb7da87ae9c37773c",
+    "ledger": "17f734a26b2af98f6d8ce32d4e2c8741b0fdb8ee",
+    "officePlan": "df6c220ebd17f9d71a480c26f541b774dc51bb59"
+  },
+  "scope": "Registry/text parity only; no fresh byte-level validation or independent review",
+  "byRoute": {
+    "h1": {
+      "lessons": 60,
+      "cards": 182,
+      "targets": 424,
+      "preview": 145,
+      "heldCandidates": 424,
+      "kinds": {
+        "word": {
+          "total": 182,
+          "preview": 128
+        },
+        "example": {
+          "total": 182,
+          "preview": 7
+        },
+        "unit": {
+          "total": 60,
+          "preview": 10
+        }
+      }
+    },
+    "h2": {
+      "lessons": 40,
+      "cards": 121,
+      "targets": 282,
+      "preview": 86,
+      "heldCandidates": 282,
+      "kinds": {
+        "word": {
+          "total": 121,
+          "preview": 83
+        },
+        "example": {
+          "total": 121,
+          "preview": 0
+        },
+        "unit": {
+          "total": 40,
+          "preview": 3
+        }
+      }
+    },
+    "office": {
+      "lessons": 40,
+      "cards": 121,
+      "targets": 282,
+      "preview": 1,
+      "heldCandidates": 282,
+      "kinds": {
+        "word": {
+          "total": 121,
+          "preview": 1
+        },
+        "example": {
+          "total": 121,
+          "preview": 0
+        },
+        "unit": {
+          "total": 40,
+          "preview": 0
+        }
+      }
+    }
+  },
+  "lessons": [
+    {
+      "route": "h1",
+      "lesson": 1,
+      "title": "Gia đình và âm đầu",
+      "cards": 5,
+      "targets": 11,
+      "preview": 5,
+      "previewByKind": {
+        "word": 3,
+        "example": 2,
+        "unit": 0
+      },
+      "heldCandidates": 11
+    },
+    {
+      "route": "h1",
+      "lesson": 2,
+      "title": "Chào hỏi",
+      "cards": 3,
+      "targets": 7,
+      "preview": 5,
+      "previewByKind": {
+        "word": 3,
+        "example": 1,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 3,
+      "title": "Tôi và người khác",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 4,
+      "title": "Đồ uống và thức ăn",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 5,
+      "title": "Thời gian đơn giản",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 6,
+      "title": "Số và số lượng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 7,
+      "title": "Hỏi tên",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 8,
+      "title": "Ở đâu",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 9,
+      "title": "Mua đồ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 10,
+      "title": "Ngày trong tuần",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 11,
+      "title": "Giờ giấc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 12,
+      "title": "Học tập",
+      "cards": 3,
+      "targets": 7,
+      "preview": 4,
+      "previewByKind": {
+        "word": 2,
+        "example": 1,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 13,
+      "title": "Công việc hằng ngày",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 14,
+      "title": "Địa điểm quen thuộc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 4,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 15,
+      "title": "Di chuyển",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 16,
+      "title": "Có và không có",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 17,
+      "title": "Sở thích",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 18,
+      "title": "Màu sắc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 19,
+      "title": "Thời tiết",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 20,
+      "title": "Đồ vật và chỉ định",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 21,
+      "title": "Anh chị em",
+      "cards": 3,
+      "targets": 7,
+      "preview": 4,
+      "previewByKind": {
+        "word": 2,
+        "example": 1,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 22,
+      "title": "Tuổi tác",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 23,
+      "title": "Số hàng chục",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 24,
+      "title": "Tháng và ngày",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 25,
+      "title": "Buổi sáng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 26,
+      "title": "Buổi tối",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 27,
+      "title": "Các phòng trong nhà",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 28,
+      "title": "Đồ dùng trong phòng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 29,
+      "title": "Quần áo",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 30,
+      "title": "Trái cây",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 31,
+      "title": "Đồ uống ở quán",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 32,
+      "title": "Bộ phận cơ thể",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 33,
+      "title": "Động tác hằng ngày",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 34,
+      "title": "Từ hỏi người và cách làm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 35,
+      "title": "Lịch sự khi giao tiếp",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 36,
+      "title": "Vị trí gần và xa",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 37,
+      "title": "Bạn bè",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 38,
+      "title": "Quốc gia và ngôn ngữ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 39,
+      "title": "Ngày hôm qua",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 40,
+      "title": "Kích thước và hình dáng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 41,
+      "title": "Tính chất đồ vật",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 42,
+      "title": "Vật nuôi",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 43,
+      "title": "Trong và ngoài",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 44,
+      "title": "Phương tiện đi lại",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 45,
+      "title": "Môn học và chữ viết",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 46,
+      "title": "Nhu cầu cơ bản",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 47,
+      "title": "Ăn uống thêm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 48,
+      "title": "Cảm ơn và đáp lời",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 49,
+      "title": "Số đếm: 0, 6 và 9",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 50,
+      "title": "Số đếm: 3, 4 và 5",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 51,
+      "title": "Số 2, số 7 và cách đọc năm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 52,
+      "title": "Ăn và uống",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 53,
+      "title": "Câu giới thiệu",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 1,
+        "example": 1,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 54,
+      "title": "Hỏi và trả lời ngắn",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 55,
+      "title": "Buổi trưa và buổi chiều",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 56,
+      "title": "Điện thoại và máy tính",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 57,
+      "title": "Đường phố và cửa ra vào",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 58,
+      "title": "Đồ dùng học tập",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 59,
+      "title": "Hành động học tiếng Trung",
+      "cards": 3,
+      "targets": 7,
+      "preview": 5,
+      "previewByKind": {
+        "word": 3,
+        "example": 1,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h1",
+      "lesson": 60,
+      "title": "Kết nối câu đơn",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 1,
+      "title": "Giới thiệu bản thân",
+      "cards": 4,
+      "targets": 9,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 9
+    },
+    {
+      "route": "h2",
+      "lesson": 2,
+      "title": "Đi lại hằng ngày",
+      "cards": 3,
+      "targets": 7,
+      "preview": 4,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 3,
+      "title": "Sắp xếp thời gian",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 4,
+      "title": "Mua sắm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 5,
+      "title": "Sức khỏe và sinh hoạt",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 6,
+      "title": "So sánh",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 7,
+      "title": "Lý do và kết quả",
+      "cards": 3,
+      "targets": 7,
+      "preview": 4,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 8,
+      "title": "Kinh nghiệm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 9,
+      "title": "Hẹn gặp",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 10,
+      "title": "Xin phép và khả năng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 11,
+      "title": "Tần suất",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 12,
+      "title": "Hành động đang diễn ra",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 13,
+      "title": "Chỉ đường",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 14,
+      "title": "Gọi món",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 15,
+      "title": "Cảm xúc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 16,
+      "title": "Đặt phòng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 17,
+      "title": "Mua vé",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 18,
+      "title": "Kế hoạch và dự định",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 19,
+      "title": "Hoàn thành hành động",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 20,
+      "title": "Điều kiện",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 21,
+      "title": "Trao đổi qua điện thoại",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 22,
+      "title": "Lựa chọn và đề nghị",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 23,
+      "title": "Trình tự hành động",
+      "cards": 3,
+      "targets": 7,
+      "preview": 4,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 1
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 24,
+      "title": "Mức độ và cảm nhận",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 25,
+      "title": "Lời mời và từ chối",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 26,
+      "title": "Tìm đồ bị mất",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 27,
+      "title": "Giao nhận hàng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 28,
+      "title": "Đổi trả hàng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 29,
+      "title": "Thói quen đã thay đổi",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 30,
+      "title": "Hai hành động cùng lúc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 31,
+      "title": "Lý do vắng mặt",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 32,
+      "title": "Diễn tả thay đổi",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 33,
+      "title": "Khoảng cách giữa hai địa điểm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 34,
+      "title": "Nhờ vả và cho mượn",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 35,
+      "title": "Thời lượng hành động",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 36,
+      "title": "Hành động sắp xảy ra",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 37,
+      "title": "Bổ ngữ mức độ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 38,
+      "title": "Nêu sự nhượng bộ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 2,
+      "previewByKind": {
+        "word": 2,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 39,
+      "title": "Góp ý về cách học",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "h2",
+      "lesson": 40,
+      "title": "Giải quyết tình huống",
+      "cards": 3,
+      "targets": 7,
+      "preview": 3,
+      "previewByKind": {
+        "word": 3,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 1,
+      "title": "Chào hỏi lịch sự",
+      "cards": 4,
+      "targets": 9,
+      "preview": 1,
+      "previewByKind": {
+        "word": 1,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 9
+    },
+    {
+      "route": "office",
+      "lesson": 2,
+      "title": "Nhận nhiệm vụ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 3,
+      "title": "Báo cáo tiến độ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 4,
+      "title": "Xác nhận thông tin",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 5,
+      "title": "Trao đổi lịch họp",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 6,
+      "title": "Gửi tài liệu",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 7,
+      "title": "Hỏi thời hạn",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 8,
+      "title": "Báo cáo vấn đề",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 9,
+      "title": "Đề xuất giải pháp",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 10,
+      "title": "Xin hỗ trợ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 11,
+      "title": "Xác nhận số liệu",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 12,
+      "title": "Sắp xếp ưu tiên",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 13,
+      "title": "Phản hồi góp ý",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 14,
+      "title": "Bàn giao công việc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 15,
+      "title": "Xin nghỉ và vắng mặt",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 16,
+      "title": "Phân công nhóm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 17,
+      "title": "Thông báo thay đổi",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 18,
+      "title": "Xác nhận phê duyệt",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 19,
+      "title": "Kiểm thử sản phẩm",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 20,
+      "title": "Tiếp nhận yêu cầu khách hàng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 21,
+      "title": "Giải thích chậm tiến độ",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 22,
+      "title": "Tổng kết cuộc họp",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 23,
+      "title": "Hỏi thông tin còn thiếu",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 24,
+      "title": "Thống nhất phạm vi",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 25,
+      "title": "Theo dõi phản hồi",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 26,
+      "title": "Hẹn lịch với đối tác",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 27,
+      "title": "Giải thích yêu cầu kỹ thuật",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 28,
+      "title": "Kiểm tra tiêu chí nghiệm thu",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 29,
+      "title": "Trao đổi ngân sách",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 30,
+      "title": "Bảo mật thông tin",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 31,
+      "title": "Chốt quyết định",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 32,
+      "title": "Giới thiệu bản thân khi nhận việc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 33,
+      "title": "Nhắn tin cho quản lý",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 34,
+      "title": "Nhắc việc sắp đến hạn",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 35,
+      "title": "Trao đổi về chất lượng",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 36,
+      "title": "Trình bày lựa chọn",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 37,
+      "title": "Tiếp nhận khiếu nại",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 38,
+      "title": "Báo cáo kết quả công việc",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 39,
+      "title": "Thống nhất trách nhiệm sau họp",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    },
+    {
+      "route": "office",
+      "lesson": 40,
+      "title": "Tổng hợp và đề nghị bước tiếp theo",
+      "cards": 3,
+      "targets": 7,
+      "preview": 0,
+      "previewByKind": {
+        "word": 0,
+        "example": 0,
+        "unit": 0
+      },
+      "heldCandidates": 7
+    }
+  ],
+  "gateB": "LOCKED",
+  "releaseAuthorized": false
+}
