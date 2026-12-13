@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "scope": "Fresh local verification of private archives 2026-12-13. All MP3 bytes remained in memory; no held audio published. Private reports uploaded and Drive SHA256 plus owner-only permission readback matched. Historical auto-screen is not fresh ASR or independent review.",
+  "main": {
+    "archives": 21,
+    "encryptedArchives": 20,
+    "privateSeedArchive": 1,
+    "targets": 988,
+    "sha256Matched": 988,
+    "freshDecodePassed": 988,
+    "canonicalSha256": "0626e2c7837124d889a277828637951379f91ab02fed8aa8d3fb6bacea7a9d57",
+    "privateReportSha256": "6d5d56224b0854af349d82e12850b52b007c65e709f7b231bc18add13f3045ee"
+  },
+  "supplement": {
+    "archives": 8,
+    "original": 225,
+    "recovery": 45,
+    "sha256Matched": 270,
+    "freshDecodePassed": 270,
+    "selected": 225,
+    "historicalScreenPassed": 194,
+    "unresolved": 31,
+    "canonicalSha256": "bd46943a000105b3f2d21585ff09b827148f151848a427112a5c7a37c993b80e",
+    "privateReportSha256": "d15b8e5624b5bcf51da2c12429cf644ff403af8754991c668dbd013286aa5526"
+  },
+  "release": {
+    "existingPreview": 233,
+    "totalTargets": 1233,
+    "missing": 1000,
+    "newlyApproved": 0,
+    "gateB": "LOCKED"
+  },
+  "rights": {
+    "status": "HOLD",
+    "modelRevision": "a0d5c6a264c0ef92d70d8661d8cc502d79627cd6",
+    "modelSha256": "bf30582eb1b012250a35b1a4a80e7dfbcf8485e7bb9de0d95efbbeef0e4ad86d",
+    "upstreamModelLicense": "MIT label on original model card",
+    "sources": [
+      "https://huggingface.co/myshell-ai/MeloTTS-Chinese",
+      "https://github.com/myshell-ai/MeloTTS/blob/main/LICENSE",
+      "https://huggingface.co/csukuangfj/vits-melo-tts-zh_en/commit/a0d5c6a264c0ef92d70d8661d8cc502d79627cd6",
+      "https://github.com/k2-fsa/sherpa-onnx/blob/master/scripts/melo-tts/export-onnx.py",
+      "https://github.com/k2-fsa/sherpa/blob/master/docs/source/onnx/tts/pretrained_models/vits.rst"
+    ],
+    "missing": [
+      "precise original checkpoint revision and conversion lineage",
+      "applicable voice and training data rights",
+      "third-party component obligations",
+      "authority to redistribute generated recordings and curriculum"
+    ]
+  },
+  "quality": {
+    "independentApproved": 0,
+    "detectorValidation": "HOLD",
+    "requiredSensitivity": 0.95,
+    "maxFalseAlarmRate": 0.1
+  }
+}
