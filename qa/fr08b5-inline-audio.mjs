@@ -41,20 +41,22 @@ export function mountInlineQA({host,targets,transport=createPrivateAudio(),conse
   choose.disabled=true;play.disabled=true;logoutButton.disabled=true;connect.disabled=true;
   function resetMedia(){audio.pause();audio.removeAttribute("src");audio.load();audio.hidden=true;transport.clearMedia();}
   function disconnect(message="Đã ngắt kết nối."){
-    epoch++;if(timer!==null){clearTimeout(timer);timer=null;}try{dialog?.setVisible(false);}catch{}dialog=null;resetMedia();transport.logout();token=null;expiry=0;ready=false;choose.disabled=true;play.disabled=true;logoutButton.disabled=true;connect.disabled=!config;status.textContent=message;
+    epoch++;if(timer!==null){clearTimeout(timer);timer=null;}try{dialog?.setVisible(false);}catch{}dialog=null;resetMedia();transport.logout();token=null;expiry=0;ready=false;select.disabled=false;choose.disabled=true;play.disabled=true;logoutButton.disabled=true;connect.disabled=!config;status.textContent=message;
   }
   function setConfig(input){disconnect();config=null;connect.disabled=true;config=checkConfig({...input,origin});connect.disabled=false;status.textContent="Đã có cấu hình. Bấm Kết nối Google để cấp quyền từng tệp.";}
   connect.onclick=()=>{
     if(!config)return;
-    disconnect();connect.disabled=true;const e=epoch;
+    disconnect();connect.disabled=true;select.disabled=true;const e=epoch;
+    timer=setTimeout(()=>{if(e===epoch)disconnect("Phiên cấp quyền chưa hoàn thành.");},120000);
     try{consent(config.clientId,transport,(err,access,lifetime)=>{
-      if(e!==epoch){transport.logout();return;}
+      if(e!==epoch)return;
+      if(timer!==null){clearTimeout(timer);timer=null;}select.disabled=false;
       if(err||!access){disconnect("Không xác thực được Google.");return;}
       token=access;expiry=now()+Math.max(0,Math.min(Number(lifetime)||0,3600)-30)*1000;
       if(expiry<=now()){disconnect("Phiên Google không hợp lệ.");return;}
       timer=setTimeout(()=>disconnect("Phiên Google đã hết hạn."),expiry-now());
       choose.disabled=false;logoutButton.disabled=false;status.textContent="Đã kết nối. Chọn đúng MP3 đã lưu trong kho QA.";
-    });}catch{disconnect("Không thể mở xác thực Google.");}
+    },()=>e===epoch);}catch{disconnect("Không thể mở xác thực Google.");}
   };
   select.onchange=()=>{epoch++;ready=false;resetMedia();play.disabled=true;try{dialog?.setVisible(false);}catch{}dialog=null;status.textContent="Chọn MP3 tương ứng với nội dung này.";};
   choose.onclick=()=>{
