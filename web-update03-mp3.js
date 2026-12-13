@@ -4,7 +4,7 @@ const MIMI_BUILTIN_AUDIO=(()=>{
 const cards=new Map(),targets=new Map(),voices=["zf_001","zm_009"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const testPath="audio/diagnostic/playback-test.mp3?v=1c3d43f";
-let player=null,seq=0,statusNode=null,watch=null;
+let player=null,seq=0,statusNode=null,watch=null,deviceUtterance=null;
 function init(data,units){
   cards.clear();targets.clear();
   for(const [route,d] of Object.entries(data))d.items.forEach((w,i)=>{
@@ -48,10 +48,35 @@ function setStatus(node,msg){if(node)node.textContent=msg;}
 function clearWatch(){if(watch!==null){clearTimeout(watch);watch=null;}}
 function stop(notify=true){
   seq++;clearWatch();
+  if(deviceUtterance){try{globalThis.speechSynthesis.cancel();}catch(e){}deviceUtterance=null;}
   if(player){try{player.pause();player.removeAttribute("src");player.load();}catch(e){}player=null;}
   if(notify)setStatus(statusNode,"Đã dừng.");
   statusNode=null;
 }
+// Optional personal practice only; never a recording, never counts toward MP3 coverage.
+function localMandarin(){
+ try{
+   if(typeof globalThis.SpeechSynthesisUtterance!=="function"||!globalThis.speechSynthesis)return null;
+   return globalThis.speechSynthesis.getVoices().find(v=>v.localService===true&&/^(?:zh-(?:CN|Hans(?:-CN)?)|cmn(?:-Hans)?-CN)$/i.test(v.lang))||null;
+ }catch(e){return null;}
+}
+function speakDevice(t,p,status){
+ const voice=localMandarin();
+ stop(false);
+ if(!voice){setStatus(status,"Thiết bị chưa cung cấp giọng Quan thoại cục bộ phù hợp. Không tự đổi sang giọng khác hoặc dịch vụ trực tuyến.");return;}
+ statusNode=status;const token=seq;
+ try{
+  const u=new SpeechSynthesisUtterance(t.text);
+  deviceUtterance=u;u.voice=voice;u.lang=voice.lang;u.rate=p.querySelector(".mp3-rate")?.value==="0.75"?0.75:1;
+  u.onstart=()=>{if(token===seq){clearWatch();setStatus(status,"Đang đọc bằng giọng thiết bị · chưa thẩm định.");}};
+  u.onend=()=>{if(token===seq){clearWatch();deviceUtterance=null;setStatus(status,"Đã đọc xong bằng giọng thiết bị.");}};
+  u.onerror=()=>{if(token===seq){clearWatch();deviceUtterance=null;setStatus(status,"Giọng thiết bị không đọc được câu này.");}};
+  setStatus(status,"Đang khởi động giọng thiết bị…");
+  watch=setTimeout(()=>{if(token===seq){stop(false);setStatus(status,"Giọng thiết bị không bắt đầu đọc. Vẫn chưa có bản thu MP3 cho mục này.");}},8000);
+  globalThis.speechSynthesis.speak(u);
+ }catch(e){stop(false);setStatus(status,"Không thể dùng giọng đọc của thiết bị.");}
+}
+if(typeof window!=="undefined")window.addEventListener("pagehide",()=>stop(false));
 function line(id,label){
   const t=targets.get(id);if(!t)return "";
   const commercial=voices.filter(v=>approved(id,v)).map(v=>'<button type="button" class="primary" data-mp3-action="play" data-id="'+esc(id)+'" data-voice="'+v+'">🔊 '+(v==="zf_001"?"Nữ":"Nam")+'</button>').join("");
@@ -60,10 +85,10 @@ function line(id,label){
   const learning=playable.map((r,j)=>'<button type="button" class="primary" data-mp3-action="preview" data-id="'+esc(id)+'" data-recording="'+esc(r.id)+'">🔊 Nghe bản thu'+(rr.length>1?' '+(j+1):'')+'</button>').join("");
   const d=direct(id);
   const controls=commercial+learning+(d?'<button type="button" class="primary" data-mp3-action="direct" data-id="'+esc(id)+'">🔊 Nghe MP3</button><p class="mini muted">'+esc(d.credit)+' · Đã duyệt học tập; chưa duyệt thương mại.</p>':"");
-  return '<div class="mp3-line"><strong>'+esc(label)+'</strong><span lang="zh-CN" class="mp3-han">'+esc(t.text)+'</span>'+(controls?'<div class="mp3-buttons">'+controls+'</div>'+(learning?'<p class="mini muted">Người thật · '+esc(playable.map(r=>r.source==="Shtooka Project / Wikimedia Commons"?"Wei Gao, Vion Nicolas / Shtooka (CC BY 2.0 FR)":r.source==="AISHELL-3"?"AISHELL-3 (Apache 2.0)":r.source==="Lingua Libre / Wikimedia Commons"?"Lingua Libre ("+r.license+")":r.source==="Wikimedia Commons RC3"?"Wikimedia Commons ("+r.license+")":"Yue Tan / Shtooka (CC BY-SA 3.0 US)").filter((x,j,a)=>a.indexOf(x)===j).join(" · "))+' · Học thử, chưa thẩm định độc lập.</p>'+ (playable.some(r=>r.readingScreen==="cedict_match_known_neutral_variant")?'<p class="mini muted">Biến thể thanh nhẹ có trong từ điển; thanh điệu bản thu chưa được xác nhận độc lập.</p>':'')+(playable.some(r=>r.phrasePreview)?'<p class="mini muted">Bản đọc cụm từ; ngữ điệu câu chưa thẩm định độc lập.</p>':''):''):'<p class="mini muted">Chưa có bản thu đạt điều kiện học thử.</p>')+'</div>';
+  return '<div class="mp3-line"><strong>'+esc(label)+'</strong><span lang="zh-CN" class="mp3-han">'+esc(t.text)+'</span>'+(controls?'<div class="mp3-buttons">'+controls+'</div>'+(learning?'<p class="mini muted">Người thật · '+esc(playable.map(r=>r.source==="Shtooka Project / Wikimedia Commons"?"Wei Gao, Vion Nicolas / Shtooka (CC BY 2.0 FR)":r.source==="AISHELL-3"?"AISHELL-3 (Apache 2.0)":r.source==="Lingua Libre / Wikimedia Commons"?"Lingua Libre ("+r.license+")":r.source==="Wikimedia Commons RC3"?"Wikimedia Commons ("+r.license+")":"Yue Tan / Shtooka (CC BY-SA 3.0 US)").filter((x,j,a)=>a.indexOf(x)===j).join(" · "))+' · Học thử, chưa thẩm định độc lập.</p>'+ (playable.some(r=>r.readingScreen==="cedict_match_known_neutral_variant")?'<p class="mini muted">Biến thể thanh nhẹ có trong từ điển; thanh điệu bản thu chưa được xác nhận độc lập.</p>':'')+(playable.some(r=>r.phrasePreview)?'<p class="mini muted">Bản đọc cụm từ; ngữ điệu câu chưa thẩm định độc lập.</p>':''):''):'<p class="mini muted">Chưa có MP3 đạt điều kiện học thử.</p><button type="button" data-mp3-action="device" data-id="'+esc(id)+'">Nghe tạm bằng giọng thiết bị</button><p class="mini muted">Đọc tổng hợp cục bộ nếu thiết bị có giọng Quan thoại; không phải MP3, chưa thẩm định phát âm. Có thể không hoạt động trên máy này.</p>')+'</div>';
 }
 function panel(inner){
-  return '<section class="mp3-panel" aria-label="Phát MP3 trực tiếp"><h2>Nghe phát âm · MP3</h2>'+inner+'<div class="mp3-settings"><label>Tốc độ <select class="mp3-rate" aria-label="Tốc độ phát"><option value="1">Bình thường</option><option value="0.75">Chậm (0,75×)</option></select></label><button type="button" data-mp3-action="stop">Dừng</button></div><button type="button" class="full mp3-test" data-mp3-action="test">🔊 Thử loa (tiếng bíp MP3)</button><p class="mp3-status" role="status" aria-live="polite">Thử loa để kiểm tra phát file ngay trên web.</p><p class="mini muted">Tiếng bíp chỉ kiểm tra trình phát, không phải phát âm tiếng Trung. Không cần cài giọng đọc. Âm thanh học thử có kiểm định tự động, chưa thẩm định độc lập. Không phải bản thương mại. <a href="audio/preview/README.md">Nguồn và giấy phép</a> · <a href="audio/preview/shtooka/NOTICE.md">Ghi nguồn Shtooka</a> · <a href="audio/preview/lingua-libre/NOTICE.md">Ghi nguồn Lingua Libre</a> · <a href="audio/preview/commons-rc3/NOTICE.md">Ghi nguồn Commons RC3</a> · <a href="audio/preview/fr08a-native/NOTICE.md">Ghi nguồn FR-08A</a>.</p></section>';
+  return '<section class="mp3-panel" aria-label="Nghe phát âm"><h2>Nghe phát âm</h2>'+inner+'<div class="mp3-settings"><label>Tốc độ <select class="mp3-rate" aria-label="Tốc độ phát"><option value="1">Bình thường</option><option value="0.75">Chậm (0,75×)</option></select></label><button type="button" data-mp3-action="stop">Dừng</button></div><button type="button" class="full mp3-test" data-mp3-action="test">🔊 Thử loa (tiếng bíp MP3)</button><p class="mp3-status" role="status" aria-live="polite">Thử loa để kiểm tra phát file ngay trên web.</p><p class="mini muted">Tiếng bíp chỉ kiểm tra trình phát, không phải phát âm tiếng Trung. Không cần cài giọng đọc. Âm thanh học thử có kiểm định tự động, chưa thẩm định độc lập. Không phải bản thương mại. <a href="audio/preview/README.md">Nguồn và giấy phép</a> · <a href="audio/preview/shtooka/NOTICE.md">Ghi nguồn Shtooka</a> · <a href="audio/preview/lingua-libre/NOTICE.md">Ghi nguồn Lingua Libre</a> · <a href="audio/preview/commons-rc3/NOTICE.md">Ghi nguồn Commons RC3</a> · <a href="audio/preview/fr08a-native/NOTICE.md">Ghi nguồn FR-08A</a>.</p></section>';
 }
 function box(w){const id=cards.get(w);return id?panel(line(id+"-word","Từ / cụm từ")+line(id+"-example","Câu ví dụ")):"";}
 function unitBox(route,index){return panel(line("unit-"+route+"-"+String(index+1).padStart(3,"0"),"Câu đúng"));}
@@ -72,9 +97,10 @@ function click(b,allowUnit){
   if(!p)return;
   const a=b.dataset.mp3Action;
   if(a==="stop"){stop();setStatus(status,"Đã dừng.");return;}
-  if(!["test","play","preview","direct"].includes(a))return;
+  if(!["test","play","preview","direct","device"].includes(a))return;
   const isTest=a==="test",t=targets.get(b.dataset.id);
   if(!isTest&&(!t||(t.kind==="unit"&&!allowUnit(t))))return;
+  if(a==="device"){if(direct(b.dataset.id)||voices.some(v=>approved(b.dataset.id,v))||(typeof MIMI_AUDIO_PREVIEW!=="undefined"&&(MIMI_AUDIO_PREVIEW.entries?.[b.dataset.id]||[]).some(r=>preview(b.dataset.id,r.id))))return;speakDevice(t,p,status);return;}
   const entry=isTest?null:a==="preview"?preview(b.dataset.id,b.dataset.recording):a==="direct"?direct(b.dataset.id):approved(b.dataset.id,b.dataset.voice);
   if(!isTest&&!entry){setStatus(status,"Bản MP3 chưa được phê duyệt.");return;}
   stop(false);statusNode=status;const token=seq;
@@ -104,7 +130,12 @@ function exactSupplement(text,py){
  for(const [id,t] of targets)if(t.kind==="supplement"&&t.text===text&&normalizeReading(t.pinyin)===normalizeReading(py)&&direct(id))return id;
  return null;
 }
-function officePanel(text,py){const id=exactSupplement(text,py)||exactOffice(text,py);return id?panel(line(id,"Bản thu có sẵn")):"";}
+function officePanel(text,py){
+ const id=exactSupplement(text,py)||exactOffice(text,py);
+ if(id)return panel(line(id,"Bản thu có sẵn"));
+ for(const [sid,t] of targets)if(t.kind==="supplement"&&t.text===text&&normalizeReading(t.pinyin)===normalizeReading(py))return panel(line(sid,"Luyện nghe cá nhân"));
+ return "";
+}
 function officeCoverage(list){return {total:list.length,available:list.filter(t=>exactSupplement(t.zh,t.py)||exactOffice(t.zh,t.py)).length};}
 return {init,box,unitBox,click,stop,approved,preview,direct,testPath,exactOffice,officePanel,officeCoverage};
 })();
