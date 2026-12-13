@@ -1,0 +1,22 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><title>MIMI FR-08B.6 - QA</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:35rem;margin:auto;padding:18px;background:#f8fafc;color:#172033}section,fieldset{background:white;border:1px solid #cbd5e1;border-radius:12px;padding:16px;margin:14px 0}label{display:block;margin:8px 0}input,button,select,audio{box-sizing:border-box;width:100%;max-width:100%;font:inherit;margin:5px 0;padding:10px}button{border:1px solid #64748b;border-radius:8px;background:white}button:disabled{opacity:.5}audio{padding:0}h1{font-size:1.45rem}small{color:#475569}</style></head><body>
+<h1>MIMI · FR-08B.6</h1><p><strong>KIỂM THỬ NỘI BỘ</strong> — Không phải bản phát hành học tập. Chỉ truy xuất tệp QA riêng tư do chủ sở hữu chọn. Gate B vẫn khóa.</p>
+<fieldset><legend>Cấu hình Google Cloud</legend><label>Web OAuth Client ID<input id="client" type="text" autocomplete="off" spellcheck="false"></label><label>Picker browser API key (đã giới hạn)<input id="key" type="password" autocomplete="off" spellcheck="false"></label><label>Project number<input id="project" inputmode="numeric" autocomplete="off"></label><label><input id="remember" type="checkbox" style="width:auto"> Ghi nhớ cấu hình trên thiết bị riêng này</label><button id="forget" type="button">Xóa cấu hình đã nhớ</button><button id="setup" type="button">Kiểm tra cấu hình và tải Google Picker</button><p id="setup-status" role="status"></p><small>Không nhập client secret, mật khẩu, token hoặc khóa giải mã. Tùy chọn ghi nhớ chỉ lưu cấu hình trình duyệt đã giới hạn trên thiết bị này. Không lưu token, ID tệp hoặc khóa giải mã.</small></fieldset>
+<div id="lesson"><h2>Nghe thử nội bộ · bài công sở</h2></div>
+<script type="module">
+import {checkConfig} from "./fr08b5-inline-audio.mjs";
+import {mountBatch,readConfig,saveConfig} from "./fr08b6-player.mjs";
+const $=id=>document.getElementById(id), qa=mountBatch({host:$("lesson")});
+const saved=readConfig();
+if(saved?.origin===location.origin){$("client").value=saved.clientId||"";$("key").value=saved.developerKey||"";$("project").value=saved.appId||"";$("remember").checked=true;}
+$("forget").onclick=()=>{qa.disconnect();saveConfig({},false);$("client").value="";$("key").value="";$("project").value="";$("remember").checked=false;location.reload();};
+$("remember").onchange=()=>{if(!$("remember").checked)saveConfig({},false);};
+let loaded=false;
+function script(src){return new Promise((resolve,reject)=>{const s=document.createElement("script");s.src=src;s.async=true;s.onload=resolve;s.onerror=reject;document.head.append(s);});}
+$("setup").onclick=async()=>{
+ const b=$("setup"),status=$("setup-status");b.disabled=true;qa.disconnect();
+ try{const cfg=checkConfig({clientId:$("client").value.trim(),developerKey:$("key").value.trim(),appId:$("project").value.trim(),origin:location.origin});
+ if(!loaded){await Promise.all([script("https://accounts.google.com/gsi/client"),script("https://apis.google.com/js/api.js")]);await new Promise((resolve,reject)=>gapi.load("picker",{callback:resolve,onerror:reject,timeout:15000,ontimeout:reject}));loaded=true;}
+ qa.setConfig(cfg);try{saveConfig(cfg,$("remember").checked);}catch{}$("key").value="";status.textContent="Đã sẵn sàng. Bấm Kết nối Google bên dưới.";}
+ catch{status.textContent="Chưa thể tải hoặc xác minh cấu hình Google.";}finally{b.disabled=false;}
+};
+</script></body></html>
