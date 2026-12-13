@@ -1,0 +1,15 @@
+import assert from "node:assert/strict";
+import {PILOT,matchFiles,discover,openBatchPicker} from "../qa/fr08b6-batch.mjs";
+import {readConfig,saveConfig} from "../qa/fr08b6-player.mjs";
+const files=PILOT.map((t,i)=>({id:"mock_file_1234"+i,name:t.name,size:String(t.size),sha256Checksum:t.sha256,mimeType:"audio/mpeg",ownedByMe:true,shared:false,trashed:false,capabilities:{canDownload:true}}));
+assert.equal(matchFiles(PILOT,files).size,3);
+for(const patch of [{shared:true},{ownedByMe:false},{trashed:true},{sha256Checksum:"0".repeat(64)},{size:"2"},{mimeType:"text/html"},{capabilities:{canDownload:false}},{name:"wrong.mp3"}])assert.equal(matchFiles(PILOT,[{...files[0],...patch},...files.slice(1)]).size,2);
+assert.equal(matchFiles(PILOT,[...files,{...files[0],id:"mock_duplicate_12345"}]).size,2);
+let n=0;const result=await discover({token:"mock",fetcher:async(url,opts)=>{assert.equal(opts.method,"GET");assert.equal(opts.headers.Authorization,"Bearer mock");assert.equal(opts.cache,"no-store");assert.equal(new URL(url).origin,"https://www.googleapis.com");assert.ok(new URL(url).searchParams.get("q").includes(PILOT[0].name));n++;return Response.json(n===1?{files:files.slice(0,1),nextPageToken:"page2"}:{files:files.slice(1)});}});assert.equal(result.size,3);assert.equal(n,2);
+await assert.rejects(discover({token:"mock",fetcher:async()=>Response.json({files,incompleteSearch:true})}),/Incomplete/);
+await assert.rejects(discover({token:"mock",fetcher:async()=>new Response("",{status:403})}),/failed/);
+let flag=false,chosen=false;const mockPicker={Feature:{MULTISELECT_ENABLED:"multi"},ViewId:{DOCS:"docs"},DocsView:class{setMimeTypes(){return this;}},Action:{PICKED:"picked",CANCEL:"cancel"},Response:{DOCUMENTS:"docs"},PickerBuilder:class{addView(){return this;}enableFeature(f){flag=f==="multi";return this;}setOAuthToken(){return this;}setDeveloperKey(){return this;}setAppId(){return this;}setOrigin(){return this;}setCallback(f){this.cb=f;return this;}build(){const cb=this.cb;return {setVisible:v=>{if(v)cb({action:"picked",docs:[{},{}]});}};}}};
+openBatchPicker({picker:mockPicker,token:"mock",config:{},onPicked:()=>chosen=true,onCancel:()=>{}});assert.ok(flag&&chosen);
+const m=new Map(),storage={setItem:(k,v)=>m.set(k,v),getItem:k=>m.get(k),removeItem:k=>m.delete(k)};
+saveConfig({clientId:"123456789-test.apps.googleusercontent.com",developerKey:"qa_browser_key_not_real_123456789",appId:"123456789",origin:"https://qa.example",token:"never-store",fileId:"never-store"},true,storage);assert.equal(readConfig(storage).token,undefined);assert.equal(readConfig(storage).fileId,undefined);saveConfig({},false,storage);assert.equal(readConfig(storage),null);
+console.log("FR08B6_BATCH_PASS: exact match, duplicate rejection, scoped paginated discovery, Picker multi-selection and configuration opt-in; mocked responses only");
