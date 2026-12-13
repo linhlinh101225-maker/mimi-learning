@@ -13,6 +13,14 @@ function init(data,units){
     targets.set(id+"-example",{route,kind:"example",text:w[5],pinyin:null});
   });
   for(const [route,list] of Object.entries(units))list.forEach((u,j)=>targets.set("unit-"+route+"-"+String(j+1).padStart(3,"0"),{route,kind:"unit",index:j,text:u[2][u[3]],pinyin:null}));
+  if(typeof MIMI_FR08B8_OFFICE!=="undefined")for(const t of MIMI_FR08B8_OFFICE){if(!/^office-supp-\d{3}$/.test(t.id)||targets.has(t.id)||!t.text||!t.pinyin)throw Error("Invalid supplemental target");targets.set(t.id,{route:"office",kind:"supplement",text:t.text,pinyin:t.pinyin});}
+}
+// FR08B.8: separate explicit static delivery allowlist, never inherited from a held ledger.
+const normalizeReading=s=>String(s||"").normalize("NFC").toLowerCase().replace(/\s+/g,"");
+function direct(id){
+ const t=targets.get(id),e=typeof MIMI_FR08B8_DIRECT==="undefined"?null:MIMI_FR08B8_DIRECT.entries?.[id];
+ if(!t||!e||e.text!==t.text||(t.pinyin!==null&&e.pinyin!==t.pinyin)||e.path!=="audio/approved/"+id+".mp3"||!/^[a-f0-9]{64}$/.test(e.sha256||"")||e.rightsCleared!==true||e.independentReview!==true||e.learningApproved!==true||e.commercialApproved!==false||!Array.isArray(e.reviewerEvidence)||e.reviewerEvidence.length<2||new Set(e.reviewerEvidence).size!==e.reviewerEvidence.length||!e.reviewerEvidence.every(x=>typeof x==="string"&&x.trim())||typeof e.rightsEvidence!=="string"||!e.rightsEvidence.trim()||typeof e.credit!=="string"||!e.credit.trim())return null;
+ return e;
 }
 function approved(id,voice){
   const t=targets.get(id);if(!t||!voices.includes(voice))return null;
@@ -50,7 +58,8 @@ function line(id,label){
   const rr=typeof MIMI_AUDIO_PREVIEW==="undefined"?[]:(MIMI_AUDIO_PREVIEW.entries?.[id]||[]);
   const playable=rr.filter(r=>preview(id,r.id));
   const learning=playable.map((r,j)=>'<button type="button" class="primary" data-mp3-action="preview" data-id="'+esc(id)+'" data-recording="'+esc(r.id)+'">🔊 Nghe bản thu'+(rr.length>1?' '+(j+1):'')+'</button>').join("");
-  const controls=commercial+learning;
+  const d=direct(id);
+  const controls=commercial+learning+(d?'<button type="button" class="primary" data-mp3-action="direct" data-id="'+esc(id)+'">🔊 Nghe MP3</button><p class="mini muted">'+esc(d.credit)+' · Đã duyệt học tập; chưa duyệt thương mại.</p>':"");
   return '<div class="mp3-line"><strong>'+esc(label)+'</strong><span lang="zh-CN" class="mp3-han">'+esc(t.text)+'</span>'+(controls?'<div class="mp3-buttons">'+controls+'</div>'+(learning?'<p class="mini muted">Người thật · '+esc(playable.map(r=>r.source==="Shtooka Project / Wikimedia Commons"?"Wei Gao, Vion Nicolas / Shtooka (CC BY 2.0 FR)":r.source==="AISHELL-3"?"AISHELL-3 (Apache 2.0)":r.source==="Lingua Libre / Wikimedia Commons"?"Lingua Libre ("+r.license+")":r.source==="Wikimedia Commons RC3"?"Wikimedia Commons ("+r.license+")":"Yue Tan / Shtooka (CC BY-SA 3.0 US)").filter((x,j,a)=>a.indexOf(x)===j).join(" · "))+' · Học thử, chưa thẩm định độc lập.</p>'+ (playable.some(r=>r.readingScreen==="cedict_match_known_neutral_variant")?'<p class="mini muted">Biến thể thanh nhẹ có trong từ điển; thanh điệu bản thu chưa được xác nhận độc lập.</p>':'')+(playable.some(r=>r.phrasePreview)?'<p class="mini muted">Bản đọc cụm từ; ngữ điệu câu chưa thẩm định độc lập.</p>':''):''):'<p class="mini muted">Chưa có bản thu đạt điều kiện học thử.</p>')+'</div>';
 }
 function panel(inner){
@@ -63,10 +72,10 @@ function click(b,allowUnit){
   if(!p)return;
   const a=b.dataset.mp3Action;
   if(a==="stop"){stop();setStatus(status,"Đã dừng.");return;}
-  if(!["test","play","preview"].includes(a))return;
+  if(!["test","play","preview","direct"].includes(a))return;
   const isTest=a==="test",t=targets.get(b.dataset.id);
   if(!isTest&&(!t||(t.kind==="unit"&&!allowUnit(t))))return;
-  const entry=isTest?null:a==="preview"?preview(b.dataset.id,b.dataset.recording):approved(b.dataset.id,b.dataset.voice);
+  const entry=isTest?null:a==="preview"?preview(b.dataset.id,b.dataset.recording):a==="direct"?direct(b.dataset.id):approved(b.dataset.id,b.dataset.voice);
   if(!isTest&&!entry){setStatus(status,"Bản MP3 chưa được phê duyệt.");return;}
   stop(false);statusNode=status;const token=seq;
   try{
@@ -91,6 +100,11 @@ function exactOffice(text,py){
  }
  return null;
 }
-function officePanel(text,py){const id=exactOffice(text,py);return id?panel(line(id,"Bản thu có sẵn")):"";}
-return {init,box,unitBox,click,stop,approved,preview,testPath,exactOffice,officePanel};
+function exactSupplement(text,py){
+ for(const [id,t] of targets)if(t.kind==="supplement"&&t.text===text&&normalizeReading(t.pinyin)===normalizeReading(py)&&direct(id))return id;
+ return null;
+}
+function officePanel(text,py){const id=exactSupplement(text,py)||exactOffice(text,py);return id?panel(line(id,"Bản thu có sẵn")):"";}
+function officeCoverage(list){return {total:list.length,available:list.filter(t=>exactSupplement(t.zh,t.py)||exactOffice(t.zh,t.py)).length};}
+return {init,box,unitBox,click,stop,approved,preview,direct,testPath,exactOffice,officePanel,officeCoverage};
 })();
