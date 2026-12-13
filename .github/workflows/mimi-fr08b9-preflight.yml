@@ -1,0 +1,28 @@
+name: MIMI FR-08B.9 release preflight
+on:
+  push:
+    branches: ['qa/fr08b9-release-recovery']
+    paths:
+      - '.github/workflows/mimi-fr08b9-preflight.yml'
+      - 'tools/*fr08b9*'
+      - 'audio/fr08b9-*'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fail-closed:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Preserve production and validate hold boundaries
+        run: |
+          git diff --exit-code 78d100e313b85ed916386abde68c19523ed79670 HEAD -- index.html web-update03-mp3.js web-update03-office-tutor.js web-update03-office-data.js audio/release.js audio/preview/ audio/fr08b8-direct.js qa/
+          python3 tools/fr08b9_release_preflight.py
+          python3 tools/test_fr08b9_preflight.py
+      - name: No private files or release credentials on runner
+        run: |
+          test ! -d audio/approved || test -z "$(find audio/approved -type f -name '*.mp3' -print -quit)"
