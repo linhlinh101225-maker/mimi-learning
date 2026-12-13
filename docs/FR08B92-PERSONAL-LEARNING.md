@@ -1,0 +1,9 @@
+# FR-08B.9.2 — Personal learning recovery (Gate A)
+
+Producer authorization: continue FR-08B.9, PL-001 through PL-007; protect original curriculum, progress, archive, and all commercial Gate B conditions. No mandatory cost or false acceptance.
+
+Gate A has two separate measurements: actual approved MP3 coverage (233/1233 baseline; no new release), and optional local-device speech access. The latter is explicitly labeled synthesized speech, not MP3 or certified Mandarin; it does not satisfy the full MP3 target. Only a user tap may start it. Only an explicitly local Mandarin voice (zh-CN / zh-Hans family or cmn-CN) is selected; no remote or wrong-language fallback. If no local voice exists, explain unavailability. No audio export, cloud request, credential, microphone, login or new storage. The device voice's own availability and terms apply. No held voice-D audio is transferred or published. Existing recordings always take priority.
+
+PL-001 separated personal functionality from commercial acceptance. PL-002 public MP3 rights and private D redistribution remain unresolved; local speech avoids redistributing held clips. PL-003 historical 31 diagnostic flags remain HOLD; no new independent pronunciation evidence. PL-004/005 optional local fallback added for missing curriculum targets, no new MP3. PL-006 automated tests use a synthetic speech API fixture for routing only; existing real MP3 playback regression remains separate. PL-007 actual Android/iPhone audible speech and usability not yet verified. Device may lack a suitable voice; no installation requirement imposed. Gate B LOCKED. FR-08B.9 NOT ACCEPTED.
+
+References: https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesisVoice/localService ; https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/getVoices . Google Cloud TTS requires billing enablement even for free quotas (https://cloud.google.com/text-to-speech/pricing); not enabled or charged.
